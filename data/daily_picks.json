@@ -3,13 +3,13 @@
     "platform": "Bet261 Quant Pro",
     "bookmaker": "bet261.mg",
     "source_status": "live_bet261",
-    "updated_at_utc": "2026-12-29T22:36:37.679168+00:00",
-    "updated_at_eat": "30/12/2026 01:36 EAT",
+    "updated_at_utc": "2026-12-29T22:38:31.832172+00:00",
+    "updated_at_eat": "30/12/2026 01:38 EAT",
     "timezone": "Indian/Antananarivo (UTC+3)",
     "events_scanned": 232,
     "picks_count": 60,
     "espn_teams_loaded": 1452,
-    "execution_seconds": 7.7
+    "execution_seconds": 9.17
   },
   "kpis": {
     "a_plus_count": 5,
@@ -1415,59 +1415,6 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
-      "id": "89047600_r_sultat_du_match_x_match_nul",
-      "event_id": "89047600",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Trinidad-et-Tobago — Pro League",
-      "country": "Trinidad-et-Tobago",
-      "league": "Pro League",
-      "home_team": "Point Fortin",
-      "away_team": "FC Cunupia",
-      "match_label": "Point Fortin vs FC Cunupia",
-      "start_time_utc": "2026-12-30T00:00:00+00:00",
-      "start_time_eat": "30/12 03:00",
-      "start_hour_eat": "03:00",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.25,
-      "fair_odds": 2.74,
-      "implied_prob_pct": 30.8,
-      "true_prob_pct": 36.5,
-      "bookmaker_margin_pct": 17.1,
-      "ev_pct": 18.75,
-      "confidence": 54,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 2.08,
-      "kelly_half_pct": 4.17,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Trinidad-et-Tobago — Pro League). Correction Dixon-Coles petits scores (λ total=1.58). Probabilité réelle estimée à 36.5% (cote juste 2.74) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.1%). Value Bet détectée de +18.8% (+EV) — mise Kelly 1/4 optimale : 2.08% du capital.",
-      "metrics": {
-        "lambda_home": 0.6,
-        "lambda_away": 0.98,
-        "top_scores": [
-          [
-            "0-0",
-            21.6
-          ],
-          [
-            "0-1",
-            19.3
-          ],
-          [
-            "1-1",
-            13.0
-          ]
-        ],
-        "bookmaker_margin_pct": 17.08
-      },
-      "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
       "id": "88730587_nombre_de_buts_plus_de_1_5_1_5",
       "event_id": "88730587",
       "sport": "Football",
@@ -1609,6 +1556,59 @@
           ]
         ],
         "bookmaker_margin_pct": 17.03
+      },
+      "bet261_url": "https://bet261.mg/sports/101"
+    },
+    {
+      "id": "89047600_r_sultat_du_match_x_match_nul",
+      "event_id": "89047600",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Trinidad-et-Tobago — Pro League",
+      "country": "Trinidad-et-Tobago",
+      "league": "Pro League",
+      "home_team": "Point Fortin",
+      "away_team": "FC Cunupia",
+      "match_label": "Point Fortin vs FC Cunupia",
+      "start_time_utc": "2026-12-30T00:00:00+00:00",
+      "start_time_eat": "30/12 03:00",
+      "start_hour_eat": "03:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.25,
+      "fair_odds": 2.76,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 36.3,
+      "bookmaker_margin_pct": 17.1,
+      "ev_pct": 17.82,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.98,
+      "kelly_half_pct": 3.96,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Trinidad-et-Tobago — Pro League). Correction Dixon-Coles petits scores (λ total=1.6). Probabilité réelle estimée à 36.3% (cote juste 2.76) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.1%). Value Bet détectée de +17.8% (+EV) — mise Kelly 1/4 optimale : 1.98% du capital.",
+      "metrics": {
+        "lambda_home": 0.61,
+        "lambda_away": 0.99,
+        "top_scores": [
+          [
+            "0-0",
+            21.2
+          ],
+          [
+            "0-1",
+            19.1
+          ],
+          [
+            "1-1",
+            13.1
+          ]
+        ],
+        "bookmaker_margin_pct": 17.08
       },
       "bet261_url": "https://bet261.mg/sports/101"
     },
@@ -2985,35 +2985,35 @@
       "start_date_eat": "2026-12-30",
       "market": "Nombre de buts",
       "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 2.13,
-      "fair_odds": 2.09,
-      "implied_prob_pct": 46.9,
-      "true_prob_pct": 47.7,
-      "bookmaker_margin_pct": 17.9,
-      "ev_pct": 1.69,
+      "bet261_odds": 2.08,
+      "fair_odds": 2.06,
+      "implied_prob_pct": 48.1,
+      "true_prob_pct": 48.5,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 0.82,
       "confidence": 49,
       "setup_grade": "C",
       "risk_level": "balanced",
-      "kelly_quarter_pct": 0.37,
-      "kelly_half_pct": 0.75,
+      "kelly_quarter_pct": 0.19,
+      "kelly_half_pct": 0.38,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Trinidad-et-Tobago — Pro League). Total buts attendus λ=1.58 (Poisson P(>1.5)=47.7%). Probabilité réelle estimée à 47.7% (cote juste 2.09) contre une cote bet261.mg à 2.13 (prob. implicite 46.9%, marge bookmaker 17.9%). Value Bet détectée de +1.7% (+EV) — mise Kelly 1/4 optimale : 0.37% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Trinidad-et-Tobago — Pro League). Total buts attendus λ=1.60 (Poisson P(>1.5)=48.5%). Probabilité réelle estimée à 48.5% (cote juste 2.06) contre une cote bet261.mg à 2.08 (prob. implicite 48.1%, marge bookmaker 18.0%). Value Bet détectée de +0.8% (+EV) — mise Kelly 1/4 optimale : 0.19% du capital.",
       "metrics": {
-        "lambda_home": 0.6,
-        "lambda_away": 0.98,
+        "lambda_home": 0.61,
+        "lambda_away": 0.99,
         "top_scores": [
           [
             "0-0",
-            21.6
+            21.2
           ],
           [
             "0-1",
-            19.3
+            19.1
           ],
           [
             "1-1",
-            13.0
+            13.1
           ]
         ],
         "bookmaker_margin_pct": 17.08
