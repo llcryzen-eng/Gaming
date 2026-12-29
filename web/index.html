@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#090D16" />
+  <meta name="description" content="Bet261 Quant Pro — Terminal quantitatif de pronostics sportifs +EV, modèles Poisson/Elo, gestion de bankroll en Ariary et tickets optimisés pour bet261.mg." />
+  <title>Bet261 Quant Pro — Terminal Pronostics +EV</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- TOP TERMINAL HEADER -->
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark">B261</div>
+        <div class="brand-text">
+          <h1>BET261 QUANT <span class="brand-badge">PRO</span></h1>
+          <div class="brand-sub">
+            <span id="liveDot" class="live-dot"></span>
+            <span id="statusText">Connexion bet261.mg...</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <button class="nav-tab active" data-view="picks">📊 Pronostics</button>
+        <button class="nav-tab" data-view="tickets">🎟️ Tickets Auto</button>
+        <button class="nav-tab" data-view="bankroll">💼 Bankroll</button>
+        <button class="nav-tab" data-view="slip">🧮 Mon Ticket <span id="desktopSlipCount" class="badge badge-bplus hidden">0</span></button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="btnImportJson" class="icon-btn" title="Importer un JSON de cotes bet261.mg">📥 JSON</button>
+        <button id="btnRefresh" class="icon-btn" title="Actualiser les pronostics">↻</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APP CONTAINER -->
+  <main class="container">
+
+    <!-- KPI BAR (ALWAYS VISIBLE ON TOP) -->
+    <section class="kpi-grid" aria-label="Indicateurs clés du jour">
+      <div class="kpi-card clickable" id="kpiAplusCard" title="Filtrer les Setups A+">
+        <div class="kpi-label"><span>🔥 Setups A+</span><span class="text-emerald mono">+EV &gt; 8%</span></div>
+        <div class="kpi-value text-emerald" id="kpiAplus">—</div>
+        <div class="kpi-meta" id="kpiScanned">0 matchs analysés</div>
+      </div>
+
+      <div class="kpi-card accent-cyan">
+        <div class="kpi-label"><span>📈 Meilleure Value</span><span>Edge max</span></div>
+        <div class="kpi-value text-cyan" id="kpiBestEv">—</div>
+        <div class="kpi-meta" id="kpiTotalPicks">0 setups +EV actifs</div>
+      </div>
+
+      <div class="kpi-card accent-gold">
+        <div class="kpi-label"><span>🎯 Cote Moyenne</span><span>bet261.mg</span></div>
+        <div class="kpi-value text-gold" id="kpiAvgOdds">—</div>
+        <div class="kpi-meta" id="kpiUpdatedEat">Antananarivo (EAT)</div>
+      </div>
+
+      <div class="kpi-card accent-purple clickable" id="kpiBankrollCard" title="Gérer votre capital">
+        <div class="kpi-label"><span>💰 Capital Actuel</span><span id="kpiStrategyTag" class="mono">Kelly 1/4</span></div>
+        <div class="kpi-value" id="kpiCapital">—</div>
+        <div class="kpi-meta">Cliquez pour configurer</div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 1: PRONOSTICS DU JOUR
+         ============================================================ -->
+    <section id="view-picks" class="app-view">
+      <div class="filter-panel">
+        <div class="search-sort-row">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="search" id="searchInput" placeholder="Rechercher une équipe, ligue ou marché..." autocomplete="off" />
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Trier les pronostics">
+            <option value="ev_desc">Tri : Plus forte Value (+EV)</option>
+            <option value="grade_desc">Tri : Qualité Setup (A+ → C)</option>
+            <option value="time_asc">Tri : Heure de début (EAT)</option>
+            <option value="conf_desc">Tri : Indice de Confiance</option>
+            <option value="odds_asc">Tri : Cote croissante</option>
+            <option value="odds_desc">Tri : Cote décroissante</option>
+          </select>
+        </div>
+
+        <!-- Sport Pills (populated dynamically) -->
+        <div id="sportPills" class="pills-scroll" role="group" aria-label="Filtrer par sport"></div>
+
+        <!-- Setup Grade & Risk Level Pills -->
+        <div class="filter-subrow">
+          <div id="gradePills" class="pills-scroll" role="group" aria-label="Filtrer par Setup">
+            <button class="pill active" data-grade="ALL">Tous Setups</button>
+            <button class="pill" data-grade="A+">🔥 A+</button>
+            <button class="pill" data-grade="A">✅ A</button>
+            <button class="pill" data-grade="B+">📊 B+</button>
+            <button class="pill" data-grade="BC">⚡ B/C</button>
+          </div>
+          <div id="riskPills" class="pills-scroll" role="group" aria-label="Filtrer par Risque">
+            <button class="pill active" data-risk="ALL">Tous Risques</button>
+            <button class="pill" data-risk="safe">🟢 Safe (1.20–1.55)</button>
+            <button class="pill" data-risk="balanced">🟡 Équilibré (1.56–2.20)</button>
+            <button class="pill" data-risk="aggressive">🔴 Agressif (&gt;2.20)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-summary">
+        <span id="resultsCount">Chargement des analyses quantitatives...</span>
+        <span id="offlineBadge" class="badge badge-stats hidden">📦 Cache Hors-Ligne</span>
+      </div>
+
+      <div id="picksGrid" class="picks-grid"></div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 2: TICKETS PRÊTS À JOUER (AUTO-COMBINÉS)
+         ============================================================ -->
+    <section id="view-tickets" class="app-view hidden">
+      <div class="section-header">
+        <h2>🎟️ Tickets Prêts à Jouer — bet261.mg</h2>
+        <p>3 combinés mathématiquement optimisés chaque jour (sans doublon de match), calibrés automatiquement sur votre capital.</p>
+      </div>
+      <div id="ticketsGrid" class="tickets-grid"></div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 3: GESTION DE BANKROLL & SIMULATEUR DE GAINS
+         ============================================================ -->
+    <section id="view-bankroll" class="app-view hidden">
+      <div class="section-header">
+        <h2>💼 Gestion de Capital &amp; Critère de Kelly</h2>
+        <p>Paramétrez votre bankroll (persistée localement) pour calculer les mises optimales et gains potentiels en temps réel.</p>
+      </div>
+
+      <div class="bankroll-grid">
+        <div class="panel-card">
+          <h3>⚙️ Paramètres du Capital</h3>
+          <div class="form-group">
+            <label for="capitalInput">Capital de base disponible</label>
+            <div class="input-row">
+              <input type="number" id="capitalInput" class="form-control" min="100" step="1000" value="100000" />
+              <select id="currencySelect" class="form-control currency-select" aria-label="Devise">
+                <option value="MGA">Ar (MGA)</option>
+                <option value="EUR">€ (EUR)</option>
+                <option value="USD">$ (USD)</option>
+              </select>
+            </div>
+            <div class="preset-row" id="capitalPresets">
+              <button class="preset-btn" data-amount="20000">20 000 Ar</button>
+              <button class="preset-btn" data-amount="50000">50 000 Ar</button>
+              <button class="preset-btn" data-amount="100000">100 000 Ar</button>
+              <button class="preset-btn" data-amount="250000">250 000 Ar</button>
+              <button class="preset-btn" data-amount="500000">500 000 Ar</button>
+              <button class="preset-btn" data-amount="1000000">1 000 000 Ar</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Stratégie de mise automatique</label>
+            <div class="strategy-cards" id="strategyCards">
+              <button class="strategy-opt" data-strategy="prudent">
+                <strong>🛡️ Prudent (1–2%)</strong>
+                <span>1.5% standard, 2% sur A+. Protection maximale du capital.</span>
+              </button>
+              <button class="strategy-opt" data-strategy="standard">
+                <strong>⚖️ Standard (3–5%)</strong>
+                <span>3% standard, 5% sur A+. Croissance équilibrée.</span>
+              </button>
+              <button class="strategy-opt active" data-strategy="kelly_quarter">
+                <strong>📐 Kelly 1/4 (Pro)</strong>
+                <span>0.25 × Kelly optimal selon l'edge +EV et la cote bet261.mg.</span>
+              </button>
+              <button class="strategy-opt" data-strategy="kelly_half">
+                <strong>🚀 Kelly 1/2 (Dynamique)</strong>
+                <span>0.50 × Kelly optimal (plafonné à 8% max/pari).</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3>📈 Simulateur de Gains — Top Setups du Jour</h3>
+          <div style="overflow-x:auto;">
+            <table class="sim-table">
+              <thead>
+                <tr>
+                  <th>Match / Pari</th>
+                  <th class="num">Cote</th>
+                  <th class="num">Mise</th>
+                  <th class="num">Bénéfice Net</th>
+                </tr>
+              </thead>
+              <tbody id="bankrollSimBody"></tbody>
+            </table>
+          </div>
+          <div id="bankrollTotals" style="margin-top:12px; font-size:12.5px; color:var(--text-secondary);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 4: CONSTRUCTEUR DE TICKET (BET SLIP INTERACTIF)
+         ============================================================ -->
+    <section id="view-slip" class="app-view hidden">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <h2>🧮 Constructeur de Ticket (Bet Slip)</h2>
+          <p>Combinez vos sélections pour simuler cote totale, probabilité combinée et gain exact.</p>
+        </div>
+        <button id="btnClearSlip" class="btn btn-danger hidden">🗑️ Vider</button>
+      </div>
+
+      <div id="slipContainer"></div>
+    </section>
+
+  </main>
+
+  <!-- MANUAL JSON IMPORT MODAL (FALLBACK / POWER MODE) -->
+  <div id="jsonModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">📥 Importer des cotes bet261.mg (JSON)</h3>
+        <button id="btnCloseModal" class="modal-close" aria-label="Fermer">✕</button>
+      </div>
+      <p style="font-size:12.5px; color:var(--text-secondary); margin-bottom:10px; line-height:1.45;">
+        En cas de blocage temporaire ou pour analyser vos propres matchs, collez un JSON brut de l'API <code>bet261.mg</code> ou une liste simplifiée. Le moteur Quant recalculera immédiatement les probabilités, le <strong>+EV</strong> et les mises Kelly en local.
+      </p>
+      <textarea id="jsonInput" class="json-textarea" placeholder='[
+  {
+    "match": "Arsenal vs Chelsea",
+    "sport": "Football",
+    "competition": "Angleterre — Premier League",
+    "market": "Résultat du match",
+    "selection": "1 (Arsenal)",
+    "odds": 1.85,
+    "true_prob": 60.5,
+    "time_eat": "30/12 22:00"
+  }
+]'></textarea>
+      <div style="display:flex; gap:8px; margin-top:12px; flex-wrap:wrap;">
+        <button id="btnLoadSampleJson" class="btn btn-secondary">✨ Exemple</button>
+        <button id="btnImportMerge" class="btn btn-primary">➕ Fusionner &amp; Analyser</button>
+        <button id="btnImportReplace" class="btn btn-secondary">🔄 Remplacer tout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE BOTTOM NAVIGATION -->
+  <nav class="bottom-nav" aria-label="Navigation mobile">
+    <button class="bottom-nav-item active" data-view="picks">
+      <span class="nav-ico">📊</span>
+      <span>Pronostics</span>
+    </button>
+    <button class="bottom-nav-item" data-view="tickets">
+      <span class="nav-ico">🎟️</span>
+      <span>Tickets</span>
+    </button>
+    <button class="bottom-nav-item" data-view="bankroll">
+      <span class="nav-ico">💼</span>
+      <span>Bankroll</span>
+    </button>
+    <button class="bottom-nav-item" data-view="slip">
+      <span class="nav-ico">🧮</span>
+      <span>Mon Ticket</span>
+      <span id="mobileSlipCount" class="slip-badge hidden">0</span>
+    </button>
+  </nav>
+
+  <!-- TOAST FEEDBACK -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

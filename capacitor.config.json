@@ -1,0 +1,15 @@
+{
+  "appId": "mg.bet261.quantpro",
+  "appName": "Bet261 Quant Pro",
+  "webDir": "web",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#090D16",
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

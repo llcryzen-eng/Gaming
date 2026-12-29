@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bet261 Quant Pro</string>
+    <string name="title_activity_main">Bet261 Quant Pro</string>
+    <string name="package_name">mg.bet261.quantpro</string>
+    <string name="custom_url_scheme">mg.bet261.quantpro</string>
+</resources>
