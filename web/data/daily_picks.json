@@ -3,20 +3,20 @@
     "platform": "Bet261 Quant Pro",
     "bookmaker": "bet261.mg",
     "source_status": "live_bet261",
-    "updated_at_utc": "2026-12-29T22:38:31.832172+00:00",
-    "updated_at_eat": "30/12/2026 01:38 EAT",
+    "updated_at_utc": "2026-12-29T22:45:53.760225+00:00",
+    "updated_at_eat": "30/12/2026 01:45 EAT",
     "timezone": "Indian/Antananarivo (UTC+3)",
     "events_scanned": 232,
     "picks_count": 60,
     "espn_teams_loaded": 1452,
-    "execution_seconds": 9.17
+    "execution_seconds": 8.81
   },
   "kpis": {
     "a_plus_count": 5,
-    "a_count": 42,
+    "a_count": 43,
     "total_picks": 60,
     "best_ev_pct": 27.75,
-    "avg_odds": 3.83,
+    "avg_odds": 3.85,
     "verified_stats_picks": 12,
     "sports_breakdown": {
       "Football": 29,
@@ -124,9 +124,9 @@
       "subtitle": "Combiné offensif à très forte espérance (+EV) — petite mise conseillée (1%)",
       "risk_level": "aggressive",
       "recommended_stake_pct": 1.0,
-      "total_odds": 145.17,
-      "combined_prob_pct": 1.8,
-      "combo_ev_pct": 159.9,
+      "total_odds": 187.96,
+      "combined_prob_pct": 1.4,
+      "combo_ev_pct": 160.6,
       "legs": [
         {
           "pick_id": "88933734_score_exact_score_2_1",
@@ -151,6 +151,17 @@
           "ev_pct": 27.03
         },
         {
+          "pick_id": "88873636_r_sultat_du_match_x_match_nul",
+          "sport_icon": "🎮",
+          "match_label": "Italy (Felix) vs Netherlands (Dexter)",
+          "start_time_eat": "30/12 02:35",
+          "market": "Résultat du match",
+          "selection": "X (Match nul)",
+          "bet261_odds": 4.7,
+          "setup_grade": "A",
+          "ev_pct": 26.1
+        },
+        {
           "pick_id": "89114984_nombre_de_buts_moins_de_3_5_3_5",
           "sport_icon": "⚽",
           "match_label": "Svay Rieng vs Phnom Penh Crown FC",
@@ -160,17 +171,6 @@
           "bet261_odds": 1.61,
           "setup_grade": "A",
           "ev_pct": 27.42
-        },
-        {
-          "pick_id": "84988811_r_sultat_du_match_x_match_nul",
-          "sport_icon": "⚽",
-          "match_label": "Brisbane Roar vs Perth Glory",
-          "start_time_eat": "30/12 11:40",
-          "market": "Résultat du match",
-          "selection": "X (Match nul)",
-          "bet261_odds": 3.63,
-          "setup_grade": "A",
-          "ev_pct": 25.54
         }
       ]
     }
@@ -782,6 +782,59 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
+      "id": "88873636_r_sultat_du_match_x_match_nul",
+      "event_id": "88873636",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Italy (Felix)",
+      "away_team": "Netherlands (Dexter)",
+      "match_label": "Italy (Felix) vs Netherlands (Dexter)",
+      "start_time_utc": "2026-12-29T23:35:00+00:00",
+      "start_time_eat": "30/12 02:35",
+      "start_hour_eat": "02:35",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.7,
+      "fair_odds": 3.73,
+      "implied_prob_pct": 21.3,
+      "true_prob_pct": 26.8,
+      "bookmaker_margin_pct": 13.1,
+      "ev_pct": 26.1,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.76,
+      "kelly_half_pct": 3.53,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.81). Probabilité réelle estimée à 26.8% (cote juste 3.73) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 13.1%). Value Bet détectée de +26.1% (+EV) — mise Kelly 1/4 optimale : 1.76% du capital.",
+      "metrics": {
+        "lambda_home": 1.27,
+        "lambda_away": 1.54,
+        "top_scores": [
+          [
+            "1-1",
+            12.7
+          ],
+          [
+            "1-2",
+            9.1
+          ],
+          [
+            "0-1",
+            8.3
+          ]
+        ],
+        "bookmaker_margin_pct": 13.09
+      },
+      "bet261_url": "https://bet261.mg/sports/1003"
+    },
+    {
       "id": "84988811_r_sultat_du_match_x_match_nul",
       "event_id": "84988811",
       "sport": "Football",
@@ -1148,59 +1201,6 @@
         "bookmaker_margin_pct": 16.93
       },
       "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
-      "id": "88873615_r_sultat_du_match_x_match_nul",
-      "event_id": "88873615",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "SSC Napoli (Eduardo)",
-      "away_team": "AS Roma (Alexis)",
-      "match_label": "SSC Napoli (Eduardo) vs AS Roma (Alexis)",
-      "start_time_utc": "2026-12-29T22:45:00+00:00",
-      "start_time_eat": "30/12 01:45",
-      "start_hour_eat": "01:45",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.7,
-      "fair_odds": 3.87,
-      "implied_prob_pct": 21.3,
-      "true_prob_pct": 25.8,
-      "bookmaker_margin_pct": 13.1,
-      "ev_pct": 21.43,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.45,
-      "kelly_half_pct": 2.9,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.82). Probabilité réelle estimée à 25.8% (cote juste 3.87) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 13.1%). Value Bet détectée de +21.4% (+EV) — mise Kelly 1/4 optimale : 1.45% du capital.",
-      "metrics": {
-        "lambda_home": 1.12,
-        "lambda_away": 1.7,
-        "top_scores": [
-          [
-            "1-1",
-            12.3
-          ],
-          [
-            "1-2",
-            9.6
-          ],
-          [
-            "0-1",
-            9.2
-          ]
-        ],
-        "bookmaker_margin_pct": 13.09
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
     },
     {
       "id": "89113064_nombre_de_buts_plus_de_1_5_1_5",
@@ -1624,9 +1624,9 @@
       "home_team": "Morozova, Elizaveta",
       "away_team": "Barbulescu, Sofia Maria",
       "match_label": "Morozova, Elizaveta vs Barbulescu, Sofia Maria",
-      "start_time_utc": "2026-12-29T22:50:00+00:00",
-      "start_time_eat": "30/12 01:50",
-      "start_hour_eat": "01:50",
+      "start_time_utc": "2026-12-29T23:00:00+00:00",
+      "start_time_eat": "30/12 02:00",
+      "start_hour_eat": "02:00",
       "start_date_eat": "2026-12-30",
       "market": "Score exact",
       "selection": "Score 2:1",
@@ -1811,57 +1811,110 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
-      "id": "88532576_les_deux_quipes_marquent_non",
-      "event_id": "88532576",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Thaïlande — Première division",
-      "country": "Thaïlande",
-      "league": "Première division",
-      "home_team": "Buriram United",
-      "away_team": "BG Pathum United",
-      "match_label": "Buriram United vs BG Pathum United",
-      "start_time_utc": "2026-12-30T11:00:00+00:00",
-      "start_time_eat": "30/12 14:00",
-      "start_hour_eat": "14:00",
+      "id": "88873614_r_sultat_du_match_x_match_nul",
+      "event_id": "88873614",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Borussia Dortmund (Eric)",
+      "away_team": "SSC Napoli (Eduardo)",
+      "match_label": "Borussia Dortmund (Eric) vs SSC Napoli (Eduardo)",
+      "start_time_utc": "2026-12-29T23:30:00+00:00",
+      "start_time_eat": "30/12 02:30",
+      "start_hour_eat": "02:30",
       "start_date_eat": "2026-12-30",
-      "market": "Les deux équipes marquent",
-      "selection": "Non",
-      "bet261_odds": 1.58,
-      "fair_odds": 1.4,
-      "implied_prob_pct": 63.3,
-      "true_prob_pct": 71.6,
-      "bookmaker_margin_pct": 19.8,
-      "ev_pct": 13.14,
-      "confidence": 60,
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.4,
+      "fair_odds": 3.86,
+      "implied_prob_pct": 22.7,
+      "true_prob_pct": 25.9,
+      "bookmaker_margin_pct": 13.0,
+      "ev_pct": 14.05,
+      "confidence": 47,
       "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 5.66,
-      "kelly_half_pct": 8.0,
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.03,
+      "kelly_half_pct": 2.07,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Thaïlande — Première division). Solidité défensive détectée (P(clean sheet)=71.6%). Probabilité réelle estimée à 71.6% (cote juste 1.40) contre une cote bet261.mg à 1.58 (prob. implicite 63.3%, marge bookmaker 19.8%). Value Bet détectée de +13.1% (+EV) — mise Kelly 1/4 optimale : 5.66% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.77). Probabilité réelle estimée à 25.9% (cote juste 3.86) contre une cote bet261.mg à 4.40 (prob. implicite 22.7%, marge bookmaker 13.0%). Value Bet détectée de +14.0% (+EV) — mise Kelly 1/4 optimale : 1.03% du capital.",
       "metrics": {
-        "lambda_home": 1.82,
-        "lambda_away": 0.4,
+        "lambda_home": 1.69,
+        "lambda_away": 1.08,
         "top_scores": [
           [
+            "1-1",
+            12.3
+          ],
+          [
+            "2-1",
+            9.7
+          ],
+          [
             "1-0",
-            19.1
-          ],
-          [
-            "2-0",
-            18.0
-          ],
-          [
-            "0-0",
-            11.5
+            9.6
           ]
         ],
-        "bookmaker_margin_pct": 17.15
+        "bookmaker_margin_pct": 12.95
       },
-      "bet261_url": "https://bet261.mg/sports/101"
+      "bet261_url": "https://bet261.mg/sports/1003"
+    },
+    {
+      "id": "88873628_r_sultat_du_match_x_match_nul",
+      "event_id": "88873628",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "AS Roma (Alexis)",
+      "away_team": "Liverpool FC (Andrew)",
+      "match_label": "AS Roma (Alexis) vs Liverpool FC (Andrew)",
+      "start_time_utc": "2026-12-29T23:30:00+00:00",
+      "start_time_eat": "30/12 02:30",
+      "start_hour_eat": "02:30",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.5,
+      "fair_odds": 3.97,
+      "implied_prob_pct": 22.2,
+      "true_prob_pct": 25.2,
+      "bookmaker_margin_pct": 13.0,
+      "ev_pct": 13.43,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.96,
+      "kelly_half_pct": 1.92,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.79). Probabilité réelle estimée à 25.2% (cote juste 3.97) contre une cote bet261.mg à 4.50 (prob. implicite 22.2%, marge bookmaker 13.0%). Value Bet détectée de +13.4% (+EV) — mise Kelly 1/4 optimale : 0.96% du capital.",
+      "metrics": {
+        "lambda_home": 1.76,
+        "lambda_away": 1.03,
+        "top_scores": [
+          [
+            "1-1",
+            12.0
+          ],
+          [
+            "1-0",
+            9.9
+          ],
+          [
+            "2-1",
+            9.8
+          ]
+        ],
+        "bookmaker_margin_pct": 12.98
+      },
+      "bet261_url": "https://bet261.mg/sports/1003"
     },
     {
       "id": "88532576_nombre_de_buts_moins_de_1_5_1_5",
@@ -1881,35 +1934,35 @@
       "start_date_eat": "2026-12-30",
       "market": "Nombre de buts",
       "selection": "Moins de 1.5 (< 1.5)",
-      "bet261_odds": 3.3,
-      "fair_odds": 2.92,
-      "implied_prob_pct": 30.3,
-      "true_prob_pct": 34.3,
-      "bookmaker_margin_pct": -69.7,
-      "ev_pct": 13.09,
-      "confidence": 58,
+      "bet261_odds": 3.25,
+      "fair_odds": 2.88,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 34.8,
+      "bookmaker_margin_pct": 17.7,
+      "ev_pct": 12.95,
+      "confidence": 47,
       "setup_grade": "A",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.42,
-      "kelly_half_pct": 2.84,
+      "kelly_quarter_pct": 1.44,
+      "kelly_half_pct": 2.88,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Thaïlande — Première division). Total buts attendus λ=2.22 (Poisson P(<1.5)=34.3%). Probabilité réelle estimée à 34.3% (cote juste 2.92) contre une cote bet261.mg à 3.30 (prob. implicite 30.3%, marge bookmaker -69.7%). Value Bet détectée de +13.1% (+EV) — mise Kelly 1/4 optimale : 1.42% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Thaïlande — Première division). Total buts attendus λ=2.21 (Poisson P(<1.5)=34.8%). Probabilité réelle estimée à 34.8% (cote juste 2.88) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.7%). Value Bet détectée de +13.0% (+EV) — mise Kelly 1/4 optimale : 1.44% du capital.",
       "metrics": {
-        "lambda_home": 1.82,
+        "lambda_home": 1.81,
         "lambda_away": 0.4,
         "top_scores": [
           [
             "1-0",
-            19.1
+            19.3
           ],
           [
             "2-0",
-            18.0
+            18.1
           ],
           [
             "0-0",
-            11.5
+            11.7
           ]
         ],
         "bookmaker_margin_pct": 17.15
@@ -1954,6 +2007,59 @@
         "bookmaker_margin_pct": 18.03
       },
       "bet261_url": "https://bet261.mg/sports/103"
+    },
+    {
+      "id": "88532576_les_deux_quipes_marquent_non",
+      "event_id": "88532576",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Thaïlande — Première division",
+      "country": "Thaïlande",
+      "league": "Première division",
+      "home_team": "Buriram United",
+      "away_team": "BG Pathum United",
+      "match_label": "Buriram United vs BG Pathum United",
+      "start_time_utc": "2026-12-30T11:00:00+00:00",
+      "start_time_eat": "30/12 14:00",
+      "start_hour_eat": "14:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.55,
+      "fair_odds": 1.39,
+      "implied_prob_pct": 64.5,
+      "true_prob_pct": 72.1,
+      "bookmaker_margin_pct": 20.1,
+      "ev_pct": 11.72,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 5.33,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Thaïlande — Première division). Solidité défensive détectée (P(clean sheet)=72.1%). Probabilité réelle estimée à 72.1% (cote juste 1.39) contre une cote bet261.mg à 1.55 (prob. implicite 64.5%, marge bookmaker 20.1%). Value Bet détectée de +11.7% (+EV) — mise Kelly 1/4 optimale : 5.33% du capital.",
+      "metrics": {
+        "lambda_home": 1.81,
+        "lambda_away": 0.4,
+        "top_scores": [
+          [
+            "1-0",
+            19.3
+          ],
+          [
+            "2-0",
+            18.1
+          ],
+          [
+            "0-0",
+            11.7
+          ]
+        ],
+        "bookmaker_margin_pct": 17.15
+      },
+      "bet261_url": "https://bet261.mg/sports/101"
     },
     {
       "id": "88873612_r_sultat_du_match_x_match_nul",
@@ -2009,59 +2115,6 @@
       "bet261_url": "https://bet261.mg/sports/1003"
     },
     {
-      "id": "88873625_r_sultat_du_match_x_match_nul",
-      "event_id": "88873625",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Atletico Madrid (Panther)",
-      "away_team": "Liverpool FC (Andrew)",
-      "match_label": "Atletico Madrid (Panther) vs Liverpool FC (Andrew)",
-      "start_time_utc": "2026-12-29T22:45:00+00:00",
-      "start_time_eat": "30/12 01:45",
-      "start_hour_eat": "01:45",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.2,
-      "fair_odds": 3.82,
-      "implied_prob_pct": 23.8,
-      "true_prob_pct": 26.2,
-      "bookmaker_margin_pct": 13.4,
-      "ev_pct": 9.84,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.77,
-      "kelly_half_pct": 1.54,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.75). Probabilité réelle estimée à 26.2% (cote juste 3.82) contre une cote bet261.mg à 4.20 (prob. implicite 23.8%, marge bookmaker 13.4%). Value Bet détectée de +9.8% (+EV) — mise Kelly 1/4 optimale : 0.77% du capital.",
-      "metrics": {
-        "lambda_home": 1.67,
-        "lambda_away": 1.08,
-        "top_scores": [
-          [
-            "1-1",
-            12.5
-          ],
-          [
-            "1-0",
-            9.8
-          ],
-          [
-            "2-1",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 13.36
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
-    },
-    {
       "id": "89049767_nombre_de_buts_plus_de_1_5_1_5",
       "event_id": "89049767",
       "sport": "Football",
@@ -2113,45 +2166,6 @@
         "bookmaker_margin_pct": 17.29
       },
       "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
-      "id": "88728791_score_exact_score_2_1",
-      "event_id": "88728791",
-      "sport": "Tennis",
-      "sport_id": 103,
-      "sport_icon": "🎾",
-      "competition": "UTR Men — UTR PTT Melbourne Men 01",
-      "country": "UTR Men",
-      "league": "UTR PTT Melbourne Men 01",
-      "home_team": "Kos, Dorian",
-      "away_team": "Caruana, Flynn",
-      "match_label": "Kos, Dorian vs Caruana, Flynn",
-      "start_time_utc": "2026-12-29T23:00:00+00:00",
-      "start_time_eat": "30/12 02:00",
-      "start_hour_eat": "02:00",
-      "start_date_eat": "2026-12-30",
-      "market": "Score exact",
-      "selection": "Score 2:1",
-      "bet261_odds": 6.2,
-      "fair_odds": 5.75,
-      "implied_prob_pct": 16.1,
-      "true_prob_pct": 17.4,
-      "bookmaker_margin_pct": 18.0,
-      "ev_pct": 7.8,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.37,
-      "kelly_half_pct": 0.75,
-      "model_used": "Modèle Binomial / Cross-Market",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Melbourne Men 01). Modèle Binomial Sets Bo3 (P(set J1)=37.2%, P(2:1)=17.4%). Probabilité réelle estimée à 17.4% (cote juste 5.75) contre une cote bet261.mg à 6.20 (prob. implicite 16.1%, marge bookmaker 18.0%). Value Bet détectée de +7.8% (+EV) — mise Kelly 1/4 optimale : 0.37% du capital.",
-      "metrics": {
-        "elo_home": 1500,
-        "elo_away": 1500,
-        "bookmaker_margin_pct": 17.95
-      },
-      "bet261_url": "https://bet261.mg/sports/103"
     },
     {
       "id": "88873611_r_sultat_du_match_x_match_nul",
@@ -2336,6 +2350,45 @@
         "bookmaker_margin_pct": 12.88
       },
       "bet261_url": "https://bet261.mg/sports/1003"
+    },
+    {
+      "id": "88728791_score_exact_score_2_1",
+      "event_id": "88728791",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Melbourne Men 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Melbourne Men 01",
+      "home_team": "Kos, Dorian",
+      "away_team": "Caruana, Flynn",
+      "match_label": "Kos, Dorian vs Caruana, Flynn",
+      "start_time_utc": "2026-12-29T23:00:00+00:00",
+      "start_time_eat": "30/12 02:00",
+      "start_hour_eat": "02:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Score exact",
+      "selection": "Score 2:1",
+      "bet261_odds": 6.4,
+      "fair_odds": 6.09,
+      "implied_prob_pct": 15.6,
+      "true_prob_pct": 16.4,
+      "bookmaker_margin_pct": 18.2,
+      "ev_pct": 5.07,
+      "confidence": 45,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.23,
+      "kelly_half_pct": 0.47,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Melbourne Men 01). Modèle Binomial Sets Bo3 (P(set J1)=35.7%, P(2:1)=16.4%). Probabilité réelle estimée à 16.4% (cote juste 6.09) contre une cote bet261.mg à 6.40 (prob. implicite 15.6%, marge bookmaker 18.2%). Value Bet détectée de +5.1% (+EV) — mise Kelly 1/4 optimale : 0.23% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 17.84
+      },
+      "bet261_url": "https://bet261.mg/sports/103"
     },
     {
       "id": "88744452_score_exact_score_2_1",
@@ -2720,59 +2773,6 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
-      "id": "89178747_r_sultat_du_match_x_match_nul",
-      "event_id": "89178747",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "Real Betis (Furious)",
-      "away_team": "Real Madrid (Eros)",
-      "match_label": "Real Betis (Furious) vs Real Madrid (Eros)",
-      "start_time_utc": "2026-12-29T22:45:00+00:00",
-      "start_time_eat": "30/12 01:45",
-      "start_hour_eat": "01:45",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.35,
-      "fair_odds": 3.26,
-      "implied_prob_pct": 29.9,
-      "true_prob_pct": 30.6,
-      "bookmaker_margin_pct": 13.1,
-      "ev_pct": 2.62,
-      "confidence": 45,
-      "setup_grade": "B+",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.28,
-      "kelly_half_pct": 0.56,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (GT Sports League — GT Leagues). Correction Dixon-Coles petits scores (λ total=2.06). Probabilité réelle estimée à 30.6% (cote juste 3.26) contre une cote bet261.mg à 3.35 (prob. implicite 29.9%, marge bookmaker 13.1%). Value Bet détectée de +2.6% (+EV) — mise Kelly 1/4 optimale : 0.28% du capital.",
-      "metrics": {
-        "lambda_home": 0.74,
-        "lambda_away": 1.32,
-        "top_scores": [
-          [
-            "0-1",
-            15.8
-          ],
-          [
-            "0-0",
-            13.8
-          ],
-          [
-            "1-1",
-            13.5
-          ]
-        ],
-        "bookmaker_margin_pct": 13.06
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
-    },
-    {
       "id": "88933737_score_exact_score_1_2",
       "event_id": "88933737",
       "sport": "Tennis",
@@ -2823,9 +2823,9 @@
       "home_team": "Chunduru, Prathinav",
       "away_team": "Gupte, Saahil",
       "match_label": "Chunduru, Prathinav vs Gupte, Saahil",
-      "start_time_utc": "2026-12-29T22:50:00+00:00",
-      "start_time_eat": "30/12 01:50",
-      "start_hour_eat": "01:50",
+      "start_time_utc": "2026-12-29T23:00:00+00:00",
+      "start_time_eat": "30/12 02:00",
+      "start_hour_eat": "02:00",
       "start_date_eat": "2026-12-30",
       "market": "Score exact",
       "selection": "Score 1:2",
