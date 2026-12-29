@@ -3,28 +3,28 @@
     "platform": "Bet261 Quant Pro",
     "bookmaker": "bet261.mg",
     "source_status": "live_bet261",
-    "updated_at_utc": "2026-12-29T22:27:46.597103+00:00",
-    "updated_at_eat": "30/12/2026 01:27 EAT",
+    "updated_at_utc": "2026-12-29T22:36:37.679168+00:00",
+    "updated_at_eat": "30/12/2026 01:36 EAT",
     "timezone": "Indian/Antananarivo (UTC+3)",
-    "events_scanned": 233,
-    "picks_count": 59,
+    "events_scanned": 232,
+    "picks_count": 60,
     "espn_teams_loaded": 1452,
-    "execution_seconds": 4.66
+    "execution_seconds": 7.7
   },
   "kpis": {
-    "a_plus_count": 4,
-    "a_count": 44,
-    "total_picks": 59,
+    "a_plus_count": 5,
+    "a_count": 42,
+    "total_picks": 60,
     "best_ev_pct": 27.75,
-    "avg_odds": 3.91,
-    "verified_stats_picks": 10,
+    "avg_odds": 3.83,
+    "verified_stats_picks": 12,
     "sports_breakdown": {
-      "Football": 28,
-      "Hockey sur glace": 1,
-      "Basketball": 1,
+      "Football": 29,
+      "Basketball": 3,
       "Football américain": 1,
-      "Tennis": 20,
-      "eSports": 8
+      "Tennis": 19,
+      "eSports": 7,
+      "Hockey sur glace": 1
     }
   },
   "tickets": [
@@ -124,9 +124,9 @@
       "subtitle": "Combiné offensif à très forte espérance (+EV) — petite mise conseillée (1%)",
       "risk_level": "aggressive",
       "recommended_stake_pct": 1.0,
-      "total_odds": 215.96,
-      "combined_prob_pct": 1.2,
-      "combo_ev_pct": 162.6,
+      "total_odds": 145.17,
+      "combined_prob_pct": 1.8,
+      "combo_ev_pct": 159.9,
       "legs": [
         {
           "pick_id": "88933734_score_exact_score_2_1",
@@ -138,17 +138,6 @@
           "bet261_odds": 5.4,
           "setup_grade": "A",
           "ev_pct": 27.75
-        },
-        {
-          "pick_id": "88730867_score_exact_score_1_2",
-          "sport_icon": "🎾",
-          "match_label": "Budko, Daria vs Putilina, Anna",
-          "start_time_eat": "30/12 01:40",
-          "market": "Score exact",
-          "selection": "Score 1:2",
-          "bet261_odds": 5.4,
-          "setup_grade": "A",
-          "ev_pct": 26.91
         },
         {
           "pick_id": "88744416_score_exact_score_1_2",
@@ -171,6 +160,17 @@
           "bet261_odds": 1.61,
           "setup_grade": "A",
           "ev_pct": 27.42
+        },
+        {
+          "pick_id": "84988811_r_sultat_du_match_x_match_nul",
+          "sport_icon": "⚽",
+          "match_label": "Brisbane Roar vs Perth Glory",
+          "start_time_eat": "30/12 11:40",
+          "market": "Résultat du match",
+          "selection": "X (Match nul)",
+          "bet261_odds": 3.63,
+          "setup_grade": "A",
+          "ev_pct": 25.54
         }
       ]
     }
@@ -283,43 +283,82 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
-      "id": "89123289_r_sultat_du_match_1_lethbridge_hurricanes",
-      "event_id": "89123289",
-      "sport": "Hockey sur glace",
-      "sport_id": 111,
-      "sport_icon": "🏒",
-      "competition": "Canada — WHL",
-      "country": "Canada",
-      "league": "WHL",
-      "home_team": "Lethbridge Hurricanes",
-      "away_team": "Calgary Hitmen",
-      "match_label": "Lethbridge Hurricanes vs Calgary Hitmen",
+      "id": "85255113_r_sultat_du_match_1_dallas_mavericks",
+      "event_id": "85255113",
+      "sport": "Basketball",
+      "sport_id": 102,
+      "sport_icon": "🏀",
+      "competition": "Etats-Unis — NBA",
+      "country": "Etats-Unis",
+      "league": "NBA",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Miami Heat",
+      "match_label": "Dallas Mavericks vs Miami Heat",
       "start_time_utc": "2026-12-30T01:00:00+00:00",
       "start_time_eat": "30/12 04:00",
       "start_hour_eat": "04:00",
       "start_date_eat": "2026-12-30",
       "market": "Résultat du match",
-      "selection": "1 (Lethbridge Hurricanes)",
-      "bet261_odds": 2.95,
-      "fair_odds": 2.62,
-      "implied_prob_pct": 33.9,
-      "true_prob_pct": 38.1,
-      "bookmaker_margin_pct": 20.1,
-      "ev_pct": 12.45,
-      "confidence": 83,
+      "selection": "1 (Dallas Mavericks)",
+      "bet261_odds": 2.15,
+      "fair_odds": 1.94,
+      "implied_prob_pct": 46.5,
+      "true_prob_pct": 51.6,
+      "bookmaker_margin_pct": 1.2,
+      "ev_pct": 10.89,
+      "confidence": 93,
       "setup_grade": "A+",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.6,
-      "kelly_half_pct": 3.19,
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 2.37,
+      "kelly_half_pct": 4.74,
       "model_used": "Elo Power Rating + Stats ESPN",
       "stats_verified": true,
-      "analysis": "Lethbridge Hurricanes (29V-6D, diff +2.0/m) face à Calgary Hitmen (15V-20D, diff -1.1/m). Power Rating Elo (1570 vs 1484). Probabilité réelle estimée à 38.1% (cote juste 2.62) contre une cote bet261.mg à 2.95 (prob. implicite 33.9%, marge bookmaker 20.1%). Value Bet détectée de +12.5% (+EV) — mise Kelly 1/4 optimale : 1.60% du capital.",
+      "analysis": "Dallas Mavericks (19V-11D, diff +2.6/m) face à Miami Heat (20V-12D, diff +0.0/m). Power Rating Elo (1536 vs 1521). Probabilité réelle estimée à 51.6% (cote juste 1.94) contre une cote bet261.mg à 2.15 (prob. implicite 46.5%, marge bookmaker 1.2%). Value Bet détectée de +10.9% (+EV) — mise Kelly 1/4 optimale : 2.37% du capital.",
       "metrics": {
-        "elo_home": 1570,
-        "elo_away": 1484,
-        "bookmaker_margin_pct": 20.11
+        "elo_home": 1536,
+        "elo_away": 1521,
+        "bookmaker_margin_pct": 1.16
       },
-      "bet261_url": "https://bet261.mg/sports/111"
+      "bet261_url": "https://bet261.mg/sports/102"
+    },
+    {
+      "id": "85255114_r_sultat_du_match_1_memphis_grizzlies",
+      "event_id": "85255114",
+      "sport": "Basketball",
+      "sport_id": 102,
+      "sport_icon": "🏀",
+      "competition": "Etats-Unis — NBA",
+      "country": "Etats-Unis",
+      "league": "NBA",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "match_label": "Memphis Grizzlies vs San Antonio Spurs",
+      "start_time_utc": "2026-12-30T01:00:00+00:00",
+      "start_time_eat": "30/12 04:00",
+      "start_hour_eat": "04:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "1 (Memphis Grizzlies)",
+      "bet261_odds": 2.5,
+      "fair_odds": 2.27,
+      "implied_prob_pct": 40.0,
+      "true_prob_pct": 44.0,
+      "bookmaker_margin_pct": 1.7,
+      "ev_pct": 9.99,
+      "confidence": 94,
+      "setup_grade": "A+",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.67,
+      "kelly_half_pct": 3.33,
+      "model_used": "Elo Power Rating + Stats ESPN",
+      "stats_verified": true,
+      "analysis": "Memphis Grizzlies (22V-12D, diff +6.7/m) face à San Antonio Spurs (28V-6D, diff +10.5/m). Power Rating Elo (1549 vs 1600). Probabilité réelle estimée à 44.0% (cote juste 2.27) contre une cote bet261.mg à 2.50 (prob. implicite 40.0%, marge bookmaker 1.7%). Value Bet détectée de +10.0% (+EV) — mise Kelly 1/4 optimale : 1.67% du capital.",
+      "metrics": {
+        "elo_home": 1549,
+        "elo_away": 1600,
+        "bookmaker_margin_pct": 1.73
+      },
+      "bet261_url": "https://bet261.mg/sports/102"
     },
     {
       "id": "88435139_r_sultat_du_match_2_fc_alverca_sad",
@@ -690,45 +729,6 @@
       "bet261_url": "https://bet261.mg/sports/103"
     },
     {
-      "id": "88730867_score_exact_score_1_2",
-      "event_id": "88730867",
-      "sport": "Tennis",
-      "sport_id": 103,
-      "sport_icon": "🎾",
-      "competition": "UTR Women — UTR PTT Waco Women 01",
-      "country": "UTR Women",
-      "league": "UTR PTT Waco Women 01",
-      "home_team": "Budko, Daria",
-      "away_team": "Putilina, Anna",
-      "match_label": "Budko, Daria vs Putilina, Anna",
-      "start_time_utc": "2026-12-29T22:40:00+00:00",
-      "start_time_eat": "30/12 01:40",
-      "start_hour_eat": "01:40",
-      "start_date_eat": "2026-12-30",
-      "market": "Score exact",
-      "selection": "Score 1:2",
-      "bet261_odds": 5.4,
-      "fair_odds": 4.25,
-      "implied_prob_pct": 18.5,
-      "true_prob_pct": 23.5,
-      "bookmaker_margin_pct": 18.4,
-      "ev_pct": 26.91,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.53,
-      "kelly_half_pct": 3.06,
-      "model_used": "Modèle Binomial / Cross-Market",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Women — UTR PTT Waco Women 01). Modèle Binomial Sets Bo3 (P(set J1)=52.8%, P(1:2)=23.5%). Probabilité réelle estimée à 23.5% (cote juste 4.25) contre une cote bet261.mg à 5.40 (prob. implicite 18.5%, marge bookmaker 18.4%). Value Bet détectée de +26.9% (+EV) — mise Kelly 1/4 optimale : 1.53% du capital.",
-      "metrics": {
-        "elo_home": 1500,
-        "elo_away": 1500,
-        "bookmaker_margin_pct": 18.14
-      },
-      "bet261_url": "https://bet261.mg/sports/103"
-    },
-    {
       "id": "89066059_nombre_de_buts_plus_de_1_5_1_5",
       "event_id": "89066059",
       "sport": "Football",
@@ -927,6 +927,59 @@
       "bet261_url": "https://bet261.mg/sports/103"
     },
     {
+      "id": "88873619_r_sultat_du_match_x_match_nul",
+      "event_id": "88873619",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Borussia Dortmund (Eric)",
+      "away_team": "Liverpool FC (Andrew)",
+      "match_label": "Borussia Dortmund (Eric) vs Liverpool FC (Andrew)",
+      "start_time_utc": "2026-12-29T23:15:00+00:00",
+      "start_time_eat": "30/12 02:15",
+      "start_hour_eat": "02:15",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.9,
+      "fair_odds": 3.98,
+      "implied_prob_pct": 20.4,
+      "true_prob_pct": 25.1,
+      "bookmaker_margin_pct": 12.5,
+      "ev_pct": 23.04,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.48,
+      "kelly_half_pct": 2.95,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.85). Probabilité réelle estimée à 25.1% (cote juste 3.98) contre une cote bet261.mg à 4.90 (prob. implicite 20.4%, marge bookmaker 12.5%). Value Bet détectée de +23.0% (+EV) — mise Kelly 1/4 optimale : 1.48% du capital.",
+      "metrics": {
+        "lambda_home": 1.78,
+        "lambda_away": 1.07,
+        "top_scores": [
+          [
+            "1-1",
+            11.9
+          ],
+          [
+            "2-1",
+            9.8
+          ],
+          [
+            "1-0",
+            9.5
+          ]
+        ],
+        "bookmaker_margin_pct": 12.53
+      },
+      "bet261_url": "https://bet261.mg/sports/1003"
+    },
+    {
       "id": "88728792_score_exact_score_2_1",
       "event_id": "88728792",
       "sport": "Tennis",
@@ -1095,59 +1148,6 @@
         "bookmaker_margin_pct": 16.93
       },
       "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
-      "id": "88873616_r_sultat_du_match_x_match_nul",
-      "event_id": "88873616",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Borussia Dortmund (Eric)",
-      "away_team": "AS Roma (Alexis)",
-      "match_label": "Borussia Dortmund (Eric) vs AS Roma (Alexis)",
-      "start_time_utc": "2026-12-29T22:30:00+00:00",
-      "start_time_eat": "30/12 01:30",
-      "start_hour_eat": "01:30",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.6,
-      "fair_odds": 3.76,
-      "implied_prob_pct": 21.7,
-      "true_prob_pct": 26.6,
-      "bookmaker_margin_pct": 13.1,
-      "ev_pct": 22.29,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.55,
-      "kelly_half_pct": 3.1,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.8). Probabilité réelle estimée à 26.6% (cote juste 3.76) contre une cote bet261.mg à 4.60 (prob. implicite 21.7%, marge bookmaker 13.1%). Value Bet détectée de +22.3% (+EV) — mise Kelly 1/4 optimale : 1.55% du capital.",
-      "metrics": {
-        "lambda_home": 1.2,
-        "lambda_away": 1.6,
-        "top_scores": [
-          [
-            "1-1",
-            12.6
-          ],
-          [
-            "1-2",
-            9.3
-          ],
-          [
-            "0-1",
-            8.8
-          ]
-        ],
-        "bookmaker_margin_pct": 13.12
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
     },
     {
       "id": "88873615_r_sultat_du_match_x_match_nul",
@@ -1415,6 +1415,59 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
+      "id": "89047600_r_sultat_du_match_x_match_nul",
+      "event_id": "89047600",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Trinidad-et-Tobago — Pro League",
+      "country": "Trinidad-et-Tobago",
+      "league": "Pro League",
+      "home_team": "Point Fortin",
+      "away_team": "FC Cunupia",
+      "match_label": "Point Fortin vs FC Cunupia",
+      "start_time_utc": "2026-12-30T00:00:00+00:00",
+      "start_time_eat": "30/12 03:00",
+      "start_hour_eat": "03:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.25,
+      "fair_odds": 2.74,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 36.5,
+      "bookmaker_margin_pct": 17.1,
+      "ev_pct": 18.75,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.08,
+      "kelly_half_pct": 4.17,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Trinidad-et-Tobago — Pro League). Correction Dixon-Coles petits scores (λ total=1.58). Probabilité réelle estimée à 36.5% (cote juste 2.74) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.1%). Value Bet détectée de +18.8% (+EV) — mise Kelly 1/4 optimale : 2.08% du capital.",
+      "metrics": {
+        "lambda_home": 0.6,
+        "lambda_away": 0.98,
+        "top_scores": [
+          [
+            "0-0",
+            21.6
+          ],
+          [
+            "0-1",
+            19.3
+          ],
+          [
+            "1-1",
+            13.0
+          ]
+        ],
+        "bookmaker_margin_pct": 17.08
+      },
+      "bet261_url": "https://bet261.mg/sports/101"
+    },
+    {
       "id": "88730587_nombre_de_buts_plus_de_1_5_1_5",
       "event_id": "88730587",
       "sport": "Football",
@@ -1560,112 +1613,6 @@
       "bet261_url": "https://bet261.mg/sports/101"
     },
     {
-      "id": "89047600_r_sultat_du_match_x_match_nul",
-      "event_id": "89047600",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Trinidad-et-Tobago — Pro League",
-      "country": "Trinidad-et-Tobago",
-      "league": "Pro League",
-      "home_team": "Point Fortin",
-      "away_team": "FC Cunupia",
-      "match_label": "Point Fortin vs FC Cunupia",
-      "start_time_utc": "2026-12-30T00:00:00+00:00",
-      "start_time_eat": "30/12 03:00",
-      "start_hour_eat": "03:00",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.2,
-      "fair_odds": 2.71,
-      "implied_prob_pct": 31.2,
-      "true_prob_pct": 36.9,
-      "bookmaker_margin_pct": 16.9,
-      "ev_pct": 18.07,
-      "confidence": 54,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 2.05,
-      "kelly_half_pct": 4.11,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Trinidad-et-Tobago — Pro League). Correction Dixon-Coles petits scores (λ total=1.56). Probabilité réelle estimée à 36.9% (cote juste 2.71) contre une cote bet261.mg à 3.20 (prob. implicite 31.2%, marge bookmaker 16.9%). Value Bet détectée de +18.1% (+EV) — mise Kelly 1/4 optimale : 2.05% du capital.",
-      "metrics": {
-        "lambda_home": 0.6,
-        "lambda_away": 0.96,
-        "top_scores": [
-          [
-            "0-0",
-            21.9
-          ],
-          [
-            "0-1",
-            19.1
-          ],
-          [
-            "1-1",
-            13.1
-          ]
-        ],
-        "bookmaker_margin_pct": 16.95
-      },
-      "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
-      "id": "88961810_nombre_de_buts_plus_de_1_5_1_5",
-      "event_id": "88961810",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "Atletico Madrid (David)",
-      "away_team": "Villarreal CF (Lio)",
-      "match_label": "Atletico Madrid (David) vs Villarreal CF (Lio)",
-      "start_time_utc": "2026-12-29T22:30:00+00:00",
-      "start_time_eat": "30/12 01:30",
-      "start_hour_eat": "01:30",
-      "start_date_eat": "2026-12-30",
-      "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 1.62,
-      "fair_odds": 1.37,
-      "implied_prob_pct": 61.7,
-      "true_prob_pct": 72.9,
-      "bookmaker_margin_pct": 13.8,
-      "ev_pct": 18.05,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 7.28,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (GT Sports League — GT Leagues). Total buts attendus λ=2.53 (Poisson P(>1.5)=72.9%). Probabilité réelle estimée à 72.9% (cote juste 1.37) contre une cote bet261.mg à 1.62 (prob. implicite 61.7%, marge bookmaker 13.8%). Value Bet détectée de +18.1% (+EV) — mise Kelly 1/4 optimale : 7.28% du capital.",
-      "metrics": {
-        "lambda_home": 1.15,
-        "lambda_away": 1.38,
-        "top_scores": [
-          [
-            "1-1",
-            13.7
-          ],
-          [
-            "0-1",
-            10.0
-          ],
-          [
-            "0-0",
-            9.0
-          ]
-        ],
-        "bookmaker_margin_pct": 13.0
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
-    },
-    {
       "id": "88730853_score_exact_score_2_1",
       "event_id": "88730853",
       "sport": "Tennis",
@@ -1677,9 +1624,9 @@
       "home_team": "Morozova, Elizaveta",
       "away_team": "Barbulescu, Sofia Maria",
       "match_label": "Morozova, Elizaveta vs Barbulescu, Sofia Maria",
-      "start_time_utc": "2026-12-29T22:40:00+00:00",
-      "start_time_eat": "30/12 01:40",
-      "start_hour_eat": "01:40",
+      "start_time_utc": "2026-12-29T22:50:00+00:00",
+      "start_time_eat": "30/12 01:50",
+      "start_hour_eat": "01:50",
       "start_date_eat": "2026-12-30",
       "market": "Score exact",
       "selection": "Score 2:1",
@@ -2009,55 +1956,108 @@
       "bet261_url": "https://bet261.mg/sports/103"
     },
     {
-      "id": "88873608_r_sultat_du_match_x_match_nul",
-      "event_id": "88873608",
+      "id": "88873612_r_sultat_du_match_x_match_nul",
+      "event_id": "88873612",
       "sport": "eSports",
       "sport_id": 1003,
       "sport_icon": "🎮",
       "competition": "eAdriatic League",
       "country": "eAdriatic League",
       "league": "eAdriatic League",
-      "home_team": "SSC Napoli (Eduardo)",
-      "away_team": "Atletico Madrid (Panther)",
-      "match_label": "SSC Napoli (Eduardo) vs Atletico Madrid (Panther)",
-      "start_time_utc": "2026-12-29T22:30:00+00:00",
-      "start_time_eat": "30/12 01:30",
-      "start_hour_eat": "01:30",
+      "home_team": "Atletico Madrid (Panther)",
+      "away_team": "AS Roma (Alexis)",
+      "match_label": "Atletico Madrid (Panther) vs AS Roma (Alexis)",
+      "start_time_utc": "2026-12-29T23:15:00+00:00",
+      "start_time_eat": "30/12 02:15",
+      "start_hour_eat": "02:15",
+      "start_date_eat": "2026-12-30",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.0,
+      "fair_odds": 3.6,
+      "implied_prob_pct": 25.0,
+      "true_prob_pct": 27.8,
+      "bookmaker_margin_pct": 12.8,
+      "ev_pct": 11.02,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.92,
+      "kelly_half_pct": 1.84,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.7). Probabilité réelle estimée à 27.8% (cote juste 3.60) contre une cote bet261.mg à 4.00 (prob. implicite 25.0%, marge bookmaker 12.8%). Value Bet détectée de +11.0% (+EV) — mise Kelly 1/4 optimale : 0.92% du capital.",
+      "metrics": {
+        "lambda_home": 1.32,
+        "lambda_away": 1.38,
+        "top_scores": [
+          [
+            "1-1",
+            13.2
+          ],
+          [
+            "1-2",
+            8.5
+          ],
+          [
+            "0-1",
+            8.3
+          ]
+        ],
+        "bookmaker_margin_pct": 12.83
+      },
+      "bet261_url": "https://bet261.mg/sports/1003"
+    },
+    {
+      "id": "88873625_r_sultat_du_match_x_match_nul",
+      "event_id": "88873625",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Atletico Madrid (Panther)",
+      "away_team": "Liverpool FC (Andrew)",
+      "match_label": "Atletico Madrid (Panther) vs Liverpool FC (Andrew)",
+      "start_time_utc": "2026-12-29T22:45:00+00:00",
+      "start_time_eat": "30/12 01:45",
+      "start_hour_eat": "01:45",
       "start_date_eat": "2026-12-30",
       "market": "Résultat du match",
       "selection": "X (Match nul)",
       "bet261_odds": 4.2,
-      "fair_odds": 3.84,
+      "fair_odds": 3.82,
       "implied_prob_pct": 23.8,
-      "true_prob_pct": 26.1,
-      "bookmaker_margin_pct": 13.2,
-      "ev_pct": 9.51,
+      "true_prob_pct": 26.2,
+      "bookmaker_margin_pct": 13.4,
+      "ev_pct": 9.84,
       "confidence": 47,
       "setup_grade": "A",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.74,
-      "kelly_half_pct": 1.49,
+      "kelly_quarter_pct": 0.77,
+      "kelly_half_pct": 1.54,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.75). Probabilité réelle estimée à 26.1% (cote juste 3.84) contre une cote bet261.mg à 4.20 (prob. implicite 23.8%, marge bookmaker 13.2%). Value Bet détectée de +9.5% (+EV) — mise Kelly 1/4 optimale : 0.74% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.75). Probabilité réelle estimée à 26.2% (cote juste 3.82) contre une cote bet261.mg à 4.20 (prob. implicite 23.8%, marge bookmaker 13.4%). Value Bet détectée de +9.8% (+EV) — mise Kelly 1/4 optimale : 0.77% du capital.",
       "metrics": {
-        "lambda_home": 1.07,
-        "lambda_away": 1.68,
+        "lambda_home": 1.67,
+        "lambda_away": 1.08,
         "top_scores": [
           [
             "1-1",
-            12.4
+            12.5
           ],
           [
-            "0-1",
-            9.9
+            "1-0",
+            9.8
           ],
           [
-            "1-2",
+            "2-1",
             9.6
           ]
         ],
-        "bookmaker_margin_pct": 13.2
+        "bookmaker_margin_pct": 13.36
       },
       "bet261_url": "https://bet261.mg/sports/1003"
     },
@@ -2113,59 +2113,6 @@
         "bookmaker_margin_pct": 17.29
       },
       "bet261_url": "https://bet261.mg/sports/101"
-    },
-    {
-      "id": "88873625_r_sultat_du_match_x_match_nul",
-      "event_id": "88873625",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Atletico Madrid (Panther)",
-      "away_team": "Liverpool FC (Andrew)",
-      "match_label": "Atletico Madrid (Panther) vs Liverpool FC (Andrew)",
-      "start_time_utc": "2026-12-29T22:45:00+00:00",
-      "start_time_eat": "30/12 01:45",
-      "start_hour_eat": "01:45",
-      "start_date_eat": "2026-12-30",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.1,
-      "fair_odds": 3.8,
-      "implied_prob_pct": 24.4,
-      "true_prob_pct": 26.3,
-      "bookmaker_margin_pct": 13.3,
-      "ev_pct": 7.95,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.64,
-      "kelly_half_pct": 1.28,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.73). Probabilité réelle estimée à 26.3% (cote juste 3.80) contre une cote bet261.mg à 4.10 (prob. implicite 24.4%, marge bookmaker 13.3%). Value Bet détectée de +8.0% (+EV) — mise Kelly 1/4 optimale : 0.64% du capital.",
-      "metrics": {
-        "lambda_home": 1.65,
-        "lambda_away": 1.08,
-        "top_scores": [
-          [
-            "1-1",
-            12.6
-          ],
-          [
-            "1-0",
-            9.9
-          ],
-          [
-            "2-1",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 13.28
-      },
-      "bet261_url": "https://bet261.mg/sports/1003"
     },
     {
       "id": "88728791_score_exact_score_2_1",
@@ -2225,37 +2172,37 @@
       "market": "Résultat du match",
       "selection": "X (Match nul)",
       "bet261_odds": 3.9,
-      "fair_odds": 3.62,
+      "fair_odds": 3.63,
       "implied_prob_pct": 25.6,
       "true_prob_pct": 27.6,
-      "bookmaker_margin_pct": 13.4,
-      "ev_pct": 7.73,
+      "bookmaker_margin_pct": 13.1,
+      "ev_pct": 7.57,
       "confidence": 47,
       "setup_grade": "A",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.67,
-      "kelly_half_pct": 1.33,
+      "kelly_quarter_pct": 0.65,
+      "kelly_half_pct": 1.3,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.68). Probabilité réelle estimée à 27.6% (cote juste 3.62) contre une cote bet261.mg à 3.90 (prob. implicite 25.6%, marge bookmaker 13.4%). Value Bet détectée de +7.7% (+EV) — mise Kelly 1/4 optimale : 0.67% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.69). Probabilité réelle estimée à 27.6% (cote juste 3.63) contre une cote bet261.mg à 3.90 (prob. implicite 25.6%, marge bookmaker 13.1%). Value Bet détectée de +7.6% (+EV) — mise Kelly 1/4 optimale : 0.65% du capital.",
       "metrics": {
-        "lambda_home": 1.46,
-        "lambda_away": 1.22,
+        "lambda_home": 1.48,
+        "lambda_away": 1.21,
         "top_scores": [
           [
             "1-1",
-            13.2
+            13.1
           ],
           [
             "1-0",
-            9.0
+            9.1
           ],
           [
             "2-1",
-            8.9
+            9.0
           ]
         ],
-        "bookmaker_margin_pct": 13.36
+        "bookmaker_margin_pct": 13.13
       },
       "bet261_url": "https://bet261.mg/sports/1003"
     },
@@ -2520,6 +2467,45 @@
         "bookmaker_margin_pct": 10.13
       },
       "bet261_url": "https://bet261.mg/sports/101"
+    },
+    {
+      "id": "89123289_vainqueur_prolongations_et_tirs_au_but_inclus_1_lethbridge_hurricanes",
+      "event_id": "89123289",
+      "sport": "Hockey sur glace",
+      "sport_id": 111,
+      "sport_icon": "🏒",
+      "competition": "Canada — WHL",
+      "country": "Canada",
+      "league": "WHL",
+      "home_team": "Lethbridge Hurricanes",
+      "away_team": "Calgary Hitmen",
+      "match_label": "Lethbridge Hurricanes vs Calgary Hitmen",
+      "start_time_utc": "2026-12-30T01:00:00+00:00",
+      "start_time_eat": "30/12 04:00",
+      "start_hour_eat": "04:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Vainqueur (prolongations et tirs au but inclus)",
+      "selection": "1 (Lethbridge Hurricanes)",
+      "bet261_odds": 2.13,
+      "fair_odds": 2.06,
+      "implied_prob_pct": 46.9,
+      "true_prob_pct": 48.5,
+      "bookmaker_margin_pct": 19.9,
+      "ev_pct": 3.27,
+      "confidence": 78,
+      "setup_grade": "B+",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 0.72,
+      "kelly_half_pct": 1.45,
+      "model_used": "Elo Power Rating + Stats ESPN",
+      "stats_verified": true,
+      "analysis": "Lethbridge Hurricanes (29V-6D, diff +2.0/m) face à Calgary Hitmen (15V-20D, diff -1.1/m). Power Rating Elo (1570 vs 1484). Probabilité réelle estimée à 48.5% (cote juste 2.06) contre une cote bet261.mg à 2.13 (prob. implicite 46.9%, marge bookmaker 19.9%). Value Bet détectée de +3.3% (+EV) — mise Kelly 1/4 optimale : 0.72% du capital.",
+      "metrics": {
+        "elo_home": 1570,
+        "elo_away": 1484,
+        "bookmaker_margin_pct": 19.94
+      },
+      "bet261_url": "https://bet261.mg/sports/111"
     },
     {
       "id": "88859269_r_sultat_du_match_x_match_nul",
@@ -2837,9 +2823,9 @@
       "home_team": "Chunduru, Prathinav",
       "away_team": "Gupte, Saahil",
       "match_label": "Chunduru, Prathinav vs Gupte, Saahil",
-      "start_time_utc": "2026-12-29T22:40:00+00:00",
-      "start_time_eat": "30/12 01:40",
-      "start_hour_eat": "01:40",
+      "start_time_utc": "2026-12-29T22:50:00+00:00",
+      "start_time_eat": "30/12 01:50",
+      "start_hour_eat": "01:50",
       "start_date_eat": "2026-12-30",
       "market": "Score exact",
       "selection": "Score 1:2",
@@ -2980,6 +2966,59 @@
         "bookmaker_margin_pct": 18.33
       },
       "bet261_url": "https://bet261.mg/sports/103"
+    },
+    {
+      "id": "89047600_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89047600",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Trinidad-et-Tobago — Pro League",
+      "country": "Trinidad-et-Tobago",
+      "league": "Pro League",
+      "home_team": "Point Fortin",
+      "away_team": "FC Cunupia",
+      "match_label": "Point Fortin vs FC Cunupia",
+      "start_time_utc": "2026-12-30T00:00:00+00:00",
+      "start_time_eat": "30/12 03:00",
+      "start_hour_eat": "03:00",
+      "start_date_eat": "2026-12-30",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 2.13,
+      "fair_odds": 2.09,
+      "implied_prob_pct": 46.9,
+      "true_prob_pct": 47.7,
+      "bookmaker_margin_pct": 17.9,
+      "ev_pct": 1.69,
+      "confidence": 49,
+      "setup_grade": "C",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 0.37,
+      "kelly_half_pct": 0.75,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Trinidad-et-Tobago — Pro League). Total buts attendus λ=1.58 (Poisson P(>1.5)=47.7%). Probabilité réelle estimée à 47.7% (cote juste 2.09) contre une cote bet261.mg à 2.13 (prob. implicite 46.9%, marge bookmaker 17.9%). Value Bet détectée de +1.7% (+EV) — mise Kelly 1/4 optimale : 0.37% du capital.",
+      "metrics": {
+        "lambda_home": 0.6,
+        "lambda_away": 0.98,
+        "top_scores": [
+          [
+            "0-0",
+            21.6
+          ],
+          [
+            "0-1",
+            19.3
+          ],
+          [
+            "1-1",
+            13.0
+          ]
+        ],
+        "bookmaker_margin_pct": 17.08
+      },
+      "bet261_url": "https://bet261.mg/sports/101"
     }
   ]
 }
