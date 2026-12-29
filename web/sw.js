@@ -1,11 +1,13 @@
-const CACHE_NAME = 'bet261-quant-pro-v1';
+const CACHE_NAME = 'bet261-quant-pro-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
   './styles.css',
+  './auth.js',
   './app.js',
   './manifest.json',
-  './data/daily_picks.json'
+  './data/daily_picks.json',
+  './data/app_config.json'
 ];
 
 self.addEventListener('install', (event) => {
@@ -28,8 +30,8 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
 
-  // Network-first for daily_picks.json so fresh 3h updates load whenever online
-  if (req.url.includes('daily_picks.json')) {
+  // Network-first for live picks and admin pricing config
+  if (req.url.includes('daily_picks.json') || req.url.includes('app_config.json')) {
     event.respondWith(
       fetch(req)
         .then((res) => {

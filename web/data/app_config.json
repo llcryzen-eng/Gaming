@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-29T22:45:00Z",
+  "trial_days": 7,
+  "plans": {
+    "monthly": {
+      "code_prefix": "M30",
+      "label": "Abonnement Mensuel",
+      "duration_days": 30,
+      "price_mga": 25000,
+      "badge": "Populaire",
+      "description": "Accès complet 30 jours : tous les Setups A+, modèles Poisson/Elo, 3 Tickets Auto & Bankroll Kelly."
+    },
+    "annual": {
+      "code_prefix": "Y365",
+      "label": "Abonnement Annuel",
+      "duration_days": 365,
+      "price_mga": 200000,
+      "badge": "Économisez 33%",
+      "description": "Accès complet 12 mois + mises à jour prioritaires toutes les 3h sur Web & APK Android."
+    },
+    "lifetime": {
+      "code_prefix": "LIFE",
+      "label": "Accès À Vie (VIP)",
+      "duration_days": 36500,
+      "price_mga": 500000,
+      "badge": "VIP Illimité",
+      "description": "Paiement unique, accès illimité à vie à toutes les versions et analyses Bet261 Quant Pro."
+    }
+  },
+  "payment_info": {
+    "mvola": "034 XX XXX XX (Modifier dans Admin)",
+    "orange_money": "032 XX XXX XX (Modifier dans Admin)",
+    "airtel_money": "033 XX XXX XX (Modifier dans Admin)",
+    "whatsapp": "",
+    "note": "Après paiement Mobile Money, envoyez la capture à l'administrateur pour recevoir votre code d'activation."
+  }
+}
