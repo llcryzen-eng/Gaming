@@ -148,7 +148,7 @@
           <button class="nav-tab active" data-client-view="picks">📊 Pronostics</button>
           <button class="nav-tab" data-client-view="tickets">🎟️ Tickets Auto</button>
           <button class="nav-tab" data-client-view="bankroll">💼 Bankroll</button>
-          <button class="nav-tab" data-client-view="slip">🧮 Mon Ticket <span id="desktopSlipCount" class="badge badge-bplus hidden">0</span></button>
+          <button class="nav-tab" data-client-view="slip">🎯 Mes Paris <span id="desktopSlipCount" class="badge badge-bplus hidden">0</span></button>
         </nav>
 
         <div class="header-actions">
@@ -229,12 +229,18 @@
         <div id="picksGrid" class="picks-grid"></div>
       </section>
 
-      <!-- CLIENT VIEW 2: TICKETS AUTO -->
+      <!-- CLIENT VIEW 2: TICKETS AUTO (INDIVIDUELS & COMBINÉS) -->
       <section id="cview-tickets" class="client-view hidden">
         <div class="section-header">
-          <h2>🎟️ Tickets Prêts à Jouer — bet261.mg</h2>
-          <p>3 combinés mathématiquement optimisés chaque jour, calibrés sur votre capital en Ariary.</p>
+          <h2>🎟️ Sélections Prêtes à Jouer — bet261.mg</h2>
+          <p>Jouez en <strong>Paris Individuels (Simples)</strong> ou en <strong>Combinés</strong> selon votre préférence, calibrés sur votre capital.</p>
         </div>
+
+        <div id="ticketsModeSwitch" class="mode-switch" role="tablist" aria-label="Type de sélection">
+          <button type="button" class="mode-switch-btn active" data-tickets-mode="single">🎯 Paris Individuels (Simples)</button>
+          <button type="button" class="mode-switch-btn" data-tickets-mode="combo">🔗 Tickets Combinés</button>
+        </div>
+
         <div id="ticketsGrid" class="tickets-grid"></div>
       </section>
 
@@ -302,15 +308,40 @@
         </div>
       </section>
 
-      <!-- CLIENT VIEW 4: BET SLIP -->
+      <!-- CLIENT VIEW 4: MES PARIS (INDIVIDUELS OU COMBINÉ) -->
       <section id="cview-slip" class="client-view hidden">
         <div class="section-header" style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
           <div>
-            <h2>🧮 Constructeur de Ticket (Bet Slip)</h2>
-            <p>Simulez votre combiné en temps réel : cote cumulée, probabilité combinée et gain exact.</p>
+            <h2>🎯 Mes Paris (Mon Ticket)</h2>
+            <p>Gérez vos paris en <strong>Individuel (Simple)</strong> ou en <strong>Combiné</strong>, ajustez vos mises et ouvrez chaque match en 1 clic sur bet261.mg.</p>
           </div>
           <button id="btnClearSlip" class="btn btn-danger hidden">🗑️ Vider</button>
         </div>
+
+        <!-- Bet261 Account Quick-Connect & Placement Bridge -->
+        <div id="bet261BridgeCard" class="bet261-bridge-card">
+          <div class="bet261-bridge-top">
+            <div>
+              <div class="bet261-bridge-title">⚡ Placement Rapide sur votre compte bet261.mg</div>
+              <div class="bet261-bridge-note">
+                Connectez-vous une fois à votre compte sur <strong>bet261.mg</strong> dans votre navigateur : chaque bouton <strong>« ⚡ Placer ce pari »</strong> ouvre directement la fiche exacte du match et copie votre mise en Ar.
+                <span style="opacity:0.85;">(Par sécurité, bet261.mg n'autorise pas de débit automatique externe sans votre validation.)</span>
+              </div>
+            </div>
+          </div>
+          <div class="bet261-bridge-actions">
+            <a class="btn btn-secondary" style="flex:0 1 auto; padding:7px 12px; font-size:12px;" href="https://bet261.mg/login" target="_blank" rel="noopener noreferrer">🔐 Connexion bet261.mg ↗</a>
+            <a class="btn btn-secondary" style="flex:0 1 auto; padding:7px 12px; font-size:12px;" href="https://bet261.mg/myaccount" target="_blank" rel="noopener noreferrer">💳 Mon Solde bet261 ↗</a>
+            <button type="button" id="btnSyncBankrollQuick" class="btn btn-secondary" style="flex:0 1 auto; padding:7px 12px; font-size:12px;">💰 Régler mon Capital</button>
+          </div>
+        </div>
+
+        <!-- Mode Switch: Paris Individuels vs Combiné -->
+        <div id="slipModeSwitch" class="mode-switch" role="tablist" aria-label="Mode de pari">
+          <button type="button" class="mode-switch-btn active" data-slip-mode="single">🎯 Paris Individuels (Simples)</button>
+          <button type="button" class="mode-switch-btn" data-slip-mode="combo">🔗 Pari Combiné</button>
+        </div>
+
         <div id="slipContainer"></div>
       </section>
     </main>
@@ -330,8 +361,8 @@
         <span>Bankroll</span>
       </button>
       <button class="bottom-nav-item" data-client-view="slip">
-        <span class="nav-ico">🧮</span>
-        <span>Mon Ticket</span>
+        <span class="nav-ico">🎯</span>
+        <span>Mes Paris</span>
         <span id="mobileSlipCount" class="slip-badge hidden">0</span>
       </button>
     </nav>

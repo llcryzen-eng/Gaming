@@ -14,6 +14,9 @@
     CACHE: 'b261_quant_cache_v1',
     BANKROLL: 'b261_quant_bankroll_v1',
     SLIP: 'b261_quant_slip_v1',
+    SLIP_MODE: 'b261_quant_slip_mode_v1',
+    SINGLE_STAKES: 'b261_quant_single_stakes_v1',
+    BET_STATUSES: 'b261_quant_bet_status_v1',
   };
 
   const CURRENCY_CONFIG = {
@@ -34,6 +37,8 @@
     data: null,
     isOfflineCache: false,
     activeView: 'picks',
+    ticketsMode: 'single', // 'single' | 'combo'
+    slipMode: loadSlipMode(), // 'single' | 'combo'
     filters: {
       sport: 'ALL',
       grade: 'ALL',
@@ -43,6 +48,8 @@
     },
     bankroll: loadBankroll(),
     slip: loadSlip(),
+    singleStakes: loadJsonMap(STORAGE_KEYS.SINGLE_STAKES),
+    betStatuses: loadJsonMap(STORAGE_KEYS.BET_STATUSES),
     customSlipStake: null,
   };
 
@@ -75,6 +82,80 @@
     try {
       localStorage.setItem(STORAGE_KEYS.SLIP, JSON.stringify(state.slip));
     } catch (_) {}
+  }
+
+  function loadSlipMode() {
+    try {
+      const m = localStorage.getItem(STORAGE_KEYS.SLIP_MODE);
+      if (m === 'combo' || m === 'single') return m;
+    } catch (_) {}
+    return 'single';
+  }
+
+  function saveSlipMode() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.SLIP_MODE, state.slipMode);
+    } catch (_) {}
+  }
+
+  function loadJsonMap(key) {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(key));
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    } catch (_) {}
+    return {};
+  }
+
+  function saveSingleStakes() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.SINGLE_STAKES, JSON.stringify(state.singleStakes));
+    } catch (_) {}
+  }
+
+  function saveBetStatuses() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.BET_STATUSES, JSON.stringify(state.betStatuses));
+    } catch (_) {}
+  }
+
+  function getBet261MatchUrl(pick) {
+    if (pick && pick.event_id && /^\d+$/.test(String(pick.event_id))) {
+      return `https://bet261.mg/sports/event/${pick.event_id}`;
+    }
+    return (pick && pick.bet261_url) || 'https://bet261.mg/sports';
+  }
+
+  function getSingleStake(pick) {
+    const custom = Number(state.singleStakes[pick.id]);
+    if (custom > 0) return custom;
+    return computeRecommendedStake(pick).stake;
+  }
+
+  function placeBetOnBet261(pick, stakeAmount) {
+    const url = getBet261MatchUrl(pick);
+    const stake = Number(stakeAmount) > 0 ? Number(stakeAmount) : getSingleStake(pick);
+    const summary = `${pick.match_label} (${pick.start_time_eat}) | ${pick.market}: ${pick.selection} @ ${Number(pick.bet261_odds).toFixed(2)} | Mise: ${formatMoney(stake)}`;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary).catch(() => {});
+      }
+    } catch (_) {}
+    // Auto-add to Mes Paris & mark as placed if not already won/lost
+    const existing = state.slip.find((s) => s.id === pick.id);
+    if (!existing) {
+      state.slip.push(pick);
+      saveSlip();
+    }
+    const curStatus = state.betStatuses[pick.id];
+    if (!curStatus || curStatus === 'pending') {
+      state.betStatuses[pick.id] = 'placed';
+      saveBetStatuses();
+    }
+    updateSlipBadges();
+    renderPicks();
+    renderSlip();
+    window.open(url, '_blank', 'noopener,noreferrer');
+    showToast(`⚡ Match ouvert sur bet261.mg • Mise ${formatMoney(stake)} copiée !`);
   }
 
   // ------------------------------------------------------------------------
@@ -447,11 +528,11 @@
 
           <div class="pick-actions">
             <button class="btn btn-primary btn-toggle-slip ${inSlip ? 'added' : ''}" data-id="${escapeHtml(p.id)}">
-              ${inSlip ? '✓ Dans mon Ticket' : '➕ Ajouter au Ticket'}
+              ${inSlip ? '✓ Dans Mes Paris' : '➕ Mes Paris'}
             </button>
-            <a class="btn btn-secondary" href="${escapeHtml(p.bet261_url || 'https://bet261.mg/sports')}" target="_blank" rel="noopener noreferrer">
-              bet261.mg ↗
-            </a>
+            <button type="button" class="btn btn-secondary btn-place-direct" data-id="${escapeHtml(p.id)}">
+              ⚡ Placer ↗
+            </button>
           </div>
         </article>`;
     }).join('');
@@ -459,14 +540,134 @@
     grid.querySelectorAll('.btn-toggle-slip').forEach((btn) => {
       btn.addEventListener('click', () => toggleSlipPick(btn.dataset.id));
     });
+    grid.querySelectorAll('.btn-place-direct').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const found = list.find((x) => x.id === btn.dataset.id);
+        if (found) placeBetOnBet261(found, computeRecommendedStake(found).stake);
+      });
+    });
   }
 
   function renderTickets() {
-    const tickets = (state.data && state.data.tickets) || [];
     const grid = document.getElementById('ticketsGrid');
+    // Sync segmented switcher UI
+    document.querySelectorAll('#ticketsModeSwitch .mode-switch-btn').forEach((b) => {
+      b.classList.toggle('active', b.dataset.ticketsMode === state.ticketsMode);
+    });
 
+    if (state.ticketsMode === 'single') {
+      const picks = (state.data && state.data.picks) || [];
+      if (!picks.length) {
+        grid.innerHTML = `<div class="slip-empty" style="grid-column:1/-1;"><div class="slip-empty-icon">🎯</div><p>Aucun pari individuel disponible pour le moment.</p></div>`;
+        return;
+      }
+
+      // Select Top 6 distinct-match single picks (prioritizing A+ / A / highest EV)
+      const seenEv = new Set();
+      const topSingles = [];
+      for (const p of picks) {
+        if (seenEv.has(p.event_id)) continue;
+        seenEv.add(p.event_id);
+        topSingles.push(p);
+        if (topSingles.length >= 6) break;
+      }
+
+      const slipIds = new Set(state.slip.map((s) => s.id));
+      grid.innerHTML = `
+        <div class="panel-card" style="grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; padding:12px 14px;">
+          <div>
+            <strong style="font-size:13.5px; color:var(--emerald-bright);">🎯 Top ${topSingles.length} Paris Individuels du Jour (100% Simples)</strong>
+            <div style="font-size:11.5px; color:var(--text-secondary);">Chaque pari se joue séparément sur bet261.mg — pas besoin de combiné, variance réduite.</div>
+          </div>
+          <button type="button" id="btnLoadTopSingles" class="btn btn-primary" style="flex:0 1 auto;">➕ Charger les ${Math.min(4, topSingles.length)} meilleurs dans Mes Paris</button>
+        </div>
+        ${topSingles.map((p) => {
+          const calc = computeRecommendedStake(p);
+          const inSlip = slipIds.has(p.id);
+          return `
+            <article class="ticket-card ${escapeHtml(p.risk_level)}">
+              <div class="ticket-head">
+                <div>
+                  <div class="ticket-title">${escapeHtml(p.sport_icon || '🏆')} ${escapeHtml(p.match_label)}</div>
+                  <div class="ticket-subtitle">${escapeHtml(p.competition)} • 🕒 ${escapeHtml(p.start_time_eat)} EAT</div>
+                </div>
+                <div class="ticket-odds-total">${Number(p.bet261_odds).toFixed(2)}</div>
+              </div>
+
+              <div class="badges-row">
+                ${gradeBadgeHtml(p.setup_grade)}
+                ${riskBadgeHtml(p.risk_level)}
+                <span class="badge badge-aplus">+EV +${Number(p.ev_pct).toFixed(1)}%</span>
+              </div>
+
+              <div class="ticket-leg">
+                <div class="leg-left">
+                  <div class="leg-match">${escapeHtml(p.market)}</div>
+                  <div class="leg-market"><strong>${escapeHtml(p.selection)}</strong> • Prob. réelle ${Number(p.true_prob_pct).toFixed(1)}%</div>
+                </div>
+                <div class="leg-odds">${Number(p.bet261_odds).toFixed(2)}</div>
+              </div>
+
+              <div class="bankroll-preview">
+                <div class="bp-item">
+                  <span>Mise (${calc.pct}%)</span>
+                  <strong>${formatMoney(calc.stake)}</strong>
+                </div>
+                <div class="bp-item">
+                  <span>Gain Brut</span>
+                  <strong>${formatMoney(calc.gross)}</strong>
+                </div>
+                <div class="bp-item profit">
+                  <span>Bénéfice Net</span>
+                  <strong>+${formatMoney(calc.net)}</strong>
+                </div>
+              </div>
+
+              <div class="pick-actions">
+                <button type="button" class="btn btn-primary btn-add-single-ticket ${inSlip ? 'added' : ''}" data-pick-id="${escapeHtml(p.id)}">
+                  ${inSlip ? '✓ Dans Mes Paris' : '➕ Mes Paris'}
+                </button>
+                <button type="button" class="btn btn-secondary btn-place-single-ticket" data-pick-id="${escapeHtml(p.id)}">
+                  ⚡ Placer ↗
+                </button>
+              </div>
+            </article>`;
+        }).join('')}`;
+
+      const loadAllBtn = document.getElementById('btnLoadTopSingles');
+      if (loadAllBtn) {
+        loadAllBtn.addEventListener('click', () => {
+          const batch = topSingles.slice(0, 4);
+          state.slip = [...batch];
+          state.slipMode = 'single';
+          saveSlip();
+          saveSlipMode();
+          renderPicks();
+          renderTickets();
+          renderSlip();
+          updateSlipBadges();
+          switchView('slip');
+          showToast(`🎯 ${batch.length} paris individuels chargés dans Mes Paris`);
+        });
+      }
+      grid.querySelectorAll('.btn-add-single-ticket').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          toggleSlipPick(btn.dataset.pickId);
+          renderTickets();
+        });
+      });
+      grid.querySelectorAll('.btn-place-single-ticket').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const found = topSingles.find((x) => x.id === btn.dataset.pickId);
+          if (found) placeBetOnBet261(found, computeRecommendedStake(found).stake);
+        });
+      });
+      return;
+    }
+
+    const tickets = (state.data && state.data.tickets) || [];
     if (!tickets.length) {
-      grid.innerHTML = `<div class="slip-empty"><div class="slip-empty-icon">🎟️</div><p>Aucun ticket combiné disponible pour le moment.</p></div>`;
+      grid.innerHTML = `<div class="slip-empty" style="grid-column:1/-1;"><div class="slip-empty-icon">🎟️</div><p>Aucun ticket combiné disponible pour le moment.</p></div>`;
       return;
     }
 
@@ -521,18 +722,18 @@
           </div>
 
           <div class="pick-actions">
-            <button class="btn btn-primary btn-load-ticket" data-ticket-id="${escapeHtml(t.id)}">
-              🧮 Charger dans mon Ticket
+            <button class="btn btn-primary btn-load-ticket" data-ticket-id="${escapeHtml(t.id)}" data-mode="combo">
+              🔗 En Combiné
             </button>
-            <a class="btn btn-secondary" href="https://bet261.mg/sports" target="_blank" rel="noopener noreferrer">
-              Jouer ↗
-            </a>
+            <button class="btn btn-secondary btn-load-ticket" data-ticket-id="${escapeHtml(t.id)}" data-mode="single">
+              🎯 En Simples
+            </button>
           </div>
         </article>`;
     }).join('');
 
     grid.querySelectorAll('.btn-load-ticket').forEach((btn) => {
-      btn.addEventListener('click', () => loadTicketIntoSlip(btn.dataset.ticketId));
+      btn.addEventListener('click', () => loadTicketIntoSlip(btn.dataset.ticketId, btn.dataset.mode || 'combo'));
     });
   }
 
@@ -597,7 +798,7 @@
     const idx = state.slip.findIndex((s) => s.id === pickId);
     if (idx >= 0) {
       state.slip.splice(idx, 1);
-      showToast('Retiré de votre ticket');
+      showToast('Retiré de Mes Paris');
     } else {
       const pick = ((state.data && state.data.picks) || []).find((p) => p.id === pickId);
       if (!pick) return;
@@ -608,7 +809,7 @@
         showToast('🔄 Sélection remplacée sur ce match');
       } else {
         state.slip.push(pick);
-        showToast(`➕ Ajouté au ticket (${state.slip.length})`);
+        showToast(`➕ Ajouté à Mes Paris (${state.slip.length})`);
       }
     }
     saveSlip();
@@ -617,7 +818,7 @@
     updateSlipBadges();
   }
 
-  function loadTicketIntoSlip(ticketId) {
+  function loadTicketIntoSlip(ticketId, targetMode = 'combo') {
     const ticket = ((state.data && state.data.tickets) || []).find((t) => t.id === ticketId);
     if (!ticket) return;
     const allPicks = (state.data && state.data.picks) || [];
@@ -628,13 +829,16 @@
     }
     if (loaded.length) {
       state.slip = loaded;
+      state.slipMode = targetMode === 'single' ? 'single' : 'combo';
       state.customSlipStake = null;
       saveSlip();
+      saveSlipMode();
       renderPicks();
       renderSlip();
       updateSlipBadges();
       switchView('slip');
-      showToast(`🎟️ ${ticket.title} chargé (${loaded.length} matchs)`);
+      const modeTxt = state.slipMode === 'single' ? 'en Paris Individuels' : 'en Combiné';
+      showToast(`🎟️ ${ticket.title} chargé ${modeTxt} (${loaded.length} matchs)`);
     }
   }
 
@@ -657,21 +861,298 @@
     }
   }
 
+  function syncSlipModeUI() {
+    document.querySelectorAll('#slipModeSwitch .mode-switch-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.slipMode === state.slipMode);
+    });
+  }
+
+  function computeSingleTotals() {
+    let totalStake = 0;
+    let totalGross = 0;
+    let totalExpectedProfit = 0;
+    let wonCount = 0;
+    let lostCount = 0;
+    let placedCount = 0;
+    let realizedPnl = 0;
+
+    for (const p of state.slip) {
+      const stake = getSingleStake(p);
+      const odds = Number(p.bet261_odds) || 1;
+      const gross = stake * odds;
+      const evPct = Number(p.ev_pct) || 0;
+      const st = state.betStatuses[p.id] || 'pending';
+
+      totalStake += stake;
+      totalGross += gross;
+      totalExpectedProfit += stake * (evPct / 100);
+
+      if (st === 'placed') placedCount++;
+      if (st === 'won') {
+        wonCount++;
+        realizedPnl += gross - stake;
+      } else if (st === 'lost') {
+        lostCount++;
+        realizedPnl -= stake;
+      }
+    }
+
+    const totalNet = totalGross - totalStake;
+    const cap = Math.max(1, Number(state.bankroll.capital) || 100000);
+    const expoPct = (totalStake / cap) * 100;
+    return { totalStake, totalGross, totalNet, totalExpectedProfit, expoPct, wonCount, lostCount, placedCount, realizedPnl };
+  }
+
+  function updateSingleSummaryDOM() {
+    const t = computeSingleTotals();
+    const elTotalStake = document.getElementById('singleTotalStakeVal');
+    const elExpo = document.getElementById('singleExpoPctVal');
+    const elGross = document.getElementById('singleTotalGrossVal');
+    const elNet = document.getElementById('singleTotalNetVal');
+    const elEv = document.getElementById('singleTotalEvVal');
+    const elPnlWrap = document.getElementById('singleRealizedPnlBox');
+
+    if (elTotalStake) elTotalStake.textContent = formatMoney(t.totalStake);
+    if (elExpo) elExpo.textContent = `${t.expoPct.toFixed(1)}% du capital`;
+    if (elGross) elGross.textContent = formatMoney(t.totalGross);
+    if (elNet) elNet.textContent = `+${formatMoney(t.totalNet)}`;
+    if (elEv) elEv.textContent = `${t.totalExpectedProfit >= 0 ? '+' : ''}${formatMoney(t.totalExpectedProfit)}`;
+    if (elPnlWrap) {
+      if (t.wonCount > 0 || t.lostCount > 0) {
+        const sign = t.realizedPnl >= 0 ? '+' : '';
+        const cls = t.realizedPnl >= 0 ? 'text-emerald' : 'text-red';
+        elPnlWrap.classList.remove('hidden');
+        elPnlWrap.innerHTML = `Bilan suivi : <strong>✅ ${t.wonCount} gagné(s)</strong> • <strong>❌ ${t.lostCount} perdu(s)</strong> → P&amp;L réel : <strong class="mono ${cls}">${sign}${formatMoney(t.realizedPnl)}</strong>`;
+      } else {
+        elPnlWrap.classList.add('hidden');
+      }
+    }
+  }
+
   function renderSlip() {
+    syncSlipModeUI();
     const container = document.getElementById('slipContainer');
     if (!state.slip.length) {
       container.innerHTML = `
         <div class="slip-empty">
-          <div class="slip-empty-icon">🧮</div>
-          <h3 style="color:var(--text-primary); margin-bottom:6px;">Votre Bet Slip est vide</h3>
-          <p style="font-size:13px; margin-bottom:14px;">Ajoutez des pronostics depuis l'onglet <strong>Pronostics</strong> ou chargez un <strong>Ticket Auto</strong>.</p>
-          <button class="btn btn-primary" style="flex:none;" id="btnGoToPicks">📊 Explorer les Setups +EV</button>
+          <div class="slip-empty-icon">🎯</div>
+          <h3 style="color:var(--text-primary); margin-bottom:6px;">Aucun pari dans « Mes Paris »</h3>
+          <p style="font-size:13px; margin-bottom:14px;">Ajoutez vos pronostics depuis <strong>Pronostics</strong> ou chargez des <strong>Paris Individuels</strong> / <strong>Tickets</strong> — vous pouvez jouer chaque pari séparément ou en combiné.</p>
+          <button class="btn btn-primary" style="flex:none;" id="btnGoToPicks">📊 Explorer les Pronostics +EV</button>
         </div>`;
       const goBtn = document.getElementById('btnGoToPicks');
       if (goBtn) goBtn.addEventListener('click', () => switchView('picks'));
       return;
     }
 
+    if (state.slipMode === 'single') {
+      renderSingleBetsSlip(container);
+    } else {
+      renderComboSlip(container);
+    }
+  }
+
+  function renderSingleBetsSlip(container) {
+    const isMga = state.bankroll.currency === 'MGA';
+    const quickStakes = isMga ? [2000, 5000, 10000, 25000] : [5, 10, 25, 50];
+    const sym = (CURRENCY_CONFIG[state.bankroll.currency] || CURRENCY_CONFIG.MGA).symbol;
+    const totals = computeSingleTotals();
+
+    container.innerHTML = `
+      <div class="uniform-stake-bar">
+        <span><strong>Même mise pour tous :</strong></span>
+        ${quickStakes.map((amt) => `<button type="button" class="preset-btn btn-uniform-stake" data-amount="${amt}">${amt.toLocaleString('fr-FR')} ${sym}</button>`).join('')}
+        <button type="button" class="preset-btn btn-reset-kelly" style="border-color:rgba(52,211,153,0.45); color:var(--emerald-bright);">↺ Mises Kelly Auto</button>
+      </div>
+
+      <div class="single-bet-list">
+        ${state.slip.map((p) => {
+          const stake = getSingleStake(p);
+          const odds = Number(p.bet261_odds) || 1;
+          const gross = stake * odds;
+          const net = gross - stake;
+          const status = state.betStatuses[p.id] || 'pending';
+          const kellyRec = computeRecommendedStake(p);
+
+          return `
+            <article class="single-bet-card status-${escapeHtml(status)}" data-pick-id="${escapeHtml(p.id)}">
+              <div class="single-bet-head">
+                <div class="leg-left">
+                  <div class="leg-match">${escapeHtml(p.sport_icon || '🏆')} ${escapeHtml(p.match_label)}</div>
+                  <div class="leg-market">
+                    ${escapeHtml(p.market)} : <strong>${escapeHtml(p.selection)}</strong> • 🕒 ${escapeHtml(p.start_time_eat)} EAT
+                  </div>
+                  <div style="margin-top:5px; display:flex; gap:5px; flex-wrap:wrap;">
+                    ${gradeBadgeHtml(p.setup_grade)}
+                    <span class="badge badge-aplus">+EV +${Number(p.ev_pct).toFixed(1)}%</span>
+                    <span class="badge badge-stats">Kelly conseillé : ${formatMoney(kellyRec.stake)}</span>
+                  </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <div class="leg-odds">${odds.toFixed(2)}</div>
+                  <button type="button" class="modal-close btn-remove-leg" data-id="${escapeHtml(p.id)}" title="Retirer de Mes Paris">✕</button>
+                </div>
+              </div>
+
+              <div class="single-bet-stake-row">
+                <div class="single-stake-field">
+                  <label>Mise (${escapeHtml(sym)})</label>
+                  <input type="number" class="single-stake-input" data-id="${escapeHtml(p.id)}" min="1" step="${isMga ? 500 : 1}" value="${stake}" />
+                </div>
+                <div class="bp-item">
+                  <span>Gain Brut</span>
+                  <strong class="single-gross-val" data-id="${escapeHtml(p.id)}">${formatMoney(gross)}</strong>
+                </div>
+                <div class="bp-item profit">
+                  <span>Bénéfice Net</span>
+                  <strong class="single-net-val" data-id="${escapeHtml(p.id)}">+${formatMoney(net)}</strong>
+                </div>
+              </div>
+
+              <div class="single-bet-footer">
+                <div class="status-pills" role="group" aria-label="Statut du pari">
+                  <button type="button" class="status-pill ${status === 'pending' ? 'active' : ''}" data-id="${escapeHtml(p.id)}" data-status="pending">⏳ À jouer</button>
+                  <button type="button" class="status-pill ${status === 'placed' ? 'active' : ''}" data-id="${escapeHtml(p.id)}" data-status="placed">🚀 Placé</button>
+                  <button type="button" class="status-pill ${status === 'won' ? 'active' : ''}" data-id="${escapeHtml(p.id)}" data-status="won">✅ Gagné</button>
+                  <button type="button" class="status-pill ${status === 'lost' ? 'active' : ''}" data-id="${escapeHtml(p.id)}" data-status="lost">❌ Perdu</button>
+                </div>
+                <button type="button" class="btn btn-primary btn-place-single-bet" data-id="${escapeHtml(p.id)}" style="flex:0 1 auto; padding:8px 12px; font-size:12px;">
+                  ⚡ Placer sur bet261.mg ↗
+                </button>
+              </div>
+            </article>`;
+        }).join('')}
+      </div>
+
+      <div class="slip-summary-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; gap:8px; flex-wrap:wrap;">
+          <strong style="font-size:15px;">🎯 Récapitulatif — ${state.slip.length} Pari${state.slip.length > 1 ? 's' : ''} Individuel${state.slip.length > 1 ? 's' : ''}</strong>
+          <span class="badge badge-safe" id="singleExpoPctVal">${totals.expoPct.toFixed(1)}% du capital</span>
+        </div>
+
+        <div class="slip-stats-grid">
+          <div class="slip-stat">
+            <span>Mise Totale Engagée</span>
+            <strong class="text-gold" id="singleTotalStakeVal">${formatMoney(totals.totalStake)}</strong>
+          </div>
+          <div class="slip-stat">
+            <span>Espérance (+EV Théorique)</span>
+            <strong class="text-emerald" id="singleTotalEvVal">${totals.totalExpectedProfit >= 0 ? '+' : ''}${formatMoney(totals.totalExpectedProfit)}</strong>
+          </div>
+          <div class="slip-stat">
+            <span>Gain Brut Max (si tous passent)</span>
+            <strong class="text-cyan" id="singleTotalGrossVal">${formatMoney(totals.totalGross)}</strong>
+          </div>
+          <div class="slip-stat">
+            <span>Bénéfice Net Max</span>
+            <strong class="text-emerald" id="singleTotalNetVal">+${formatMoney(totals.totalNet)}</strong>
+          </div>
+        </div>
+
+        <div id="singleRealizedPnlBox" class="${(totals.wonCount > 0 || totals.lostCount > 0) ? '' : 'hidden'}" style="margin-bottom:12px; padding:9px 11px; border-radius:9px; background:rgba(7,11,20,0.65); border:1px solid var(--border-subtle); font-size:12.5px;"></div>
+
+        <div class="pick-actions">
+          <button type="button" id="btnCopySingleSlip" class="btn btn-primary">📋 Copier mes Paris Simples</button>
+          <a class="btn btn-secondary" href="https://bet261.mg/sports" target="_blank" rel="noopener noreferrer">Ouvrir bet261.mg ↗</a>
+        </div>
+      </div>`;
+
+    updateSingleSummaryDOM();
+
+    // Bind per-bet remove
+    container.querySelectorAll('.btn-remove-leg').forEach((btn) => {
+      btn.addEventListener('click', () => toggleSlipPick(btn.dataset.id));
+    });
+
+    // Bind uniform stake presets
+    container.querySelectorAll('.btn-uniform-stake').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const amt = Number(btn.dataset.amount);
+        if (amt > 0) {
+          for (const p of state.slip) state.singleStakes[p.id] = amt;
+          saveSingleStakes();
+          renderSlip();
+          showToast(`💰 Mise fixée à ${formatMoney(amt)} sur chaque pari`);
+        }
+      });
+    });
+
+    const resetKellyBtn = container.querySelector('.btn-reset-kelly');
+    if (resetKellyBtn) {
+      resetKellyBtn.addEventListener('click', () => {
+        for (const p of state.slip) delete state.singleStakes[p.id];
+        saveSingleStakes();
+        renderSlip();
+        showToast('📐 Mises Kelly recommandées restaurées');
+      });
+    }
+
+    // Bind per-bet stake input (update in-place without losing mobile keyboard focus!)
+    container.querySelectorAll('.single-stake-input').forEach((input) => {
+      input.addEventListener('input', () => {
+        const id = input.dataset.id;
+        const val = Number(input.value);
+        if (val > 0) {
+          state.singleStakes[id] = val;
+          saveSingleStakes();
+          const p = state.slip.find((x) => x.id === id);
+          if (p) {
+            const odds = Number(p.bet261_odds) || 1;
+            const gross = val * odds;
+            const net = gross - val;
+            const gEl = container.querySelector(`.single-gross-val[data-id="${CSS.escape(id)}"]`);
+            const nEl = container.querySelector(`.single-net-val[data-id="${CSS.escape(id)}"]`);
+            if (gEl) gEl.textContent = formatMoney(gross);
+            if (nEl) nEl.textContent = `+${formatMoney(net)}`;
+          }
+          updateSingleSummaryDOM();
+        }
+      });
+    });
+
+    // Bind per-bet status pills
+    container.querySelectorAll('.status-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.id;
+        const st = btn.dataset.status;
+        state.betStatuses[id] = st;
+        saveBetStatuses();
+        renderSlip();
+      });
+    });
+
+    // Bind direct 1-click bet261.mg match launch
+    container.querySelectorAll('.btn-place-single-bet').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const p = state.slip.find((x) => x.id === btn.dataset.id);
+        if (p) placeBetOnBet261(p, getSingleStake(p));
+      });
+    });
+
+    // Copy all individual bets
+    const copyBtn = document.getElementById('btnCopySingleSlip');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        const t = computeSingleTotals();
+        const lines = [
+          `🎯 MES PARIS INDIVIDUELS — BET261 QUANT PRO (${state.slip.length} paris simples)`,
+          ...state.slip.map((p, i) => {
+            const st = getSingleStake(p);
+            const g = st * Number(p.bet261_odds);
+            return `${i + 1}. ${p.match_label} (${p.start_time_eat}) — ${p.market}: ${p.selection} @ ${Number(p.bet261_odds).toFixed(2)} | Mise: ${formatMoney(st)} → Gain: ${formatMoney(g)}`;
+          }),
+          `----------------------------`,
+          `Mise totale : ${formatMoney(t.totalStake)} | Gain max : ${formatMoney(t.totalGross)} | Bénéfice max : +${formatMoney(t.totalNet)}`,
+        ];
+        navigator.clipboard?.writeText(lines.join('\n')).then(
+          () => showToast('📋 Mes Paris Individuels copiés !'),
+          () => showToast('Copie manuelle requise sur ce navigateur')
+        );
+      });
+    }
+  }
+
+  function renderComboSlip(container) {
     const totalOdds = state.slip.reduce((acc, p) => acc * Number(p.bet261_odds), 1);
     const combProb = state.slip.reduce((acc, p) => acc * (Number(p.true_prob_pct) / 100), 1);
     const combEv = (combProb * totalOdds - 1) * 100;
@@ -690,7 +1171,14 @@
     const net = gross - activeStake;
     const globalRisk = totalOdds <= 1.85 ? 'safe' : (totalOdds <= 4.5 ? 'balanced' : 'aggressive');
 
+    const singleHint = state.slip.length < 2
+      ? `<div style="margin-bottom:10px; padding:9px 11px; border-radius:9px; background:rgba(245,158,11,0.12); border:1px solid rgba(245,158,11,0.35); font-size:12px; color:#FDE68A;">
+          ℹ️ Un combiné nécessite au moins 2 matchs. Pour jouer ce match seul, cliquez sur <strong>🎯 Paris Individuels (Simples)</strong> ci-dessus.
+         </div>`
+      : '';
+
     container.innerHTML = `
+      ${singleHint}
       <div class="ticket-legs">
         ${state.slip.map((p) => `
           <div class="ticket-leg">
@@ -698,7 +1186,8 @@
               <div class="leg-match">${escapeHtml(p.sport_icon || '')} ${escapeHtml(p.match_label)}</div>
               <div class="leg-market">${escapeHtml(p.market)} : <strong>${escapeHtml(p.selection)}</strong> • ${escapeHtml(p.start_time_eat)} EAT</div>
             </div>
-            <div style="display:flex; align-items:center; gap:10px;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <a class="icon-btn" style="padding:4px 8px; font-size:11px; text-decoration:none;" href="${escapeHtml(getBet261MatchUrl(p))}" target="_blank" rel="noopener noreferrer" title="Ouvrir ce match sur bet261.mg">↗</a>
               <div class="leg-odds">${Number(p.bet261_odds).toFixed(2)}</div>
               <button class="modal-close btn-remove-leg" data-id="${escapeHtml(p.id)}" title="Retirer">✕</button>
             </div>
@@ -707,7 +1196,7 @@
 
       <div class="slip-summary-card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-          <strong style="font-size:15px;">Simulation Combiné (${state.slip.length} sélection${state.slip.length > 1 ? 's' : ''})</strong>
+          <strong style="font-size:15px;">🔗 Simulation Combiné (${state.slip.length} sélection${state.slip.length > 1 ? 's' : ''})</strong>
           ${riskBadgeHtml(globalRisk)}
         </div>
 
@@ -738,21 +1227,21 @@
         <div class="bankroll-preview" style="margin-bottom:14px;">
           <div class="bp-item">
             <span>Mise engagée</span>
-            <strong>${formatMoney(activeStake)}</strong>
+            <strong id="comboStakeOut">${formatMoney(activeStake)}</strong>
           </div>
           <div class="bp-item">
             <span>Gain Brut Total</span>
-            <strong>${formatMoney(gross)}</strong>
+            <strong id="comboGrossOut">${formatMoney(gross)}</strong>
           </div>
           <div class="bp-item profit">
             <span>Bénéfice Net</span>
-            <strong>+${formatMoney(net)}</strong>
+            <strong id="comboNetOut">+${formatMoney(net)}</strong>
           </div>
         </div>
 
         <div class="pick-actions">
-          <button id="btnCopySlip" class="btn btn-primary">📋 Copier le Ticket</button>
-          <a class="btn btn-secondary" href="https://bet261.mg/sports" target="_blank" rel="noopener noreferrer">Placer sur bet261.mg ↗</a>
+          <button id="btnCopySlip" class="btn btn-primary">📋 Copier le Combiné</button>
+          <a class="btn btn-secondary" href="${escapeHtml(state.slip.length === 1 ? getBet261MatchUrl(state.slip[0]) : 'https://bet261.mg/sports')}" target="_blank" rel="noopener noreferrer">⚡ Placer sur bet261.mg ↗</a>
         </div>
       </div>`;
 
@@ -766,10 +1255,14 @@
         const v = Number(stakeInput.value);
         if (v > 0) {
           state.customSlipStake = v;
-          renderSlip();
-          // Restore focus seamlessly
-          const el = document.getElementById('slipStakeInput');
-          if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+          const g = v * totalOdds;
+          const n = g - v;
+          const sEl = document.getElementById('comboStakeOut');
+          const gEl = document.getElementById('comboGrossOut');
+          const nEl = document.getElementById('comboNetOut');
+          if (sEl) sEl.textContent = formatMoney(v);
+          if (gEl) gEl.textContent = formatMoney(g);
+          if (nEl) nEl.textContent = `+${formatMoney(n)}`;
         }
       });
     }
@@ -777,14 +1270,16 @@
     const copyBtn = document.getElementById('btnCopySlip');
     if (copyBtn) {
       copyBtn.addEventListener('click', () => {
+        const curStake = state.customSlipStake !== null ? state.customSlipStake : recStake;
+        const curGross = curStake * totalOdds;
         const lines = [
-          `🎯 TICKET BET261 QUANT PRO (${state.slip.length} sélections)`,
+          `🔗 COMBINÉ BET261 QUANT PRO (${state.slip.length} sélections)`,
           ...state.slip.map((p, i) => `${i + 1}. ${p.match_label} (${p.start_time_eat}) — ${p.market}: ${p.selection} @ ${p.bet261_odds}`),
           `----------------------------`,
-          `Cote totale : ${totalOdds.toFixed(2)} | Mise : ${formatMoney(activeStake)} | Gain potentiel : ${formatMoney(gross)}`,
+          `Cote totale : ${totalOdds.toFixed(2)} | Mise : ${formatMoney(curStake)} | Gain potentiel : ${formatMoney(curGross)}`,
         ];
         navigator.clipboard?.writeText(lines.join('\n')).then(
-          () => showToast('📋 Ticket copié dans le presse-papiers !'),
+          () => showToast('📋 Combiné copié dans le presse-papiers !'),
           () => showToast('Copie manuelle requise sur ce navigateur')
         );
       });
@@ -952,6 +1447,8 @@
       state.bankroll.currency = next;
       state.bankroll.capital = next === 'MGA' ? 100000 : 100;
       state.customSlipStake = null;
+      state.singleStakes = {};
+      saveSingleStakes();
       saveBankroll();
       renderAll();
       showToast(`Devise changée : ${next}`);
@@ -967,15 +1464,47 @@
       });
     });
 
+    // Tickets mode switcher (Paris Individuels vs Combinés)
+    document.querySelectorAll('#ticketsModeSwitch .mode-switch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.ticketsMode = btn.dataset.ticketsMode === 'combo' ? 'combo' : 'single';
+        renderTickets();
+      });
+    });
+
+    // Mes Paris mode switcher (Paris Individuels vs Combiné)
+    document.querySelectorAll('#slipModeSwitch .mode-switch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.slipMode = btn.dataset.slipMode === 'combo' ? 'combo' : 'single';
+        saveSlipMode();
+        renderSlip();
+      });
+    });
+
+    // Quick jump to Bankroll to sync bet261.mg balance
+    const syncBankBtn = document.getElementById('btnSyncBankrollQuick');
+    if (syncBankBtn) {
+      syncBankBtn.addEventListener('click', () => {
+        switchView('bankroll');
+        const capEl = document.getElementById('capitalInput');
+        if (capEl) capEl.focus();
+      });
+    }
+
     // Clear Bet Slip
     document.getElementById('btnClearSlip').addEventListener('click', () => {
       state.slip = [];
       state.customSlipStake = null;
+      state.singleStakes = {};
+      state.betStatuses = {};
       saveSlip();
+      saveSingleStakes();
+      saveBetStatuses();
       renderPicks();
+      renderTickets();
       renderSlip();
       updateSlipBadges();
-      showToast('Ticket vidé');
+      showToast('Mes Paris vidés');
     });
 
     // Refresh

@@ -572,7 +572,7 @@ def _maybe_add_bet261_event(
         "start_utc": start_dt,
         "eventBetTypes": bet_types,
         "is_popular": is_popular,
-        "bet261_url": f"https://bet261.mg/sports/{sport_id}",
+        "bet261_url": f"https://bet261.mg/sports/event/{ev_id}",
     })
 
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bet261-quant-pro-v3';
+const CACHE_NAME = 'bet261-quant-pro-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
