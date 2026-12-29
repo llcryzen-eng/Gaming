@@ -37,12 +37,14 @@ jobs:
         run: python3 engine/scraper_and_quant.py
 
       - name: Commit updated daily_picks.json if changed
+        continue-on-error: true
         run: |
           git config user.name "Bet261 Quant Bot"
           git config user.email "actions@github.com"
           git add data/daily_picks.json web/data/daily_picks.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(quant): auto-update daily picks $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash origin main || true
             git push
           else
             echo "No pick changes to commit."
