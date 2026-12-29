@@ -880,20 +880,20 @@
   // ------------------------------------------------------------------------
   function switchView(viewName) {
     state.activeView = viewName;
-    document.querySelectorAll('.app-view').forEach((v) => v.classList.add('hidden'));
-    const target = document.getElementById(`view-${viewName}`);
+    document.querySelectorAll('.client-view').forEach((v) => v.classList.add('hidden'));
+    const target = document.getElementById(`cview-${viewName}`);
     if (target) target.classList.remove('hidden');
 
-    document.querySelectorAll('[data-view]').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.view === viewName);
+    document.querySelectorAll('[data-client-view]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.clientView === viewName);
     });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function initEvents() {
-    // View tabs (desktop + mobile bottom bar)
-    document.querySelectorAll('[data-view]').forEach((btn) => {
-      btn.addEventListener('click', () => switchView(btn.dataset.view));
+    // View tabs (desktop + mobile bottom bar inside Client Shell)
+    document.querySelectorAll('[data-client-view]').forEach((btn) => {
+      btn.addEventListener('click', () => switchView(btn.dataset.clientView));
     });
 
     // KPI shortcuts

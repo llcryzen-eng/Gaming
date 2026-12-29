@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#090D16" />
-  <meta name="description" content="Bet261 Quant Pro — Terminal quantitatif de pronostics sportifs +EV, modèles Poisson/Elo, gestion de bankroll en Ariary et tickets optimisés pour bet261.mg." />
-  <title>Bet261 Quant Pro — Terminal Pronostics +EV</title>
+  <meta name="theme-color" content="#070B14" />
+  <meta name="description" content="Bet261 Quant Pro — Terminal quantitatif de pronostics sportifs +EV pour bet261.mg avec espace Parieur et console Back-Office Administrateur." />
+  <title>Bet261 Quant Pro — Terminal +EV &amp; Back-Office</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./assets/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,54 +16,60 @@
 <body>
 
   <!-- ==================================================================
-       ACCESS GATE (SHOWN FIRST: FREE 7-DAY TRIAL / LICENSE / ADMIN LOGIN)
+       1. PORTAL GATE (SEPARATE CLIENT ACCESS vs ADMIN LOGIN SCREEN)
        ================================================================== -->
-  <section id="accessGate" class="access-gate">
-    <div class="gate-card">
-      <div class="gate-brand">
+  <section id="portalGate" class="portal-shell">
+    <div class="portal-wrap">
+      <div class="portal-topbar">
         <div class="brand">
           <div class="brand-mark">B261</div>
           <div class="brand-text">
             <h1>BET261 QUANT <span class="brand-badge">PRO</span></h1>
-            <div class="brand-sub">Terminal Quantitatif +EV • bet261.mg (Madagascar)</div>
+            <div class="brand-sub">Terminal Quantitatif +EV • bet261.mg</div>
           </div>
         </div>
-        <span class="badge badge-stats mono">Appareil : <span id="gateDeviceId">—</span></span>
-      </div>
-
-      <div class="gate-tabs">
-        <button class="gate-tab active" data-gate-tab="client">🔑 Essai Gratuit &amp; Abonnement</button>
-        <button class="gate-tab" data-gate-tab="admin">🛡️ Accès Administrateur</button>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="badge badge-stats mono" id="gateDeviceBadge">ID : <span id="gateDeviceId">—</span></span>
+          <button id="btnOpenAdminLogin" class="role-switch-btn" type="button">🛡️ Espace Admin</button>
+          <button id="btnBackToClientGate" class="role-switch-btn hidden" type="button">← Espace Client</button>
+        </div>
       </div>
 
       <div id="gateError" class="gate-error hidden"></div>
 
-      <!-- CLIENT PANEL -->
-      <div id="gateClientPanel">
-        <!-- 1. Free 7-Day Device Trial -->
+      <!-- A. CLIENT ONBOARDING SCREEN -->
+      <div id="portalClientView" class="portal-hero">
+        <div style="margin-bottom:16px;">
+          <h2 style="font-size:20px; font-weight:800;">Bienvenue sur votre Terminal Parieur</h2>
+          <p style="font-size:12.8px; color:var(--text-secondary); margin-top:4px;">
+            Activez votre essai gratuit d'une semaine ou saisissez le code d'activation reçu après votre abonnement.
+          </p>
+        </div>
+
+        <!-- 7-Day Free Trial (Unique per Device) -->
         <div class="trial-banner">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-            <strong style="font-size:15px;">🎁 Essai Gratuit — 1 Semaine (7 jours)</strong>
+            <strong style="font-size:15.5px;">🎁 Essai Gratuit — 1 Semaine (7 jours)</strong>
             <span class="badge badge-aplus">0 Ar • 1 code / appareil</span>
           </div>
           <p id="gateTrialNote" style="font-size:12.2px; color:var(--text-secondary); margin-top:5px;">
-            1 code gratuit unique généré automatiquement pour cet appareil — sans carte bancaire.
+            Un code gratuit unique est généré automatiquement pour votre appareil.
           </p>
           <div class="trial-code-box">
             <div>
-              <div style="font-size:10px; color:var(--text-muted); text-transform:uppercase;">Votre code d'essai gratuit</div>
+              <div style="font-size:10px; color:var(--text-muted); text-transform:uppercase;">Code gratuit attribué à cet appareil</div>
               <div id="gateTrialCode" class="trial-code-text">B261-T07-XXXX-XXXXXXXX</div>
             </div>
             <button id="btnCopyTrialCode" class="icon-btn" type="button">📋 Copier</button>
           </div>
-          <button id="btnActivateTrial" class="btn btn-primary" style="width:100%;" type="button">
-            🎁 Activer mon Essai Gratuit (7 jours)
+          <button id="btnActivateTrial" class="btn btn-primary" style="width:100%; padding:11px;" type="button">
+            🎁 Démarrer mon Essai Gratuit (7 jours)
           </button>
         </div>
 
-        <!-- 2. Enter Purchased Activation Code -->
+        <!-- Purchased Activation Code -->
         <div class="panel-card" style="margin-bottom:16px;">
-          <h3 style="margin-bottom:8px;">🔓 Vous avez déjà un code d'activation ?</h3>
+          <h3 style="margin-bottom:8px;">🔓 Activer un abonnement par code</h3>
           <div class="input-row">
             <input
               type="text"
@@ -73,58 +79,64 @@
               autocomplete="off"
               style="font-size:13.5px; text-transform:uppercase;"
             />
-            <button id="btnActivateCode" class="btn btn-primary" style="flex:0 0 auto; padding:0 16px;" type="button">
-              Activer
+            <button id="btnActivateCode" class="btn btn-primary" style="flex:0 0 auto; padding:0 18px;" type="button">
+              Valider
             </button>
           </div>
           <div style="font-size:11.5px; color:var(--text-muted); margin-top:6px;">
-            Le code valide automatiquement la durée choisie : Mensuel (30j), Annuel (365j) ou À Vie (VIP).
+            Débloque automatiquement la période achetée : Mensuel (30j), Annuel (365j) ou À Vie (VIP).
           </div>
         </div>
 
-        <!-- 3. Subscription Plans (Dynamic Ariary Pricing controlled by Admin) -->
+        <!-- Dynamic Subscription Offers in Ariary -->
         <div>
-          <h3 style="font-size:14.5px; font-weight:800;">💎 Abonnements après l'essai gratuit</h3>
+          <h3 style="font-size:14.5px; font-weight:800;">💎 Forfaits disponibles après l'essai</h3>
           <div id="gatePlansGrid" class="plans-grid"></div>
           <div id="gatePaymentInfo" class="payment-info-box"></div>
         </div>
       </div>
 
-      <!-- ADMIN LOGIN PANEL -->
-      <div id="gateAdminPanel" class="hidden">
-        <div class="panel-card">
-          <h3>🛡️ Connexion Administrateur</h3>
-          <p style="font-size:12.5px; color:var(--text-secondary); margin-bottom:14px;">
-            Accédez au tableau de bord Admin pour modifier les prix en Ariary (Ar), configurer Mobile Money et générer des codes d'activation pour vos clients.
+      <!-- B. DEDICATED ADMIN LOGIN SCREEN -->
+      <div id="portalAdminLoginView" class="portal-hero admin-login-box hidden">
+        <div style="text-align:center; margin-bottom:18px;">
+          <div class="brand-mark admin-mark" style="width:52px; height:52px; font-size:18px; margin:0 auto 10px;">ADM</div>
+          <h2 style="font-size:20px; font-weight:800;">Console Administrateur</h2>
+          <p style="font-size:12.5px; color:var(--text-secondary); margin-top:4px;">
+            Accès réservé à la gestion des tarifs (Ar), des paiements et de la génération de licences clients.
           </p>
-          <form id="adminLoginForm">
-            <div class="form-group">
-              <label for="adminLoginInput">Identifiant Admin</label>
-              <input type="text" id="adminLoginInput" class="form-control" placeholder="admin" autocomplete="username" required />
-            </div>
-            <div class="form-group">
-              <label for="adminPasswordInput">Mot de passe</label>
-              <input type="password" id="adminPasswordInput" class="form-control" placeholder="••••••••••••" autocomplete="current-password" required />
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%;">🔐 Se connecter en Administrateur</button>
-          </form>
         </div>
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminLoginInput">Identifiant Administrateur</label>
+            <input type="text" id="adminLoginInput" class="form-control" placeholder="admin" autocomplete="username" required />
+          </div>
+          <div class="form-group">
+            <label for="adminPasswordInput">Mot de passe</label>
+            <input type="password" id="adminPasswordInput" class="form-control" placeholder="••••••••••••" autocomplete="current-password" required />
+          </div>
+          <button type="submit" class="btn btn-admin" style="width:100%; padding:11px;">🔐 Ouvrir le Back-Office Admin</button>
+        </form>
       </div>
     </div>
   </section>
 
   <!-- ==================================================================
-       MAIN TERMINAL SHELL (UNLOCKED AFTER TRIAL / CODE / ADMIN LOGIN)
+       2. CLIENT INTERFACE SHELL (100% DEDICATED TO BETTORS)
        ================================================================== -->
-  <div id="appShell" class="hidden">
+  <div id="clientShell" class="client-shell hidden">
 
-    <!-- TOP TERMINAL HEADER -->
+    <!-- Quick Return Bar (Only shown if Admin enters Client view to preview) -->
+    <div id="adminReturnBar" class="admin-preview-bar hidden">
+      <span>🛡️ Mode Aperçu Parieur — Connecté en tant qu'Administrateur</span>
+      <button id="btnReturnToAdmin" type="button">← Retour Console Admin</button>
+    </div>
+
     <header class="top-header">
       <div class="header-inner">
         <div class="brand">
           <div class="brand-mark">B261</div>
           <div class="brand-text">
-            <h1>BET261 QUANT <span class="brand-badge">PRO</span></h1>
+            <h1>BET261 QUANT <span class="brand-badge">PARIEUR</span></h1>
             <div class="brand-sub">
               <span id="liveDot" class="live-dot"></span>
               <span id="statusText">Connexion bet261.mg...</span>
@@ -132,59 +144,53 @@
           </div>
         </div>
 
-        <nav class="desktop-nav" aria-label="Navigation principale">
-          <button class="nav-tab active" data-view="picks">📊 Pronostics</button>
-          <button class="nav-tab" data-view="tickets">🎟️ Tickets Auto</button>
-          <button class="nav-tab" data-view="bankroll">💼 Bankroll</button>
-          <button class="nav-tab" data-view="slip">🧮 Mon Ticket <span id="desktopSlipCount" class="badge badge-bplus hidden">0</span></button>
-          <button class="nav-tab admin-only hidden" data-view="admin">🛡️ Admin</button>
+        <nav class="desktop-nav" aria-label="Navigation parieur">
+          <button class="nav-tab active" data-client-view="picks">📊 Pronostics</button>
+          <button class="nav-tab" data-client-view="tickets">🎟️ Tickets Auto</button>
+          <button class="nav-tab" data-client-view="bankroll">💼 Bankroll</button>
+          <button class="nav-tab" data-client-view="slip">🧮 Mon Ticket <span id="desktopSlipCount" class="badge badge-bplus hidden">0</span></button>
         </nav>
 
         <div class="header-actions">
-          <button id="subStatusBadge" class="sub-pill sub-active" type="button" title="Statut de votre accès">⏳ Essai</button>
-          <button id="btnImportJson" class="icon-btn" title="Importer un JSON de cotes bet261.mg">📥 JSON</button>
-          <button id="btnRefresh" class="icon-btn" title="Actualiser les pronostics">↻</button>
+          <button id="subStatusBadge" class="sub-pill sub-active" type="button" title="Mon abonnement">⏳ Essai</button>
+          <button id="btnImportJson" class="icon-btn" title="Importer un JSON de cotes bet261.mg">📥</button>
+          <button id="btnRefresh" class="icon-btn" title="Actualiser les cotes">↻</button>
         </div>
       </div>
     </header>
 
-    <!-- MAIN APP CONTAINER -->
     <main class="container">
-
-      <!-- KPI BAR -->
-      <section class="kpi-grid" aria-label="Indicateurs clés du jour">
-        <div class="kpi-card clickable" id="kpiAplusCard" title="Filtrer les Setups A+">
+      <!-- Client KPIs -->
+      <section class="kpi-grid" aria-label="Indicateurs du jour">
+        <div class="kpi-card clickable" id="kpiAplusCard">
           <div class="kpi-label"><span>🔥 Setups A+</span><span class="text-emerald mono">+EV &gt; 8%</span></div>
           <div class="kpi-value text-emerald" id="kpiAplus">—</div>
           <div class="kpi-meta" id="kpiScanned">0 matchs analysés</div>
         </div>
-
         <div class="kpi-card accent-cyan">
           <div class="kpi-label"><span>📈 Meilleure Value</span><span>Edge max</span></div>
           <div class="kpi-value text-cyan" id="kpiBestEv">—</div>
           <div class="kpi-meta" id="kpiTotalPicks">0 setups +EV actifs</div>
         </div>
-
         <div class="kpi-card accent-gold">
           <div class="kpi-label"><span>🎯 Cote Moyenne</span><span>bet261.mg</span></div>
           <div class="kpi-value text-gold" id="kpiAvgOdds">—</div>
           <div class="kpi-meta" id="kpiUpdatedEat">Antananarivo (EAT)</div>
         </div>
-
-        <div class="kpi-card accent-purple clickable" id="kpiBankrollCard" title="Gérer votre capital">
-          <div class="kpi-label"><span>💰 Capital Actuel</span><span id="kpiStrategyTag" class="mono">Kelly 1/4</span></div>
+        <div class="kpi-card accent-violet clickable" id="kpiBankrollCard">
+          <div class="kpi-label"><span>💰 Mon Capital</span><span id="kpiStrategyTag" class="mono">Kelly 1/4</span></div>
           <div class="kpi-value" id="kpiCapital">—</div>
-          <div class="kpi-meta">Cliquez pour configurer</div>
+          <div class="kpi-meta">Gérer ma bankroll</div>
         </div>
       </section>
 
-      <!-- VIEW 1: PRONOSTICS DU JOUR -->
-      <section id="view-picks" class="app-view">
+      <!-- CLIENT VIEW 1: PRONOSTICS -->
+      <section id="cview-picks" class="client-view">
         <div class="filter-panel">
           <div class="search-sort-row">
             <div class="search-box">
               <span class="search-icon">🔍</span>
-              <input type="search" id="searchInput" placeholder="Rechercher une équipe, ligue ou marché..." autocomplete="off" />
+              <input type="search" id="searchInput" placeholder="Rechercher équipe, championnat ou marché..." autocomplete="off" />
             </div>
             <select id="sortSelect" class="sort-select" aria-label="Trier les pronostics">
               <option value="ev_desc">Tri : Plus forte Value (+EV)</option>
@@ -216,34 +222,33 @@
         </div>
 
         <div class="results-summary">
-          <span id="resultsCount">Chargement des analyses quantitatives...</span>
+          <span id="resultsCount">Chargement des pronostics...</span>
           <span id="offlineBadge" class="badge badge-stats hidden">📦 Cache Hors-Ligne</span>
         </div>
 
         <div id="picksGrid" class="picks-grid"></div>
       </section>
 
-      <!-- VIEW 2: TICKETS PRÊTS À JOUER -->
-      <section id="view-tickets" class="app-view hidden">
+      <!-- CLIENT VIEW 2: TICKETS AUTO -->
+      <section id="cview-tickets" class="client-view hidden">
         <div class="section-header">
           <h2>🎟️ Tickets Prêts à Jouer — bet261.mg</h2>
-          <p>3 combinés mathématiquement optimisés chaque jour (sans doublon de match), calibrés automatiquement sur votre capital.</p>
+          <p>3 combinés mathématiquement optimisés chaque jour, calibrés sur votre capital en Ariary.</p>
         </div>
         <div id="ticketsGrid" class="tickets-grid"></div>
       </section>
 
-      <!-- VIEW 3: BANKROLL & SIMULATEUR -->
-      <section id="view-bankroll" class="app-view hidden">
+      <!-- CLIENT VIEW 3: BANKROLL -->
+      <section id="cview-bankroll" class="client-view hidden">
         <div class="section-header">
           <h2>💼 Gestion de Capital &amp; Critère de Kelly</h2>
-          <p>Paramétrez votre bankroll (persistée localement) pour calculer les mises optimales et gains potentiels en temps réel.</p>
+          <p>Paramétrez votre bankroll pour calculer automatiquement la mise optimale et le bénéfice net de chaque pari.</p>
         </div>
-
         <div class="bankroll-grid">
           <div class="panel-card">
-            <h3>⚙️ Paramètres du Capital</h3>
+            <h3>⚙️ Mon Capital</h3>
             <div class="form-group">
-              <label for="capitalInput">Capital de base disponible</label>
+              <label for="capitalInput">Capital disponible</label>
               <div class="input-row">
                 <input type="number" id="capitalInput" class="form-control" min="100" step="1000" value="100000" />
                 <select id="currencySelect" class="form-control currency-select" aria-label="Devise">
@@ -254,21 +259,20 @@
               </div>
               <div class="preset-row" id="capitalPresets"></div>
             </div>
-
             <div class="form-group">
-              <label>Stratégie de mise automatique</label>
+              <label>Stratégie de mise</label>
               <div class="strategy-cards" id="strategyCards">
                 <button class="strategy-opt" data-strategy="prudent">
                   <strong>🛡️ Prudent (1–2%)</strong>
-                  <span>1.5% standard, 2% sur A+. Protection maximale du capital.</span>
+                  <span>1.5% standard, 2% sur A+. Protection maximale.</span>
                 </button>
                 <button class="strategy-opt" data-strategy="standard">
                   <strong>⚖️ Standard (3–5%)</strong>
-                  <span>3% standard, 5% sur A+. Croissance équilibrée.</span>
+                  <span>3.5% standard, 5% sur A+. Croissance équilibrée.</span>
                 </button>
                 <button class="strategy-opt active" data-strategy="kelly_quarter">
                   <strong>📐 Kelly 1/4 (Pro)</strong>
-                  <span>0.25 × Kelly optimal selon l'edge +EV et la cote bet261.mg.</span>
+                  <span>0.25 × Kelly optimal selon le +EV et la cote bet261.mg.</span>
                 </button>
                 <button class="strategy-opt" data-strategy="kelly_half">
                   <strong>🚀 Kelly 1/2 (Dynamique)</strong>
@@ -279,7 +283,7 @@
           </div>
 
           <div class="panel-card">
-            <h3>📈 Simulateur de Gains — Top Setups du Jour</h3>
+            <h3>📈 Simulateur — Top 6 Setups du Jour</h3>
             <div style="overflow-x:auto;">
               <table class="sim-table">
                 <thead>
@@ -298,81 +302,197 @@
         </div>
       </section>
 
-      <!-- VIEW 4: BET SLIP INTERACTIF -->
-      <section id="view-slip" class="app-view hidden">
+      <!-- CLIENT VIEW 4: BET SLIP -->
+      <section id="cview-slip" class="client-view hidden">
         <div class="section-header" style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
           <div>
             <h2>🧮 Constructeur de Ticket (Bet Slip)</h2>
-            <p>Combinez vos sélections pour simuler cote totale, probabilité combinée et gain exact.</p>
+            <p>Simulez votre combiné en temps réel : cote cumulée, probabilité combinée et gain exact.</p>
           </div>
           <button id="btnClearSlip" class="btn btn-danger hidden">🗑️ Vider</button>
         </div>
-
         <div id="slipContainer"></div>
       </section>
+    </main>
 
-      <!-- VIEW 5: PANNEAU ADMINISTRATEUR (ADMIN ONLY) -->
-      <section id="view-admin" class="app-view hidden">
-        <div class="section-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-          <div>
-            <h2>🛡️ Panneau d'Administration — Abonnements &amp; Codes</h2>
-            <p>Gérez les prix en Ariary (Ar), générez des codes clients signés (valides instantanément sur tout appareil) et suivez vos ventes.</p>
-          </div>
-          <div style="display:flex; gap:8px;">
-            <button id="btnAdmPreviewGate" class="btn btn-secondary" type="button">👁️ Écran Client</button>
-            <button id="btnAdmLogout" class="btn btn-danger" type="button">🔒 Déconnexion</button>
+    <!-- CLIENT BOTTOM NAV -->
+    <nav class="bottom-nav" aria-label="Navigation mobile parieur">
+      <button class="bottom-nav-item active" data-client-view="picks">
+        <span class="nav-ico">📊</span>
+        <span>Pronostics</span>
+      </button>
+      <button class="bottom-nav-item" data-client-view="tickets">
+        <span class="nav-ico">🎟️</span>
+        <span>Tickets</span>
+      </button>
+      <button class="bottom-nav-item" data-client-view="bankroll">
+        <span class="nav-ico">💼</span>
+        <span>Bankroll</span>
+      </button>
+      <button class="bottom-nav-item" data-client-view="slip">
+        <span class="nav-ico">🧮</span>
+        <span>Mon Ticket</span>
+        <span id="mobileSlipCount" class="slip-badge hidden">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================================================================
+       3. ADMIN INTERFACE SHELL (100% DEDICATED BACK-OFFICE CONSOLE)
+       ================================================================== -->
+  <div id="adminShell" class="admin-shell hidden">
+
+    <header class="top-header admin-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-mark admin-mark">ADM</div>
+          <div class="brand-text">
+            <h1>BET261 ADMIN <span class="brand-badge admin-badge">BACK-OFFICE</span></h1>
+            <div class="brand-sub">
+              <span class="live-dot violet"></span>
+              <span>Gestion Licences, Tarifs Ariary &amp; Clients</span>
+            </div>
           </div>
         </div>
 
+        <nav class="desktop-nav" aria-label="Navigation administrateur">
+          <button class="nav-tab active" data-admin-view="generator">🔑 Générer Code</button>
+          <button class="nav-tab" data-admin-view="clients">📜 Clients &amp; Ventes</button>
+          <button class="nav-tab" data-admin-view="pricing">💰 Tarifs (Ar)</button>
+          <button class="nav-tab" data-admin-view="settings">⚙️ Sécurité</button>
+        </nav>
+
+        <div class="header-actions">
+          <button id="btnAdminOpenTerminal" class="icon-btn" title="Voir les pronostics côté Parieur">📊 Pronos</button>
+          <button id="btnAdmLogout" class="icon-btn" style="border-color:rgba(239,68,68,0.45); color:#FCA5A5;" title="Déconnexion">🔒</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Admin Business KPIs -->
+      <section class="kpi-grid" aria-label="Indicateurs business Admin">
+        <div class="kpi-card accent-violet">
+          <div class="kpi-label"><span>🔑 Codes Émis</span><span>Licences</span></div>
+          <div class="kpi-value text-violet" id="admKpiCodes">0</div>
+          <div class="kpi-meta" id="admKpiActive">0 actifs</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span>💵 Revenus Estimés</span><span>Ariary</span></div>
+          <div class="kpi-value text-emerald" id="admKpiRevenue">0 Ar</div>
+          <div class="kpi-meta">Cumul des codes vendus</div>
+        </div>
+        <div class="kpi-card accent-gold">
+          <div class="kpi-label"><span>📅 Tarif Mensuel</span><span>30 jours</span></div>
+          <div class="kpi-value text-gold" id="admKpiMonthly">—</div>
+          <div class="kpi-meta" id="admKpiAnnualSub">Annuel : —</div>
+        </div>
+        <div class="kpi-card accent-cyan">
+          <div class="kpi-label"><span>👑 Tarif À Vie</span><span>VIP</span></div>
+          <div class="kpi-value text-cyan" id="admKpiLifetime">—</div>
+          <div class="kpi-meta" id="admKpiTrialSub">Essai : 7 jours</div>
+        </div>
+      </section>
+
+      <!-- ADMIN VIEW 1: GENERATE SIGNED LICENSE CODE -->
+      <section id="aview-generator" class="admin-view">
+        <div class="section-header">
+          <h2>🔑 Générateur de Codes Clients (Signés SHA-256)</h2>
+          <p>Créez un code unique après réception du paiement Mobile Money : il fonctionne immédiatement sur le téléphone du client pour la période exacte achetée.</p>
+        </div>
+
         <div class="admin-grid">
-          <!-- CARD 1: GENERATE SIGNED LICENSE CODE -->
           <div class="panel-card">
-            <h3>🔑 Générer un Code Client</h3>
-            <p style="font-size:12px; color:var(--text-secondary); margin-bottom:12px;">
-              Chaque code contient une signature cryptographique SHA-256 validée hors-ligne sur n'importe quel téléphone (Web ou APK) pour la période exacte choisie.
-            </p>
+            <h3>⚡ Créer une nouvelle licence</h3>
             <div class="form-group">
-              <label for="admGenPlan">Période / Forfait acheté</label>
+              <label for="admGenPlan">Forfait acheté par le client</label>
               <select id="admGenPlan" class="form-control" style="font-family:var(--font-sans); font-size:14px;">
-                <option value="monthly">Abonnement Mensuel (30 jours)</option>
-                <option value="annual">Abonnement Annuel (365 jours)</option>
-                <option value="lifetime">Accès À Vie (VIP Illimité)</option>
-                <option value="trial">Essai Gratuit (7 jours)</option>
+                <option value="monthly">Abonnement Mensuel — 30 jours</option>
+                <option value="annual">Abonnement Annuel — 365 jours</option>
+                <option value="lifetime">Accès À Vie — VIP Illimité</option>
+                <option value="trial">Code Essai Gratuit — 7 jours</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="admGenClient">Nom / Référence client (ex: Rakoto MVola)</label>
-              <input type="text" id="admGenClient" class="form-control" style="font-family:var(--font-sans); font-size:14px;" placeholder="Nom ou téléphone du client..." />
+              <label for="admGenClient">Nom ou Numéro du client</label>
+              <input type="text" id="admGenClient" class="form-control" style="font-family:var(--font-sans); font-size:14px;" placeholder="Ex: Rakoto - 034 12 345 67" />
             </div>
-            <button id="btnAdmGenCode" class="btn btn-primary" style="width:100%;" type="button">⚡ Générer un Code d'Activation</button>
-
-            <div id="admGeneratedBox" class="generated-code-banner hidden">
-              <div>
-                <div style="font-size:10.5px; color:var(--text-secondary);">Code généré (prêt à envoyer) :</div>
-                <div id="admGeneratedCode" class="mono" style="font-size:16px; font-weight:800; color:var(--emerald-bright);"></div>
-              </div>
-              <button id="btnAdmCopyGenerated" class="btn btn-secondary" type="button">📋 Copier</button>
+            <div class="form-group">
+              <label for="admGenMethod">Moyen de paiement reçu</label>
+              <select id="admGenMethod" class="form-control" style="font-family:var(--font-sans); font-size:14px;">
+                <option value="MVola">MVola</option>
+                <option value="Orange Money">Orange Money</option>
+                <option value="Airtel Money">Airtel Money</option>
+                <option value="Espèces / Autre">Espèces / Autre</option>
+                <option value="Offert">Offert (Gratuit)</option>
+              </select>
             </div>
-
-            <h3 style="margin-top:18px;">📜 Historique des Codes Générés</h3>
-            <div style="overflow-x:auto; max-height:280px; overflow-y:auto;">
-              <table class="sim-table">
-                <thead>
-                  <tr>
-                    <th>Code / Client</th>
-                    <th>Forfait</th>
-                    <th class="num">Prix</th>
-                    <th class="num">Actions</th>
-                  </tr>
-                </thead>
-                <tbody id="admCodesBody"></tbody>
-              </table>
-            </div>
+            <button id="btnAdmGenCode" class="btn btn-admin" style="width:100%; padding:11px;" type="button">
+              ⚡ Générer le Code d'Activation
+            </button>
           </div>
 
-          <!-- CARD 2: EDIT PRICES IN ARIARY + PAYMENT INFO + GITHUB SYNC -->
           <div class="panel-card">
-            <h3>💰 Modifier les Prix en Ariary (Ar)</h3>
+            <h3>📨 Code Prêt à Envoyer au Client</h3>
+            <div id="admGeneratedEmpty" style="color:var(--text-secondary); font-size:13px; padding:24px 8px; text-align:center;">
+              Sélectionnez un forfait à gauche et cliquez sur <strong>Générer</strong> pour obtenir le code signé et le message client prêt à envoyer sur WhatsApp ou SMS.
+            </div>
+            <div id="admGeneratedBox" class="generated-code-banner hidden">
+              <div style="font-size:11px; text-transform:uppercase; color:var(--text-secondary); margin-bottom:4px;">Code d'activation validé :</div>
+              <div id="admGeneratedCode" class="mono" style="font-size:20px; font-weight:800; color:var(--emerald-bright); letter-spacing:0.8px; margin-bottom:10px;"></div>
+              <div id="admGeneratedMsg" style="background:rgba(7,11,20,0.65); border-radius:8px; padding:10px; font-size:12px; color:#CBD5E1; line-height:1.5; white-space:pre-line; margin-bottom:12px;"></div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button id="btnAdmCopyGenerated" class="btn btn-primary" type="button">📋 Copier le Code</button>
+                <button id="btnAdmCopyFullMsg" class="btn btn-secondary" type="button">💬 Copier Message Complet</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN VIEW 2: CLIENTS & SALES LOG -->
+      <section id="aview-clients" class="admin-view hidden">
+        <div class="section-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <h2>📜 Registre des Clients &amp; Licences</h2>
+            <p>Suivez tous les codes générés, copiez ou révoquez un code, et exportez votre journal de ventes.</p>
+          </div>
+          <button id="btnAdmExportCsv" class="btn btn-secondary" type="button">📥 Exporter CSV</button>
+        </div>
+
+        <div class="panel-card">
+          <div class="search-sort-row" style="margin-bottom:12px;">
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="search" id="admSearchClients" placeholder="Filtrer par client, code ou forfait..." />
+            </div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="sim-table">
+              <thead>
+                <tr>
+                  <th>Code / Client</th>
+                  <th>Forfait &amp; Paiement</th>
+                  <th class="num">Montant</th>
+                  <th class="num">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admCodesBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN VIEW 3: PRICING & MOBILE MONEY -->
+      <section id="aview-pricing" class="admin-view hidden">
+        <div class="section-header">
+          <h2>💰 Gestion des Tarifs en Ariary (Ar) &amp; Paiements</h2>
+          <p>Modifiez vos prix en Ariary et vos numéros Mobile Money, puis publiez en 1 clic pour mettre à jour tous les téléphones.</p>
+        </div>
+
+        <div class="admin-grid">
+          <div class="panel-card">
+            <h3>🏷️ Tarifs des Abonnements</h3>
             <div class="form-group">
               <label for="admPriceMonthly">Abonnement Mensuel (30 jours) — en Ar</label>
               <input type="number" id="admPriceMonthly" class="form-control" min="0" step="1000" value="25000" />
@@ -382,113 +502,151 @@
               <input type="number" id="admPriceAnnual" class="form-control" min="0" step="5000" value="200000" />
             </div>
             <div class="form-group">
-              <label for="admPriceLifetime">Abonnement À Vie (VIP) — en Ar</label>
+              <label for="admPriceLifetime">Accès À Vie (VIP) — en Ar</label>
               <input type="number" id="admPriceLifetime" class="form-control" min="0" step="10000" value="500000" />
             </div>
             <div class="form-group">
               <label for="admTrialDays">Durée Essai Gratuit (en jours)</label>
               <input type="number" id="admTrialDays" class="form-control" min="1" max="30" value="7" />
             </div>
+          </div>
 
-            <h3 style="margin-top:16px;">📲 Infos Paiement Mobile Money</h3>
+          <div class="panel-card">
+            <h3>📲 Coordonnées Mobile Money &amp; Publication</h3>
             <div class="form-group">
               <label for="admPayMvola">Numéro MVola</label>
-              <input type="text" id="admPayMvola" class="form-control" style="font-size:13px;" placeholder="034 XX XXX XX" />
+              <input type="text" id="admPayMvola" class="form-control" style="font-size:13.5px;" placeholder="034 XX XXX XX" />
             </div>
             <div class="form-group">
               <label for="admPayOrange">Numéro Orange Money</label>
-              <input type="text" id="admPayOrange" class="form-control" style="font-size:13px;" placeholder="032 XX XXX XX" />
+              <input type="text" id="admPayOrange" class="form-control" style="font-size:13.5px;" placeholder="032 XX XXX XX" />
             </div>
             <div class="form-group">
               <label for="admPayAirtel">Numéro Airtel Money</label>
-              <input type="text" id="admPayAirtel" class="form-control" style="font-size:13px;" placeholder="033 XX XXX XX" />
+              <input type="text" id="admPayAirtel" class="form-control" style="font-size:13.5px;" placeholder="033 XX XXX XX" />
             </div>
             <div class="form-group">
-              <label for="admPayWhatsapp">WhatsApp commande (ex: 261341234567)</label>
-              <input type="text" id="admPayWhatsapp" class="form-control" style="font-size:13px;" placeholder="26134XXXXXXX (optionnel)" />
+              <label for="admPayWhatsapp">WhatsApp commande (format 26134...)</label>
+              <input type="text" id="admPayWhatsapp" class="form-control" style="font-size:13.5px;" placeholder="26134XXXXXXX (optionnel)" />
             </div>
-
             <div class="form-group">
-              <label for="admGhToken">Token GitHub (optionnel — pour publier les prix en 1 clic à tous les utilisateurs)</label>
-              <input type="password" id="admGhToken" class="form-control" style="font-size:12.5px;" placeholder="ghp_... (laisser vide pour exporter app_config.json)" />
+              <label for="admGhToken">Token GitHub (optionnel — publication en direct pour tous les appareils)</label>
+              <input type="password" id="admGhToken" class="form-control" style="font-size:12.5px;" placeholder="ghp_... (vide = téléchargement app_config.json)" />
             </div>
-
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
-              <button id="btnAdmSavePricing" class="btn btn-primary" type="button">💾 Enregistrer les Prix</button>
-              <button id="btnAdmPublishGh" class="btn btn-secondary" type="button">🚀 Publier / Exporter JSON</button>
-            </div>
-
-            <hr style="border:none; border-top:1px solid var(--border-subtle); margin:18px 0;" />
-            <h3>🔐 Changer le Mot de Passe Admin (sur cet appareil)</h3>
-            <div class="input-row">
-              <input type="text" id="admNewLogin" class="form-control" style="font-size:13px;" value="admin" placeholder="Login" />
-              <input type="password" id="admNewPass" class="form-control" style="font-size:13px;" placeholder="Nouveau mdp..." />
-              <button id="btnAdmChangePass" class="btn btn-secondary" type="button">OK</button>
+              <button id="btnAdmSavePricing" class="btn btn-admin" type="button">💾 Enregistrer</button>
+              <button id="btnAdmPublishGh" class="btn btn-gold" type="button">🚀 Publier en ligne / JSON</button>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- ADMIN VIEW 4: SECURITY & VERIFIER -->
+      <section id="aview-settings" class="admin-view hidden">
+        <div class="section-header">
+          <h2>⚙️ Sécurité, Vérificateur &amp; Outils</h2>
+          <p>Testez un code client, mettez à jour vos identifiants ou prévisualisez l'écran d'accueil client.</p>
+        </div>
+
+        <div class="admin-grid">
+          <div class="panel-card">
+            <h3>🔍 Vérifier un Code d'Activation</h3>
+            <div class="input-row">
+              <input type="text" id="admVerifyInput" class="form-control" style="font-size:13px; text-transform:uppercase;" placeholder="B261-M30-XXXX-XXXXXXXX" />
+              <button id="btnAdmVerifyCode" class="btn btn-admin" style="flex:0 0 auto;" type="button">Tester</button>
+            </div>
+            <div id="admVerifyResult" style="margin-top:10px; font-size:12.5px; color:var(--text-secondary);"></div>
+
+            <hr style="border:none; border-top:1px solid var(--border-subtle); margin:18px 0;" />
+            <h3>👁️ Navigation rapide</h3>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button id="btnAdmPreviewGate" class="btn btn-secondary" type="button">Voir Écran Client (Paywall)</button>
+              <button id="btnAdmGoTerminal2" class="btn btn-secondary" type="button">Ouvrir Terminal Parieur</button>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>🔐 Changer Identifiant / Mot de Passe Admin</h3>
+            <p style="font-size:12px; color:var(--text-secondary); margin-bottom:12px;">
+              Modifie les identifiants sur cet appareil (empreinte SHA-256 locale).
+            </p>
+            <div class="form-group">
+              <label for="admNewLogin">Nouvel identifiant</label>
+              <input type="text" id="admNewLogin" class="form-control" style="font-size:13.5px;" value="admin" />
+            </div>
+            <div class="form-group">
+              <label for="admNewPass">Nouveau mot de passe (6 car. min.)</label>
+              <input type="password" id="admNewPass" class="form-control" style="font-size:13.5px;" placeholder="••••••••" />
+            </div>
+            <button id="btnAdmChangePass" class="btn btn-admin" style="width:100%;" type="button">🔐 Mettre à jour l'accès Admin</button>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <!-- MANUAL JSON IMPORT MODAL -->
-    <div id="jsonModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-box">
-        <div class="modal-header">
-          <h3 id="modalTitle">📥 Importer des cotes bet261.mg (JSON)</h3>
-          <button id="btnCloseModal" class="modal-close" aria-label="Fermer">✕</button>
-        </div>
-        <p style="font-size:12.5px; color:var(--text-secondary); margin-bottom:10px; line-height:1.45;">
-          En cas de blocage temporaire ou pour analyser vos propres matchs, collez un JSON brut de l'API <code>bet261.mg</code> ou une liste simplifiée. Le moteur Quant recalculera immédiatement les probabilités, le <strong>+EV</strong> et les mises Kelly en local.
-        </p>
-        <textarea id="jsonInput" class="json-textarea" placeholder='[
-  {
-    "match": "Arsenal vs Chelsea",
-    "sport": "Football",
-    "competition": "Angleterre — Premier League",
-    "market": "Résultat du match",
-    "selection": "1 (Arsenal)",
-    "odds": 1.85,
-    "true_prob": 60.5,
-    "time_eat": "30/12 22:00"
-  }
-]'></textarea>
-        <div style="display:flex; gap:8px; margin-top:12px; flex-wrap:wrap;">
-          <button id="btnLoadSampleJson" class="btn btn-secondary">✨ Exemple</button>
-          <button id="btnImportMerge" class="btn btn-primary">➕ Fusionner &amp; Analyser</button>
-          <button id="btnImportReplace" class="btn btn-secondary">🔄 Remplacer tout</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- MOBILE BOTTOM NAVIGATION -->
-    <nav class="bottom-nav" aria-label="Navigation mobile">
-      <button class="bottom-nav-item active" data-view="picks">
-        <span class="nav-ico">📊</span>
-        <span>Pronostics</span>
+    <!-- ADMIN MOBILE BOTTOM NAV -->
+    <nav class="bottom-nav" aria-label="Navigation mobile administrateur">
+      <button class="bottom-nav-item active" data-admin-view="generator">
+        <span class="nav-ico">🔑</span>
+        <span>Codes</span>
       </button>
-      <button class="bottom-nav-item" data-view="tickets">
-        <span class="nav-ico">🎟️</span>
-        <span>Tickets</span>
+      <button class="bottom-nav-item" data-admin-view="clients">
+        <span class="nav-ico">📜</span>
+        <span>Clients</span>
       </button>
-      <button class="bottom-nav-item" data-view="bankroll">
-        <span class="nav-ico">💼</span>
-        <span>Bankroll</span>
+      <button class="bottom-nav-item" data-admin-view="pricing">
+        <span class="nav-ico">💰</span>
+        <span>Tarifs</span>
       </button>
-      <button class="bottom-nav-item" data-view="slip">
-        <span class="nav-ico">🧮</span>
-        <span>Ticket</span>
-        <span id="mobileSlipCount" class="slip-badge hidden">0</span>
-      </button>
-      <button class="bottom-nav-item admin-only hidden" data-view="admin">
-        <span class="nav-ico">🛡️</span>
-        <span>Admin</span>
+      <button class="bottom-nav-item" data-admin-view="settings">
+        <span class="nav-ico">⚙️</span>
+        <span>Sécurité</span>
       </button>
     </nav>
-
   </div>
 
-  <!-- TOAST FEEDBACK -->
+  <!-- ==================================================================
+       MODALS (CLIENT ACCOUNT MODAL + MANUAL JSON IMPORT MODAL)
+       ================================================================== -->
+  <div id="accountModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="accModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="accModalTitle">👤 Mon Abonnement Bet261 Quant Pro</h3>
+        <button id="btnCloseAccountModal" class="modal-close" aria-label="Fermer">✕</button>
+      </div>
+      <div id="accountModalDetails" style="font-size:13px; color:var(--text-secondary); line-height:1.6; margin-bottom:14px;"></div>
+      <div class="form-group">
+        <label for="upgradeCodeInput">Activer ou prolonger avec un nouveau code</label>
+        <div class="input-row">
+          <input type="text" id="upgradeCodeInput" class="form-control" style="font-size:13px; text-transform:uppercase;" placeholder="B261-M30-XXXX-XXXXXXXX" />
+          <button id="btnUpgradeCode" class="btn btn-primary" style="flex:0 0 auto;" type="button">Valider</button>
+        </div>
+      </div>
+      <div style="display:flex; gap:8px; margin-top:12px;">
+        <button id="btnClientSeePlans" class="btn btn-secondary" style="flex:1;" type="button">💎 Voir les Tarifs</button>
+        <button id="btnClientLogout" class="btn btn-danger" type="button">🔒 Déconnexion</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="jsonModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">📥 Importer des cotes bet261.mg (JSON)</h3>
+        <button id="btnCloseModal" class="modal-close" aria-label="Fermer">✕</button>
+      </div>
+      <p style="font-size:12.5px; color:var(--text-secondary); margin-bottom:10px; line-height:1.45;">
+        Collez un JSON brut de l'API <code>bet261.mg</code> ou une liste personnalisée pour recalculer immédiatement +EV, cotes fair et mises Kelly en local.
+      </p>
+      <textarea id="jsonInput" class="json-textarea" placeholder='[{"match":"Arsenal vs Chelsea","sport":"Football","market":"Résultat du match","selection":"1 (Arsenal)","odds":1.85,"true_prob":60.5}]'></textarea>
+      <div style="display:flex; gap:8px; margin-top:12px; flex-wrap:wrap;">
+        <button id="btnLoadSampleJson" class="btn btn-secondary">✨ Exemple</button>
+        <button id="btnImportMerge" class="btn btn-primary">➕ Fusionner</button>
+        <button id="btnImportReplace" class="btn btn-secondary">🔄 Remplacer</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="./auth.js"></script>

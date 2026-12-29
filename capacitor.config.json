@@ -2,7 +2,6 @@
   "appId": "mg.bet261.quantpro",
   "appName": "Bet261 Quant Pro",
   "webDir": "web",
-  "bundledWebRuntime": false,
   "android": {
     "backgroundColor": "#090D16",
     "allowMixedContent": true,
@@ -10,6 +9,8 @@
     "webContentsDebuggingEnabled": false
   },
   "server": {
+    "url": "https://llcryzen-eng.github.io/Gaming/",
+    "cleartext": false,
     "androidScheme": "https"
   }
 }
