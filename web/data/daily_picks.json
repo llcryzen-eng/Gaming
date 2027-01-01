@@ -3,27 +3,27 @@
     "platform": "Bet261 Quant Pro",
     "bookmaker": "bet261.mg",
     "source_status": "live_bet261",
-    "updated_at_utc": "2027-01-01T06:55:34.174215+00:00",
-    "updated_at_eat": "01/01/2027 09:55 EAT",
+    "updated_at_utc": "2027-01-01T09:42:47.626111+00:00",
+    "updated_at_eat": "01/01/2027 12:42 EAT",
     "timezone": "Indian/Antananarivo (UTC+3)",
     "events_scanned": 229,
-    "picks_count": 45,
+    "picks_count": 65,
     "espn_teams_loaded": 1452,
-    "execution_seconds": 6.08
+    "execution_seconds": 6.5
   },
   "kpis": {
-    "a_plus_count": 6,
-    "a_count": 35,
-    "total_picks": 45,
-    "best_ev_pct": 27.25,
-    "avg_odds": 3.25,
-    "verified_stats_picks": 16,
+    "a_plus_count": 8,
+    "a_count": 56,
+    "total_picks": 65,
+    "best_ev_pct": 27.95,
+    "avg_odds": 3.19,
+    "verified_stats_picks": 18,
     "sports_breakdown": {
-      "Football": 24,
-      "Hockey sur glace": 1,
+      "Football": 41,
+      "Tennis": 8,
+      "eSports": 9,
       "Football américain": 5,
-      "eSports": 12,
-      "Tennis": 3
+      "Basketball": 2
     }
   },
   "tickets": [
@@ -33,42 +33,42 @@
       "subtitle": "Sélections à haute probabilité & faible variance — idéal en gestion prudente",
       "risk_level": "safe",
       "recommended_stake_pct": 3.0,
-      "total_odds": 2.95,
-      "combined_prob_pct": 50.4,
-      "combo_ev_pct": 49.0,
+      "total_odds": 2.55,
+      "combined_prob_pct": 77.0,
+      "combo_ev_pct": 96.4,
       "legs": [
         {
-          "pick_id": "89320621_nombre_de_buts_plus_de_1_5_1_5",
+          "pick_id": "89248163_nombre_de_buts_moins_de_3_5_3_5",
           "sport_icon": "⚽",
-          "match_label": "MS Tira vs Maccabi Kiryat Ata-Bialik",
-          "start_time_eat": "01/01 13:25",
-          "market": "Nombre de buts",
-          "selection": "Plus de 1.5 (> 1.5)",
-          "bet261_odds": 1.48,
-          "setup_grade": "A",
-          "ev_pct": 21.07
-        },
-        {
-          "pick_id": "88846846_nombre_de_buts_moins_de_3_5_3_5",
-          "sport_icon": "⚽",
-          "match_label": "Millwall FC vs Wolverhampton Wanderers FC",
+          "match_label": "AL Rayan vs Al-Ain FC (SA)",
           "start_time_eat": "01/01 15:30",
           "market": "Nombre de buts",
           "selection": "Moins de 3.5 (< 3.5)",
-          "bet261_odds": 1.34,
-          "setup_grade": "A+",
-          "ev_pct": 12.55
+          "bet261_odds": 1.39,
+          "setup_grade": "A",
+          "ev_pct": 27.59
         },
         {
-          "pick_id": "89071513_les_deux_quipes_marquent_non",
+          "pick_id": "89319702_nombre_de_buts_moins_de_3_5_3_5",
           "sport_icon": "⚽",
-          "match_label": "Hapoel Azor FC vs AS Nordia Jerusalem",
-          "start_time_eat": "01/01 13:00",
-          "market": "Les deux équipes marquent",
-          "selection": "Non",
-          "bet261_odds": 1.49,
+          "match_label": "Hapoel Nof Hagalil FC vs Ironi Nesher",
+          "start_time_eat": "01/01 13:30",
+          "market": "Nombre de buts",
+          "selection": "Moins de 3.5 (< 3.5)",
+          "bet261_odds": 1.39,
           "setup_grade": "A",
-          "ev_pct": 9.32
+          "ev_pct": 26.81
+        },
+        {
+          "pick_id": "84197162_nombre_de_buts_moins_de_3_5_3_5",
+          "sport_icon": "⚽",
+          "match_label": "Abha Club vs Al-Fateh SC",
+          "start_time_eat": "01/01 15:50",
+          "market": "Nombre de buts",
+          "selection": "Moins de 3.5 (< 3.5)",
+          "bet261_odds": 1.32,
+          "setup_grade": "A+",
+          "ev_pct": 21.44
         }
       ]
     },
@@ -78,21 +78,10 @@
       "subtitle": "Combiné +EV optimisé sur 3 matchs à fort rendement risque/gain",
       "risk_level": "balanced",
       "recommended_stake_pct": 2.0,
-      "total_odds": 4.43,
-      "combined_prob_pct": 44.0,
-      "combo_ev_pct": 94.6,
+      "total_odds": 6.87,
+      "combined_prob_pct": 26.5,
+      "combo_ev_pct": 82.2,
       "legs": [
-        {
-          "pick_id": "89247787_nombre_de_buts_plus_de_1_5_1_5",
-          "sport_icon": "⚽",
-          "match_label": "AL Shoulla FC vs AL Entesar",
-          "start_time_eat": "01/01 15:15",
-          "market": "Nombre de buts",
-          "selection": "Plus de 1.5 (> 1.5)",
-          "bet261_odds": 1.65,
-          "setup_grade": "A",
-          "ev_pct": 27.25
-        },
         {
           "pick_id": "89248412_nombre_de_buts_plus_de_1_5_1_5",
           "sport_icon": "⚽",
@@ -105,15 +94,26 @@
           "ev_pct": 23.76
         },
         {
-          "pick_id": "89248163_nombre_de_buts_plus_de_1_5_1_5",
+          "pick_id": "89402424_nombre_de_buts_plus_de_1_5_1_5",
           "sport_icon": "⚽",
-          "match_label": "AL Rayan vs Al-Ain FC (SA)",
+          "match_label": "Arar vs AL Sahel SC",
           "start_time_eat": "01/01 15:30",
           "market": "Nombre de buts",
           "selection": "Plus de 1.5 (> 1.5)",
-          "bet261_odds": 1.56,
+          "bet261_odds": 2.17,
           "setup_grade": "A",
-          "ev_pct": 23.62
+          "ev_pct": 24.24
+        },
+        {
+          "pick_id": "86224858_r_sultat_du_match_2_lazio_rome",
+          "sport_icon": "⚽",
+          "match_label": "ACF Fiorentina vs Lazio Rome",
+          "start_time_eat": "02/01 17:00",
+          "market": "Résultat du match",
+          "selection": "2 (Lazio Rome)",
+          "bet261_odds": 1.84,
+          "setup_grade": "A+",
+          "ev_pct": 18.26
         }
       ]
     },
@@ -123,60 +123,60 @@
       "subtitle": "Combiné offensif à très forte espérance (+EV) — petite mise conseillée (1%)",
       "risk_level": "aggressive",
       "recommended_stake_pct": 1.0,
-      "total_odds": 199.77,
-      "combined_prob_pct": 1.2,
-      "combo_ev_pct": 146.1,
+      "total_odds": 114.22,
+      "combined_prob_pct": 2.3,
+      "combo_ev_pct": 165.9,
       "legs": [
         {
-          "pick_id": "89239260_r_sultat_du_match_x_match_nul",
+          "pick_id": "88744463_score_exact_score_2_1",
+          "sport_icon": "🎾",
+          "match_label": "Giese, Kelly vs Rodi, Christopher",
+          "start_time_eat": "01/01 23:10",
+          "market": "Score exact",
+          "selection": "Score 2:1",
+          "bet261_odds": 4.7,
+          "setup_grade": "A",
+          "ev_pct": 27.95
+        },
+        {
+          "pick_id": "89239273_r_sultat_du_match_x_match_nul",
           "sport_icon": "🎮",
-          "match_label": "Real Madrid (Kai) vs FC Barcelona (Beckham)",
-          "start_time_eat": "01/01 10:05",
+          "match_label": "France (Pascal) vs Germany (Andrew)",
+          "start_time_eat": "01/01 13:15",
           "market": "Résultat du match",
           "selection": "X (Match nul)",
           "bet261_odds": 4.7,
           "setup_grade": "A",
-          "ev_pct": 26.89
+          "ev_pct": 27.39
         },
         {
-          "pick_id": "89247787_nombre_de_buts_plus_de_1_5_1_5",
+          "pick_id": "89071510_r_sultat_du_match_x_match_nul",
           "sport_icon": "⚽",
-          "match_label": "AL Shoulla FC vs AL Entesar",
-          "start_time_eat": "01/01 15:15",
+          "match_label": "Muaither SC vs Al Mesaimeer",
+          "start_time_eat": "01/01 16:15",
+          "market": "Résultat du match",
+          "selection": "X (Match nul)",
+          "bet261_odds": 3.72,
+          "setup_grade": "A",
+          "ev_pct": 27.81
+        },
+        {
+          "pick_id": "89248163_nombre_de_buts_moins_de_3_5_3_5",
+          "sport_icon": "⚽",
+          "match_label": "AL Rayan vs Al-Ain FC (SA)",
+          "start_time_eat": "01/01 15:30",
           "market": "Nombre de buts",
-          "selection": "Plus de 1.5 (> 1.5)",
-          "bet261_odds": 1.65,
+          "selection": "Moins de 3.5 (< 3.5)",
+          "bet261_odds": 1.39,
           "setup_grade": "A",
-          "ev_pct": 27.25
-        },
-        {
-          "pick_id": "89239235_r_sultat_du_match_x_match_nul",
-          "sport_icon": "🎮",
-          "match_label": "SSC Napoli (Flash) vs Bologna (Dexter)",
-          "start_time_eat": "01/01 10:45",
-          "market": "Résultat du match",
-          "selection": "X (Match nul)",
-          "bet261_odds": 5.6,
-          "setup_grade": "A",
-          "ev_pct": 22.96
-        },
-        {
-          "pick_id": "89239269_r_sultat_du_match_x_match_nul",
-          "sport_icon": "🎮",
-          "match_label": "Real Madrid (Kai) vs Arsenal FC (Dominic)",
-          "start_time_eat": "01/01 10:20",
-          "market": "Résultat du match",
-          "selection": "X (Match nul)",
-          "bet261_odds": 4.6,
-          "setup_grade": "A",
-          "ev_pct": 23.68
+          "ev_pct": 27.59
         }
       ]
     }
   ],
   "picks": [
     {
-      "id": "84197162_les_deux_quipes_marquent_non",
+      "id": "84197162_r_sultat_du_match_x_match_nul",
       "event_id": "84197162",
       "sport": "Football",
       "sport_id": 101,
@@ -191,45 +191,45 @@
       "start_time_eat": "01/01 15:50",
       "start_hour_eat": "15:50",
       "start_date_eat": "2027-01-01",
-      "market": "Les deux équipes marquent",
-      "selection": "Non",
-      "bet261_odds": 1.93,
-      "fair_odds": 1.6,
-      "implied_prob_pct": 51.8,
-      "true_prob_pct": 62.6,
-      "bookmaker_margin_pct": 15.9,
-      "ev_pct": 20.88,
-      "confidence": 74,
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.35,
+      "fair_odds": 2.68,
+      "implied_prob_pct": 29.9,
+      "true_prob_pct": 37.3,
+      "bookmaker_margin_pct": 10.0,
+      "ev_pct": 25.08,
+      "confidence": 79,
       "setup_grade": "A+",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 5.61,
-      "kelly_half_pct": 8.0,
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.67,
+      "kelly_half_pct": 5.34,
       "model_used": "Poisson Dixon-Coles + Stats ESPN",
       "stats_verified": true,
-      "analysis": "Abha Club (0V-5N-11D, 0.56 buts/m pour, 1.5 encaissés) affronte Al-Fateh SC (2V-3N-11D, 0.88 buts/m, 2.0 encaissés). Solidité défensive détectée (P(clean sheet)=62.6%). Probabilité réelle estimée à 62.6% (cote juste 1.60) contre une cote bet261.mg à 1.93 (prob. implicite 51.8%, marge bookmaker 15.9%). Value Bet détectée de +20.9% (+EV) — mise Kelly 1/4 optimale : 5.61% du capital.",
+      "analysis": "Abha Club (LDDLL, 0.56 buts/m pour, 1.5 encaissés) affronte Al-Fateh SC (LLLWL, 0.88 buts/m, 2.0 encaissés). Correction Dixon-Coles petits scores (λ total=1.59). Probabilité réelle estimée à 37.3% (cote juste 2.68) contre une cote bet261.mg à 3.35 (prob. implicite 29.9%, marge bookmaker 10.0%). Value Bet détectée de +25.1% (+EV) — mise Kelly 1/4 optimale : 2.67% du capital.",
       "metrics": {
-        "lambda_home": 0.96,
-        "lambda_away": 0.89,
+        "lambda_home": 0.86,
+        "lambda_away": 0.73,
         "top_scores": [
           [
             "0-0",
-            16.9
-          ],
-          [
-            "1-1",
-            14.5
+            21.3
           ],
           [
             "1-0",
-            14.0
+            16.4
+          ],
+          [
+            "0-1",
+            13.9
           ]
         ],
-        "bookmaker_margin_pct": 10.12
+        "bookmaker_margin_pct": 10.05
       },
       "bet261_url": "https://bet261.mg/sports/event/84197162"
     },
     {
-      "id": "84197162_nombre_de_buts_plus_de_1_5_1_5",
+      "id": "84197162_nombre_de_buts_moins_de_3_5_3_5",
       "event_id": "84197162",
       "sport": "Football",
       "sport_id": 101,
@@ -245,41 +245,94 @@
       "start_hour_eat": "15:50",
       "start_date_eat": "2027-01-01",
       "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 2.15,
-      "fair_odds": 1.78,
-      "implied_prob_pct": 46.5,
-      "true_prob_pct": 56.2,
-      "bookmaker_margin_pct": 11.0,
-      "ev_pct": 20.75,
-      "confidence": 74,
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.32,
+      "fair_odds": 1.09,
+      "implied_prob_pct": 75.8,
+      "true_prob_pct": 92.0,
+      "bookmaker_margin_pct": -14.2,
+      "ev_pct": 21.44,
+      "confidence": 91,
       "setup_grade": "A+",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 4.51,
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
       "kelly_half_pct": 8.0,
       "model_used": "Poisson Dixon-Coles + Stats ESPN",
       "stats_verified": true,
-      "analysis": "Abha Club (0V-5N-11D, 0.56 buts/m pour, 1.5 encaissés) affronte Al-Fateh SC (2V-3N-11D, 0.88 buts/m, 2.0 encaissés). Total buts attendus λ=1.85 (Poisson P(>1.5)=56.2%). Probabilité réelle estimée à 56.2% (cote juste 1.78) contre une cote bet261.mg à 2.15 (prob. implicite 46.5%, marge bookmaker 11.0%). Value Bet détectée de +20.7% (+EV) — mise Kelly 1/4 optimale : 4.51% du capital.",
+      "analysis": "Abha Club (LDDLL, 0.56 buts/m pour, 1.5 encaissés) affronte Al-Fateh SC (LLLWL, 0.88 buts/m, 2.0 encaissés). Total buts attendus λ=1.59 (Poisson P(<3.5)=92.2%). Probabilité réelle estimée à 92.0% (cote juste 1.09) contre une cote bet261.mg à 1.32 (prob. implicite 75.8%, marge bookmaker -14.2%). Value Bet détectée de +21.4% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
       "metrics": {
-        "lambda_home": 0.96,
-        "lambda_away": 0.89,
+        "lambda_home": 0.86,
+        "lambda_away": 0.73,
         "top_scores": [
           [
             "0-0",
-            16.9
-          ],
-          [
-            "1-1",
-            14.5
+            21.3
           ],
           [
             "1-0",
-            14.0
+            16.4
+          ],
+          [
+            "0-1",
+            13.9
           ]
         ],
-        "bookmaker_margin_pct": 10.12
+        "bookmaker_margin_pct": 10.05
       },
       "bet261_url": "https://bet261.mg/sports/event/84197162"
+    },
+    {
+      "id": "84197160_les_deux_quipes_marquent_non",
+      "event_id": "84197160",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Saudi Pro League",
+      "country": "Arabie Saoudite",
+      "league": "Saudi Pro League",
+      "home_team": "Neom SC",
+      "away_team": "Al Ahli Saudi FC",
+      "match_label": "Neom SC vs Al Ahli Saudi FC",
+      "start_time_utc": "2027-01-01T14:00:00+00:00",
+      "start_time_eat": "01/01 17:00",
+      "start_hour_eat": "17:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 2.11,
+      "fair_odds": 1.78,
+      "implied_prob_pct": 47.4,
+      "true_prob_pct": 56.2,
+      "bookmaker_margin_pct": 15.9,
+      "ev_pct": 18.68,
+      "confidence": 79,
+      "setup_grade": "A+",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 4.21,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Stats ESPN",
+      "stats_verified": true,
+      "analysis": "Neom SC (LDLLW, 1.31 buts/m pour, 1.12 encaissés) affronte Al Ahli Saudi FC (WDWWW, 2.5 buts/m, 1.5 encaissés). Solidité défensive détectée (P(clean sheet)=56.2%). Probabilité réelle estimée à 56.2% (cote juste 1.78) contre une cote bet261.mg à 2.11 (prob. implicite 47.4%, marge bookmaker 15.9%). Value Bet détectée de +18.7% (+EV) — mise Kelly 1/4 optimale : 4.21% du capital.",
+      "metrics": {
+        "lambda_home": 0.9,
+        "lambda_away": 1.28,
+        "top_scores": [
+          [
+            "1-1",
+            14.1
+          ],
+          [
+            "0-1",
+            13.5
+          ],
+          [
+            "0-0",
+            12.4
+          ]
+        ],
+        "bookmaker_margin_pct": 10.03
+      },
+      "bet261_url": "https://bet261.mg/sports/event/84197160"
     },
     {
       "id": "86224858_r_sultat_du_match_2_lazio_rome",
@@ -333,6 +386,59 @@
         "bookmaker_margin_pct": 9.98
       },
       "bet261_url": "https://bet261.mg/sports/event/86224858"
+    },
+    {
+      "id": "84197160_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "84197160",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Saudi Pro League",
+      "country": "Arabie Saoudite",
+      "league": "Saudi Pro League",
+      "home_team": "Neom SC",
+      "away_team": "Al Ahli Saudi FC",
+      "match_label": "Neom SC vs Al Ahli Saudi FC",
+      "start_time_utc": "2027-01-01T14:00:00+00:00",
+      "start_time_eat": "01/01 17:00",
+      "start_hour_eat": "17:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.41,
+      "fair_odds": 1.21,
+      "implied_prob_pct": 70.9,
+      "true_prob_pct": 82.4,
+      "bookmaker_margin_pct": -17.2,
+      "ev_pct": 16.25,
+      "confidence": 96,
+      "setup_grade": "A+",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Stats ESPN",
+      "stats_verified": true,
+      "analysis": "Neom SC (LDLLW, 1.31 buts/m pour, 1.12 encaissés) affronte Al Ahli Saudi FC (WDWWW, 2.5 buts/m, 1.5 encaissés). Total buts attendus λ=2.18 (Poisson P(<3.5)=82.4%). Probabilité réelle estimée à 82.4% (cote juste 1.21) contre une cote bet261.mg à 1.41 (prob. implicite 70.9%, marge bookmaker -17.2%). Value Bet détectée de +16.3% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 0.9,
+        "lambda_away": 1.28,
+        "top_scores": [
+          [
+            "1-1",
+            14.1
+          ],
+          [
+            "0-1",
+            13.5
+          ],
+          [
+            "0-0",
+            12.4
+          ]
+        ],
+        "bookmaker_margin_pct": 10.03
+      },
+      "bet261_url": "https://bet261.mg/sports/event/84197160"
     },
     {
       "id": "88846846_nombre_de_buts_moins_de_3_5_3_5",
@@ -458,79 +564,2143 @@
       "start_date_eat": "2027-01-01",
       "market": "Résultat du match",
       "selection": "X (Match nul)",
-      "bet261_odds": 5.76,
-      "fair_odds": 5.24,
-      "implied_prob_pct": 17.4,
-      "true_prob_pct": 19.1,
-      "bookmaker_margin_pct": 10.3,
-      "ev_pct": 10.01,
+      "bet261_odds": 5.86,
+      "fair_odds": 5.28,
+      "implied_prob_pct": 17.1,
+      "true_prob_pct": 18.9,
+      "bookmaker_margin_pct": 10.2,
+      "ev_pct": 10.9,
       "confidence": 79,
       "setup_grade": "A+",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.53,
-      "kelly_half_pct": 1.05,
+      "kelly_quarter_pct": 0.56,
+      "kelly_half_pct": 1.12,
       "model_used": "Poisson Dixon-Coles + Stats ESPN",
       "stats_verified": true,
-      "analysis": "Middlesbrough FC (DLWWW, 1.83 buts/m pour, 1.12 encaissés) affronte Preston North End (WDDLL, 1.21 buts/m, 1.62 encaissés). Correction Dixon-Coles petits scores (λ total=3.03). Probabilité réelle estimée à 19.1% (cote juste 5.24) contre une cote bet261.mg à 5.76 (prob. implicite 17.4%, marge bookmaker 10.3%). Value Bet détectée de +10.0% (+EV) — mise Kelly 1/4 optimale : 0.53% du capital.",
+      "analysis": "Middlesbrough FC (DLWWW, 1.83 buts/m pour, 1.12 encaissés) affronte Preston North End (WDDLL, 1.21 buts/m, 1.62 encaissés). Correction Dixon-Coles petits scores (λ total=3.03). Probabilité réelle estimée à 18.9% (cote juste 5.28) contre une cote bet261.mg à 5.86 (prob. implicite 17.1%, marge bookmaker 10.2%). Value Bet détectée de +10.9% (+EV) — mise Kelly 1/4 optimale : 0.56% du capital.",
       "metrics": {
-        "lambda_home": 2.26,
-        "lambda_away": 0.77,
+        "lambda_home": 2.27,
+        "lambda_away": 0.76,
         "top_scores": [
           [
             "2-0",
-            12.3
+            12.4
           ],
           [
             "1-0",
-            10.2
+            10.3
           ],
           [
             "2-1",
             9.5
           ]
         ],
-        "bookmaker_margin_pct": 10.29
+        "bookmaker_margin_pct": 10.23
       },
       "bet261_url": "https://bet261.mg/sports/event/88859211"
     },
     {
-      "id": "89347776_r_sultat_du_match_1_bowling_green_falcons",
-      "event_id": "89347776",
-      "sport": "Hockey sur glace",
-      "sport_id": 111,
-      "sport_icon": "🏒",
-      "competition": "Etats-Unis — NCAA Men",
-      "country": "Etats-Unis",
-      "league": "NCAA Men",
-      "home_team": "Bowling Green Falcons",
-      "away_team": "Denver Pioneers",
-      "match_label": "Bowling Green Falcons vs Denver Pioneers",
-      "start_time_utc": "2027-01-02T00:07:00+00:00",
-      "start_time_eat": "02/01 03:07",
-      "start_hour_eat": "03:07",
-      "start_date_eat": "2027-01-02",
-      "market": "Résultat du match",
-      "selection": "1 (Bowling Green Falcons)",
-      "bet261_odds": 5.2,
-      "fair_odds": 4.54,
-      "implied_prob_pct": 19.2,
-      "true_prob_pct": 22.0,
-      "bookmaker_margin_pct": 15.0,
-      "ev_pct": 14.6,
-      "confidence": 68,
+      "id": "88744463_score_exact_score_2_1",
+      "event_id": "88744463",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR Newport Beach M01",
+      "country": "UTR Men",
+      "league": "UTR Newport Beach M01",
+      "home_team": "Giese, Kelly",
+      "away_team": "Rodi, Christopher",
+      "match_label": "Giese, Kelly vs Rodi, Christopher",
+      "start_time_utc": "2027-01-01T20:10:00+00:00",
+      "start_time_eat": "01/01 23:10",
+      "start_hour_eat": "23:10",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 2:1",
+      "bet261_odds": 4.7,
+      "fair_odds": 3.67,
+      "implied_prob_pct": 21.3,
+      "true_prob_pct": 27.2,
+      "bookmaker_margin_pct": 18.3,
+      "ev_pct": 27.95,
+      "confidence": 47,
       "setup_grade": "A",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.87,
-      "kelly_half_pct": 1.74,
-      "model_used": "Elo Power Rating + Stats ESPN",
-      "stats_verified": true,
-      "analysis": "Bowling Green Falcons (0V-0D, diff +0.0/m) face à Denver Pioneers (0V-0D, diff +0.0/m). Power Rating Elo (1487 vs 1487). Probabilité réelle estimée à 22.0% (cote juste 4.54) contre une cote bet261.mg à 5.20 (prob. implicite 19.2%, marge bookmaker 15.0%). Value Bet détectée de +14.6% (+EV) — mise Kelly 1/4 optimale : 0.87% du capital.",
+      "kelly_quarter_pct": 1.89,
+      "kelly_half_pct": 3.78,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR Newport Beach M01). Modèle Binomial Sets Bo3 (P(set J1)=55.0%, P(2:1)=27.2%). Probabilité réelle estimée à 27.2% (cote juste 3.67) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 18.3%). Value Bet détectée de +28.0% (+EV) — mise Kelly 1/4 optimale : 1.89% du capital.",
       "metrics": {
-        "elo_home": 1487,
-        "elo_away": 1487,
-        "bookmaker_margin_pct": 15.04
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 20.14
       },
-      "bet261_url": "https://bet261.mg/sports/event/89347776"
+      "bet261_url": "https://bet261.mg/sports/event/88744463"
+    },
+    {
+      "id": "89071510_r_sultat_du_match_x_match_nul",
+      "event_id": "89071510",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Qatar — Emir Cup",
+      "country": "Qatar",
+      "league": "Emir Cup",
+      "home_team": "Muaither SC",
+      "away_team": "Al Mesaimeer",
+      "match_label": "Muaither SC vs Al Mesaimeer",
+      "start_time_utc": "2027-01-01T13:15:00+00:00",
+      "start_time_eat": "01/01 16:15",
+      "start_hour_eat": "16:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.72,
+      "fair_odds": 2.91,
+      "implied_prob_pct": 26.9,
+      "true_prob_pct": 34.4,
+      "bookmaker_margin_pct": 17.2,
+      "ev_pct": 27.81,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.56,
+      "kelly_half_pct": 5.11,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Qatar — Emir Cup). Correction Dixon-Coles petits scores (λ total=1.73). Probabilité réelle estimée à 34.4% (cote juste 2.91) contre une cote bet261.mg à 3.72 (prob. implicite 26.9%, marge bookmaker 17.2%). Value Bet détectée de +27.8% (+EV) — mise Kelly 1/4 optimale : 2.56% du capital.",
+      "metrics": {
+        "lambda_home": 1.1,
+        "lambda_away": 0.63,
+        "top_scores": [
+          [
+            "0-0",
+            18.8
+          ],
+          [
+            "1-0",
+            18.6
+          ],
+          [
+            "1-1",
+            13.2
+          ]
+        ],
+        "bookmaker_margin_pct": 17.15
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89071510"
+    },
+    {
+      "id": "89248163_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89248163",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Rayan",
+      "away_team": "Al-Ain FC (SA)",
+      "match_label": "AL Rayan vs Al-Ain FC (SA)",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.39,
+      "fair_odds": 1.09,
+      "implied_prob_pct": 71.9,
+      "true_prob_pct": 91.8,
+      "bookmaker_margin_pct": 17.8,
+      "ev_pct": 27.59,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=1.63 (Poisson P(<3.5)=91.8%). Probabilité réelle estimée à 91.8% (cote juste 1.09) contre une cote bet261.mg à 1.39 (prob. implicite 71.9%, marge bookmaker 17.8%). Value Bet détectée de +27.6% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 0.47,
+        "lambda_away": 1.16,
+        "top_scores": [
+          [
+            "0-1",
+            22.0
+          ],
+          [
+            "0-0",
+            20.6
+          ],
+          [
+            "0-2",
+            13.2
+          ]
+        ],
+        "bookmaker_margin_pct": 16.88
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248163"
+    },
+    {
+      "id": "89239273_r_sultat_du_match_x_match_nul",
+      "event_id": "89239273",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "France (Pascal)",
+      "away_team": "Germany (Andrew)",
+      "match_label": "France (Pascal) vs Germany (Andrew)",
+      "start_time_utc": "2027-01-01T10:15:00+00:00",
+      "start_time_eat": "01/01 13:15",
+      "start_hour_eat": "13:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.7,
+      "fair_odds": 3.69,
+      "implied_prob_pct": 21.3,
+      "true_prob_pct": 27.1,
+      "bookmaker_margin_pct": 13.1,
+      "ev_pct": 27.39,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.85,
+      "kelly_half_pct": 3.7,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.82). Probabilité réelle estimée à 27.1% (cote juste 3.69) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 13.1%). Value Bet détectée de +27.4% (+EV) — mise Kelly 1/4 optimale : 1.85% du capital.",
+      "metrics": {
+        "lambda_home": 1.43,
+        "lambda_away": 1.39,
+        "top_scores": [
+          [
+            "1-1",
+            12.8
+          ],
+          [
+            "2-1",
+            8.5
+          ],
+          [
+            "1-2",
+            8.2
+          ]
+        ],
+        "bookmaker_margin_pct": 13.05
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239273"
+    },
+    {
+      "id": "89319702_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89319702",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Hapoel Nof Hagalil FC",
+      "away_team": "Ironi Nesher",
+      "match_label": "Hapoel Nof Hagalil FC vs Ironi Nesher",
+      "start_time_utc": "2027-01-01T10:30:00+00:00",
+      "start_time_eat": "01/01 13:30",
+      "start_hour_eat": "13:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.39,
+      "fair_odds": 1.1,
+      "implied_prob_pct": 71.9,
+      "true_prob_pct": 91.2,
+      "bookmaker_margin_pct": 18.2,
+      "ev_pct": 26.81,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=1.67 (Poisson P(<3.5)=91.2%). Probabilité réelle estimée à 91.2% (cote juste 1.10) contre une cote bet261.mg à 1.39 (prob. implicite 71.9%, marge bookmaker 18.2%). Value Bet détectée de +26.8% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 1.01,
+        "lambda_away": 0.66,
+        "top_scores": [
+          [
+            "0-0",
+            20.0
+          ],
+          [
+            "1-0",
+            18.1
+          ],
+          [
+            "1-1",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.94
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89319702"
+    },
+    {
+      "id": "89319449_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89319449",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Baqa Al-Gharbiyye",
+      "away_team": "Hapoel Bnei Musmus",
+      "match_label": "Baqa Al-Gharbiyye vs Hapoel Bnei Musmus",
+      "start_time_utc": "2027-01-01T11:00:00+00:00",
+      "start_time_eat": "01/01 14:00",
+      "start_hour_eat": "14:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.36,
+      "fair_odds": 1.09,
+      "implied_prob_pct": 73.5,
+      "true_prob_pct": 92.0,
+      "bookmaker_margin_pct": 18.2,
+      "ev_pct": 25.12,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=1.53 (Poisson P(<3.5)=93.0%). Probabilité réelle estimée à 92.0% (cote juste 1.09) contre une cote bet261.mg à 1.36 (prob. implicite 73.5%, marge bookmaker 18.2%). Value Bet détectée de +25.1% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 0.87,
+        "lambda_away": 0.66,
+        "top_scores": [
+          [
+            "0-0",
+            22.5
+          ],
+          [
+            "1-0",
+            17.8
+          ],
+          [
+            "1-1",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 17.31
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89319449"
+    },
+    {
+      "id": "89319448_r_sultat_du_match_x_match_nul",
+      "event_id": "89319448",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "FC Zeirey Tamra",
+      "away_team": "Maccabi Neve Shaanan Eldad",
+      "match_label": "FC Zeirey Tamra vs Maccabi Neve Shaanan Eldad",
+      "start_time_utc": "2027-01-01T11:00:00+00:00",
+      "start_time_eat": "01/01 14:00",
+      "start_hour_eat": "14:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.25,
+      "fair_odds": 2.6,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 38.4,
+      "bookmaker_margin_pct": 17.1,
+      "ev_pct": 24.81,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.76,
+      "kelly_half_pct": 5.51,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Israël — Ligue Alef). Correction Dixon-Coles petits scores (λ total=1.5). Probabilité réelle estimée à 38.4% (cote juste 2.60) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.1%). Value Bet détectée de +24.8% (+EV) — mise Kelly 1/4 optimale : 2.76% du capital.",
+      "metrics": {
+        "lambda_home": 0.64,
+        "lambda_away": 0.86,
+        "top_scores": [
+          [
+            "0-0",
+            23.3
+          ],
+          [
+            "0-1",
+            18.1
+          ],
+          [
+            "1-0",
+            13.4
+          ]
+        ],
+        "bookmaker_margin_pct": 17.07
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89319448"
+    },
+    {
+      "id": "89239304_r_sultat_du_match_x_match_nul",
+      "event_id": "89239304",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Strasbourg (Kai)",
+      "away_team": "Olympique Lyonnais (Beckham)",
+      "match_label": "Strasbourg (Kai) vs Olympique Lyonnais (Beckham)",
+      "start_time_utc": "2027-01-01T09:50:00+00:00",
+      "start_time_eat": "01/01 12:50",
+      "start_hour_eat": "12:50",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.6,
+      "fair_odds": 3.7,
+      "implied_prob_pct": 21.7,
+      "true_prob_pct": 27.0,
+      "bookmaker_margin_pct": 13.2,
+      "ev_pct": 24.36,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.69,
+      "kelly_half_pct": 3.38,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.8). Probabilité réelle estimée à 27.0% (cote juste 3.70) contre une cote bet261.mg à 4.60 (prob. implicite 21.7%, marge bookmaker 13.2%). Value Bet détectée de +24.4% (+EV) — mise Kelly 1/4 optimale : 1.69% du capital.",
+      "metrics": {
+        "lambda_home": 1.5,
+        "lambda_away": 1.3,
+        "top_scores": [
+          [
+            "1-1",
+            12.8
+          ],
+          [
+            "2-1",
+            8.9
+          ],
+          [
+            "1-0",
+            8.1
+          ]
+        ],
+        "bookmaker_margin_pct": 13.23
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239304"
+    },
+    {
+      "id": "89402424_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89402424",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "Arar",
+      "away_team": "AL Sahel SC",
+      "match_label": "Arar vs AL Sahel SC",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 2.17,
+      "fair_odds": 1.75,
+      "implied_prob_pct": 46.1,
+      "true_prob_pct": 57.3,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 24.24,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 5.18,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=1.89 (Poisson P(>1.5)=57.3%). Probabilité réelle estimée à 57.3% (cote juste 1.75) contre une cote bet261.mg à 2.17 (prob. implicite 46.1%, marge bookmaker 18.0%). Value Bet détectée de +24.2% (+EV) — mise Kelly 1/4 optimale : 5.18% du capital.",
+      "metrics": {
+        "lambda_home": 0.92,
+        "lambda_away": 0.97,
+        "top_scores": [
+          [
+            "0-0",
+            16.3
+          ],
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-1",
+            13.6
+          ]
+        ],
+        "bookmaker_margin_pct": 17.04
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89402424"
+    },
+    {
+      "id": "89239280_r_sultat_du_match_x_match_nul",
+      "event_id": "89239280",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Japan (Flash)",
+      "away_team": "Spain (Dexter)",
+      "match_label": "Japan (Flash) vs Spain (Dexter)",
+      "start_time_utc": "2027-01-01T10:30:00+00:00",
+      "start_time_eat": "01/01 13:30",
+      "start_hour_eat": "13:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 5.2,
+      "fair_odds": 4.19,
+      "implied_prob_pct": 19.2,
+      "true_prob_pct": 23.9,
+      "bookmaker_margin_pct": 13.2,
+      "ev_pct": 24.23,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.44,
+      "kelly_half_pct": 2.88,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.89). Probabilité réelle estimée à 23.9% (cote juste 4.19) contre une cote bet261.mg à 5.20 (prob. implicite 19.2%, marge bookmaker 13.2%). Value Bet détectée de +24.2% (+EV) — mise Kelly 1/4 optimale : 1.44% du capital.",
+      "metrics": {
+        "lambda_home": 1.89,
+        "lambda_away": 1.0,
+        "top_scores": [
+          [
+            "1-1",
+            11.4
+          ],
+          [
+            "2-0",
+            10.0
+          ],
+          [
+            "2-1",
+            9.9
+          ]
+        ],
+        "bookmaker_margin_pct": 13.19
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239280"
+    },
+    {
+      "id": "88975647_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "88975647",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Ethiopie — Premier League",
+      "country": "Ethiopie",
+      "league": "Premier League",
+      "home_team": "Defense Force SC",
+      "away_team": "Adama City FC",
+      "match_label": "Defense Force SC vs Adama City FC",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 2.6,
+      "fair_odds": 2.1,
+      "implied_prob_pct": 38.5,
+      "true_prob_pct": 47.7,
+      "bookmaker_margin_pct": 18.5,
+      "ev_pct": 24.06,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 3.76,
+      "kelly_half_pct": 7.52,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Ethiopie — Premier League). Total buts attendus λ=1.57 (Poisson P(>1.5)=47.7%). Probabilité réelle estimée à 47.7% (cote juste 2.10) contre une cote bet261.mg à 2.60 (prob. implicite 38.5%, marge bookmaker 18.5%). Value Bet détectée de +24.1% (+EV) — mise Kelly 1/4 optimale : 3.76% du capital.",
+      "metrics": {
+        "lambda_home": 0.9,
+        "lambda_away": 0.67,
+        "top_scores": [
+          [
+            "0-0",
+            21.7
+          ],
+          [
+            "1-0",
+            17.7
+          ],
+          [
+            "1-1",
+            13.6
+          ]
+        ],
+        "bookmaker_margin_pct": 17.14
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88975647"
+    },
+    {
+      "id": "89320621_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89320621",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "MS Tira",
+      "away_team": "Maccabi Kiryat Ata-Bialik",
+      "match_label": "MS Tira vs Maccabi Kiryat Ata-Bialik",
+      "start_time_utc": "2027-01-01T10:25:00+00:00",
+      "start_time_eat": "01/01 13:25",
+      "start_hour_eat": "13:25",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.4,
+      "fair_odds": 1.13,
+      "implied_prob_pct": 71.4,
+      "true_prob_pct": 88.6,
+      "bookmaker_margin_pct": 17.7,
+      "ev_pct": 24.01,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=1.84 (Poisson P(<3.5)=88.6%). Probabilité réelle estimée à 88.6% (cote juste 1.13) contre une cote bet261.mg à 1.40 (prob. implicite 71.4%, marge bookmaker 17.7%). Value Bet détectée de +24.0% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 1.23,
+        "lambda_away": 0.61,
+        "top_scores": [
+          [
+            "1-0",
+            18.6
+          ],
+          [
+            "0-0",
+            16.9
+          ],
+          [
+            "1-1",
+            12.9
+          ]
+        ],
+        "bookmaker_margin_pct": 16.69
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89320621"
+    },
+    {
+      "id": "89248412_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89248412",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "Wej Taif SC",
+      "away_team": "Hetten FC",
+      "match_label": "Wej Taif SC vs Hetten FC",
+      "start_time_utc": "2027-01-01T12:50:00+00:00",
+      "start_time_eat": "01/01 15:50",
+      "start_hour_eat": "15:50",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 1.72,
+      "fair_odds": 1.39,
+      "implied_prob_pct": 58.1,
+      "true_prob_pct": 72.0,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 23.76,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.49 (Poisson P(>1.5)=72.0%). Probabilité réelle estimée à 72.0% (cote juste 1.39) contre une cote bet261.mg à 1.72 (prob. implicite 58.1%, marge bookmaker 18.0%). Value Bet détectée de +23.8% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 1.67,
+        "lambda_away": 0.82,
+        "top_scores": [
+          [
+            "1-0",
+            13.0
+          ],
+          [
+            "1-1",
+            12.2
+          ],
+          [
+            "2-0",
+            11.6
+          ]
+        ],
+        "bookmaker_margin_pct": 17.01
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248412"
+    },
+    {
+      "id": "89248164_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89248164",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Gottah",
+      "away_team": "Nairea",
+      "match_label": "AL Gottah vs Nairea",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 2.04,
+      "fair_odds": 1.66,
+      "implied_prob_pct": 49.0,
+      "true_prob_pct": 60.3,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 23.09,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 5.55,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=1.99 (Poisson P(>1.5)=60.3%). Probabilité réelle estimée à 60.3% (cote juste 1.66) contre une cote bet261.mg à 2.04 (prob. implicite 49.0%, marge bookmaker 18.0%). Value Bet détectée de +23.1% (+EV) — mise Kelly 1/4 optimale : 5.55% du capital.",
+      "metrics": {
+        "lambda_home": 0.96,
+        "lambda_away": 1.03,
+        "top_scores": [
+          [
+            "0-0",
+            14.7
+          ],
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-1",
+            12.9
+          ]
+        ],
+        "bookmaker_margin_pct": 17.38
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248164"
+    },
+    {
+      "id": "89239306_r_sultat_du_match_x_match_nul",
+      "event_id": "89239306",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Strasbourg (Kai)",
+      "away_team": "Rennes (Dominic)",
+      "match_label": "Strasbourg (Kai) vs Rennes (Dominic)",
+      "start_time_utc": "2027-01-01T10:05:00+00:00",
+      "start_time_eat": "01/01 13:05",
+      "start_hour_eat": "13:05",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.5,
+      "fair_odds": 3.67,
+      "implied_prob_pct": 22.2,
+      "true_prob_pct": 27.2,
+      "bookmaker_margin_pct": 13.1,
+      "ev_pct": 22.53,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.61,
+      "kelly_half_pct": 3.22,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.78). Probabilité réelle estimée à 27.2% (cote juste 3.67) contre une cote bet261.mg à 4.50 (prob. implicite 22.2%, marge bookmaker 13.1%). Value Bet détectée de +22.5% (+EV) — mise Kelly 1/4 optimale : 1.61% du capital.",
+      "metrics": {
+        "lambda_home": 1.34,
+        "lambda_away": 1.44,
+        "top_scores": [
+          [
+            "1-1",
+            12.9
+          ],
+          [
+            "1-2",
+            8.6
+          ],
+          [
+            "2-1",
+            8.0
+          ]
+        ],
+        "bookmaker_margin_pct": 13.13
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239306"
+    },
+    {
+      "id": "89319449_r_sultat_du_match_x_match_nul",
+      "event_id": "89319449",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Baqa Al-Gharbiyye",
+      "away_team": "Hapoel Bnei Musmus",
+      "match_label": "Baqa Al-Gharbiyye vs Hapoel Bnei Musmus",
+      "start_time_utc": "2027-01-01T11:00:00+00:00",
+      "start_time_eat": "01/01 14:00",
+      "start_hour_eat": "14:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.2,
+      "fair_odds": 2.64,
+      "implied_prob_pct": 31.2,
+      "true_prob_pct": 37.9,
+      "bookmaker_margin_pct": 17.3,
+      "ev_pct": 21.31,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.42,
+      "kelly_half_pct": 4.84,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Israël — Ligue Alef). Correction Dixon-Coles petits scores (λ total=1.53). Probabilité réelle estimée à 37.9% (cote juste 2.64) contre une cote bet261.mg à 3.20 (prob. implicite 31.2%, marge bookmaker 17.3%). Value Bet détectée de +21.3% (+EV) — mise Kelly 1/4 optimale : 2.42% du capital.",
+      "metrics": {
+        "lambda_home": 0.87,
+        "lambda_away": 0.66,
+        "top_scores": [
+          [
+            "0-0",
+            22.5
+          ],
+          [
+            "1-0",
+            17.8
+          ],
+          [
+            "1-1",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 17.31
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89319449"
+    },
+    {
+      "id": "89247932_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89247932",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Qwarah",
+      "away_team": "Mudhar",
+      "match_label": "AL Qwarah vs Mudhar",
+      "start_time_utc": "2027-01-01T12:25:00+00:00",
+      "start_time_eat": "01/01 15:25",
+      "start_hour_eat": "15:25",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.33,
+      "fair_odds": 1.1,
+      "implied_prob_pct": 75.2,
+      "true_prob_pct": 91.1,
+      "bookmaker_margin_pct": 17.7,
+      "ev_pct": 21.18,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=1.67 (Poisson P(<3.5)=91.1%). Probabilité réelle estimée à 91.1% (cote juste 1.10) contre une cote bet261.mg à 1.33 (prob. implicite 75.2%, marge bookmaker 17.7%). Value Bet détectée de +21.2% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 1.1,
+        "lambda_away": 0.57,
+        "top_scores": [
+          [
+            "0-0",
+            19.8
+          ],
+          [
+            "1-0",
+            19.7
+          ],
+          [
+            "1-1",
+            12.8
+          ]
+        ],
+        "bookmaker_margin_pct": 16.81
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89247932"
+    },
+    {
+      "id": "89355965_r_sultat_du_match_x_match_nul",
+      "event_id": "89355965",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Pays de Galles — D1 Pays de Galles",
+      "country": "Pays de Galles",
+      "league": "D1 Pays de Galles",
+      "home_team": "Flint Town United",
+      "away_team": "Llandudno FC",
+      "match_label": "Flint Town United vs Llandudno FC",
+      "start_time_utc": "2027-01-01T14:30:00+00:00",
+      "start_time_eat": "01/01 17:30",
+      "start_hour_eat": "17:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.4,
+      "fair_odds": 2.82,
+      "implied_prob_pct": 29.4,
+      "true_prob_pct": 35.4,
+      "bookmaker_margin_pct": 11.1,
+      "ev_pct": 20.51,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.14,
+      "kelly_half_pct": 4.27,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Pays de Galles — D1 Pays de Galles). Correction Dixon-Coles petits scores (λ total=1.63). Probabilité réelle estimée à 35.4% (cote juste 2.82) contre une cote bet261.mg à 3.40 (prob. implicite 29.4%, marge bookmaker 11.1%). Value Bet détectée de +20.5% (+EV) — mise Kelly 1/4 optimale : 2.14% du capital.",
+      "metrics": {
+        "lambda_home": 1.04,
+        "lambda_away": 0.59,
+        "top_scores": [
+          [
+            "0-0",
+            20.5
+          ],
+          [
+            "1-0",
+            19.4
+          ],
+          [
+            "1-1",
+            13.0
+          ]
+        ],
+        "bookmaker_margin_pct": 11.06
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89355965"
+    },
+    {
+      "id": "89390896_score_exact_score_1_2",
+      "event_id": "89390896",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Philadelphia Men+H 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Philadelphia Men+H 01",
+      "home_team": "Wen, Evan",
+      "away_team": "Lee, Harrison",
+      "match_label": "Wen, Evan vs Lee, Harrison",
+      "start_time_utc": "2027-01-01T15:00:00+00:00",
+      "start_time_eat": "01/01 18:00",
+      "start_hour_eat": "18:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 1:2",
+      "bet261_odds": 5.8,
+      "fair_odds": 4.81,
+      "implied_prob_pct": 17.2,
+      "true_prob_pct": 20.8,
+      "bookmaker_margin_pct": 17.9,
+      "ev_pct": 20.48,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.07,
+      "kelly_half_pct": 2.13,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Philadelphia Men+H 01). Modèle Binomial Sets Bo3 (P(set J1)=57.5%, P(1:2)=20.8%). Probabilité réelle estimée à 20.8% (cote juste 4.81) contre une cote bet261.mg à 5.80 (prob. implicite 17.2%, marge bookmaker 17.9%). Value Bet détectée de +20.5% (+EV) — mise Kelly 1/4 optimale : 1.07% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 20.18
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89390896"
+    },
+    {
+      "id": "89402408_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89402408",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "Afief",
+      "away_team": "Al Taraji",
+      "match_label": "Afief vs Al Taraji",
+      "start_time_utc": "2027-01-01T12:35:00+00:00",
+      "start_time_eat": "01/01 15:35",
+      "start_hour_eat": "15:35",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 1.94,
+      "fair_odds": 1.61,
+      "implied_prob_pct": 51.5,
+      "true_prob_pct": 62.1,
+      "bookmaker_margin_pct": 18.2,
+      "ev_pct": 20.45,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 5.44,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.06 (Poisson P(>1.5)=62.1%). Probabilité réelle estimée à 62.1% (cote juste 1.61) contre une cote bet261.mg à 1.94 (prob. implicite 51.5%, marge bookmaker 18.2%). Value Bet détectée de +20.4% (+EV) — mise Kelly 1/4 optimale : 5.44% du capital.",
+      "metrics": {
+        "lambda_home": 1.05,
+        "lambda_away": 1.01,
+        "top_scores": [
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-0",
+            13.8
+          ],
+          [
+            "1-0",
+            12.3
+          ]
+        ],
+        "bookmaker_margin_pct": 16.89
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89402408"
+    },
+    {
+      "id": "89320622_r_sultat_du_match_x_match_nul",
+      "event_id": "89320622",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Hapoel Hadera FC",
+      "away_team": "Holon Yermiyahu FC",
+      "match_label": "Hapoel Hadera FC vs Holon Yermiyahu FC",
+      "start_time_utc": "2027-01-01T10:20:00+00:00",
+      "start_time_eat": "01/01 13:20",
+      "start_hour_eat": "13:20",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.15,
+      "fair_odds": 2.62,
+      "implied_prob_pct": 31.7,
+      "true_prob_pct": 38.1,
+      "bookmaker_margin_pct": 16.7,
+      "ev_pct": 20.05,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.33,
+      "kelly_half_pct": 4.66,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Israël — Ligue Alef). Correction Dixon-Coles petits scores (λ total=1.47). Probabilité réelle estimée à 38.1% (cote juste 2.62) contre une cote bet261.mg à 3.15 (prob. implicite 31.7%, marge bookmaker 16.7%). Value Bet détectée de +20.0% (+EV) — mise Kelly 1/4 optimale : 2.33% du capital.",
+      "metrics": {
+        "lambda_home": 0.92,
+        "lambda_away": 0.55,
+        "top_scores": [
+          [
+            "0-0",
+            24.0
+          ],
+          [
+            "1-0",
+            20.3
+          ],
+          [
+            "1-1",
+            12.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.68
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89320622"
+    },
+    {
+      "id": "89319702_r_sultat_du_match_x_match_nul",
+      "event_id": "89319702",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Hapoel Nof Hagalil FC",
+      "away_team": "Ironi Nesher",
+      "match_label": "Hapoel Nof Hagalil FC vs Ironi Nesher",
+      "start_time_utc": "2027-01-01T10:30:00+00:00",
+      "start_time_eat": "01/01 13:30",
+      "start_hour_eat": "13:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.35,
+      "fair_odds": 2.8,
+      "implied_prob_pct": 29.9,
+      "true_prob_pct": 35.7,
+      "bookmaker_margin_pct": 16.9,
+      "ev_pct": 19.67,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 2.09,
+      "kelly_half_pct": 4.18,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Israël — Ligue Alef). Correction Dixon-Coles petits scores (λ total=1.67). Probabilité réelle estimée à 35.7% (cote juste 2.80) contre une cote bet261.mg à 3.35 (prob. implicite 29.9%, marge bookmaker 16.9%). Value Bet détectée de +19.7% (+EV) — mise Kelly 1/4 optimale : 2.09% du capital.",
+      "metrics": {
+        "lambda_home": 1.01,
+        "lambda_away": 0.66,
+        "top_scores": [
+          [
+            "0-0",
+            20.0
+          ],
+          [
+            "1-0",
+            18.1
+          ],
+          [
+            "1-1",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.94
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89319702"
+    },
+    {
+      "id": "89239284_r_sultat_du_match_x_match_nul",
+      "event_id": "89239284",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Japan (Flash)",
+      "away_team": "Argentina (Logan)",
+      "match_label": "Japan (Flash) vs Argentina (Logan)",
+      "start_time_utc": "2027-01-01T09:45:00+00:00",
+      "start_time_eat": "01/01 12:45",
+      "start_hour_eat": "12:45",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 4.4,
+      "fair_odds": 3.73,
+      "implied_prob_pct": 22.7,
+      "true_prob_pct": 26.8,
+      "bookmaker_margin_pct": 13.2,
+      "ev_pct": 17.94,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.32,
+      "kelly_half_pct": 2.64,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.77). Probabilité réelle estimée à 26.8% (cote juste 3.73) contre une cote bet261.mg à 4.40 (prob. implicite 22.7%, marge bookmaker 13.2%). Value Bet détectée de +17.9% (+EV) — mise Kelly 1/4 optimale : 1.32% du capital.",
+      "metrics": {
+        "lambda_home": 1.57,
+        "lambda_away": 1.2,
+        "top_scores": [
+          [
+            "1-1",
+            12.7
+          ],
+          [
+            "2-1",
+            9.3
+          ],
+          [
+            "1-0",
+            8.9
+          ]
+        ],
+        "bookmaker_margin_pct": 13.24
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239284"
+    },
+    {
+      "id": "89247787_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89247787",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Shoulla FC",
+      "away_team": "AL Entesar",
+      "match_label": "AL Shoulla FC vs AL Entesar",
+      "start_time_utc": "2027-01-01T12:15:00+00:00",
+      "start_time_eat": "01/01 15:15",
+      "start_hour_eat": "15:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.28,
+      "fair_odds": 1.1,
+      "implied_prob_pct": 78.1,
+      "true_prob_pct": 91.2,
+      "bookmaker_margin_pct": 18.3,
+      "ev_pct": 16.78,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=1.66 (Poisson P(<3.5)=91.2%). Probabilité réelle estimée à 91.2% (cote juste 1.10) contre une cote bet261.mg à 1.28 (prob. implicite 78.1%, marge bookmaker 18.3%). Value Bet détectée de +16.8% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 1.13,
+        "lambda_away": 0.53,
+        "top_scores": [
+          [
+            "1-0",
+            20.5
+          ],
+          [
+            "0-0",
+            19.9
+          ],
+          [
+            "1-1",
+            12.3
+          ]
+        ],
+        "bookmaker_margin_pct": 16.96
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89247787"
+    },
+    {
+      "id": "89248164_les_deux_quipes_marquent_non",
+      "event_id": "89248164",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Gottah",
+      "away_team": "Nairea",
+      "match_label": "AL Gottah vs Nairea",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.96,
+      "fair_odds": 1.69,
+      "implied_prob_pct": 51.0,
+      "true_prob_pct": 59.1,
+      "bookmaker_margin_pct": 18.1,
+      "ev_pct": 15.89,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 4.14,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Arabie Saoudite — Second Division). Solidité défensive détectée (P(clean sheet)=59.1%). Probabilité réelle estimée à 59.1% (cote juste 1.69) contre une cote bet261.mg à 1.96 (prob. implicite 51.0%, marge bookmaker 18.1%). Value Bet détectée de +15.9% (+EV) — mise Kelly 1/4 optimale : 4.14% du capital.",
+      "metrics": {
+        "lambda_home": 0.96,
+        "lambda_away": 1.03,
+        "top_scores": [
+          [
+            "0-0",
+            14.7
+          ],
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-1",
+            12.9
+          ]
+        ],
+        "bookmaker_margin_pct": 17.38
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248164"
+    },
+    {
+      "id": "89248163_r_sultat_du_match_x_match_nul",
+      "event_id": "89248163",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Rayan",
+      "away_team": "Al-Ain FC (SA)",
+      "match_label": "AL Rayan vs Al-Ain FC (SA)",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.45,
+      "fair_odds": 2.98,
+      "implied_prob_pct": 29.0,
+      "true_prob_pct": 33.6,
+      "bookmaker_margin_pct": 16.9,
+      "ev_pct": 15.83,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.62,
+      "kelly_half_pct": 3.23,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Arabie Saoudite — Second Division). Correction Dixon-Coles petits scores (λ total=1.63). Probabilité réelle estimée à 33.6% (cote juste 2.98) contre une cote bet261.mg à 3.45 (prob. implicite 29.0%, marge bookmaker 16.9%). Value Bet détectée de +15.8% (+EV) — mise Kelly 1/4 optimale : 1.62% du capital.",
+      "metrics": {
+        "lambda_home": 0.47,
+        "lambda_away": 1.16,
+        "top_scores": [
+          [
+            "0-1",
+            22.0
+          ],
+          [
+            "0-0",
+            20.6
+          ],
+          [
+            "0-2",
+            13.2
+          ]
+        ],
+        "bookmaker_margin_pct": 16.88
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248163"
+    },
+    {
+      "id": "89380561_score_exact_score_1_2",
+      "event_id": "89380561",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Philadelphia Men+H 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Philadelphia Men+H 01",
+      "home_team": "Vysochenko, Oleksandr",
+      "away_team": "Bielen, Sebastian",
+      "match_label": "Vysochenko, Oleksandr vs Bielen, Sebastian",
+      "start_time_utc": "2027-01-01T15:00:00+00:00",
+      "start_time_eat": "01/01 18:00",
+      "start_hour_eat": "18:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 1:2",
+      "bet261_odds": 5.6,
+      "fair_odds": 4.84,
+      "implied_prob_pct": 17.9,
+      "true_prob_pct": 20.7,
+      "bookmaker_margin_pct": 17.8,
+      "ev_pct": 15.76,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.86,
+      "kelly_half_pct": 1.71,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Philadelphia Men+H 01). Modèle Binomial Sets Bo3 (P(set J1)=57.7%, P(1:2)=20.7%). Probabilité réelle estimée à 20.7% (cote juste 4.84) contre une cote bet261.mg à 5.60 (prob. implicite 17.9%, marge bookmaker 17.8%). Value Bet détectée de +15.8% (+EV) — mise Kelly 1/4 optimale : 0.86% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 19.68
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89380561"
+    },
+    {
+      "id": "89320622_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "89320622",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "Hapoel Hadera FC",
+      "away_team": "Holon Yermiyahu FC",
+      "match_label": "Hapoel Hadera FC vs Holon Yermiyahu FC",
+      "start_time_utc": "2027-01-01T10:20:00+00:00",
+      "start_time_eat": "01/01 13:20",
+      "start_hour_eat": "13:20",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.25,
+      "fair_odds": 1.09,
+      "implied_prob_pct": 80.0,
+      "true_prob_pct": 92.0,
+      "bookmaker_margin_pct": 17.7,
+      "ev_pct": 15.0,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "safe",
+      "kelly_quarter_pct": 8.0,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=1.47 (Poisson P(<3.5)=93.9%). Probabilité réelle estimée à 92.0% (cote juste 1.09) contre une cote bet261.mg à 1.25 (prob. implicite 80.0%, marge bookmaker 17.7%). Value Bet détectée de +15.0% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
+      "metrics": {
+        "lambda_home": 0.92,
+        "lambda_away": 0.55,
+        "top_scores": [
+          [
+            "0-0",
+            24.0
+          ],
+          [
+            "1-0",
+            20.3
+          ],
+          [
+            "1-1",
+            12.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.68
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89320622"
+    },
+    {
+      "id": "89248231_nombre_de_buts_plus_de_1_5_1_5",
+      "event_id": "89248231",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Qala",
+      "away_team": "Baish",
+      "match_label": "AL Qala vs Baish",
+      "start_time_utc": "2027-01-01T12:35:00+00:00",
+      "start_time_eat": "01/01 15:35",
+      "start_hour_eat": "15:35",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Plus de 1.5 (> 1.5)",
+      "bet261_odds": 1.88,
+      "fair_odds": 1.64,
+      "implied_prob_pct": 53.2,
+      "true_prob_pct": 60.9,
+      "bookmaker_margin_pct": 18.1,
+      "ev_pct": 14.53,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 4.13,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.02 (Poisson P(>1.5)=60.9%). Probabilité réelle estimée à 60.9% (cote juste 1.64) contre une cote bet261.mg à 1.88 (prob. implicite 53.2%, marge bookmaker 18.1%). Value Bet détectée de +14.5% (+EV) — mise Kelly 1/4 optimale : 4.13% du capital.",
+      "metrics": {
+        "lambda_home": 1.18,
+        "lambda_away": 0.84,
+        "top_scores": [
+          [
+            "1-0",
+            14.7
+          ],
+          [
+            "0-0",
+            14.3
+          ],
+          [
+            "1-1",
+            14.2
+          ]
+        ],
+        "bookmaker_margin_pct": 17.14
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248231"
+    },
+    {
+      "id": "88559393_les_deux_quipes_marquent_non",
+      "event_id": "88559393",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — National League",
+      "country": "Israël",
+      "league": "National League",
+      "home_team": "Bnei Yehuda Tel Aviv FC",
+      "away_team": "Hapoel Acre FC",
+      "match_label": "Bnei Yehuda Tel Aviv FC vs Hapoel Acre FC",
+      "start_time_utc": "2027-01-01T13:00:00+00:00",
+      "start_time_eat": "01/01 16:00",
+      "start_hour_eat": "16:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.66,
+      "fair_odds": 1.46,
+      "implied_prob_pct": 60.2,
+      "true_prob_pct": 68.7,
+      "bookmaker_margin_pct": 20.1,
+      "ev_pct": 14.0,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 5.3,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Israël — National League). Solidité défensive détectée (P(clean sheet)=68.7%). Probabilité réelle estimée à 68.7% (cote juste 1.46) contre une cote bet261.mg à 1.66 (prob. implicite 60.2%, marge bookmaker 20.1%). Value Bet détectée de +14.0% (+EV) — mise Kelly 1/4 optimale : 5.30% du capital.",
+      "metrics": {
+        "lambda_home": 2.46,
+        "lambda_away": 0.41,
+        "top_scores": [
+          [
+            "2-0",
+            17.2
+          ],
+          [
+            "3-0",
+            14.0
+          ],
+          [
+            "1-0",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.59
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88559393"
+    },
+    {
+      "id": "89402424_les_deux_quipes_marquent_non",
+      "event_id": "89402424",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "Arar",
+      "away_team": "AL Sahel SC",
+      "match_label": "Arar vs AL Sahel SC",
+      "start_time_utc": "2027-01-01T12:30:00+00:00",
+      "start_time_eat": "01/01 15:30",
+      "start_hour_eat": "15:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.84,
+      "fair_odds": 1.62,
+      "implied_prob_pct": 54.3,
+      "true_prob_pct": 61.7,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 13.54,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 4.03,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Arabie Saoudite — Second Division). Solidité défensive détectée (P(clean sheet)=61.7%). Probabilité réelle estimée à 61.7% (cote juste 1.62) contre une cote bet261.mg à 1.84 (prob. implicite 54.3%, marge bookmaker 18.0%). Value Bet détectée de +13.5% (+EV) — mise Kelly 1/4 optimale : 4.03% du capital.",
+      "metrics": {
+        "lambda_home": 0.92,
+        "lambda_away": 0.97,
+        "top_scores": [
+          [
+            "0-0",
+            16.3
+          ],
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-1",
+            13.6
+          ]
+        ],
+        "bookmaker_margin_pct": 17.04
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89402424"
+    },
+    {
+      "id": "89395692_score_exact_score_1_2",
+      "event_id": "89395692",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Waco Men 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Waco Men 01",
+      "home_team": "Gasimov, Kanan",
+      "away_team": "Hedgecoe, Drew",
+      "match_label": "Gasimov, Kanan vs Hedgecoe, Drew",
+      "start_time_utc": "2027-01-01T15:30:00+00:00",
+      "start_time_eat": "01/01 18:30",
+      "start_hour_eat": "18:30",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 1:2",
+      "bet261_odds": 5.8,
+      "fair_odds": 5.14,
+      "implied_prob_pct": 17.2,
+      "true_prob_pct": 19.5,
+      "bookmaker_margin_pct": 18.1,
+      "ev_pct": 12.89,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.67,
+      "kelly_half_pct": 1.34,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Waco Men 01). Modèle Binomial Sets Bo3 (P(set J1)=59.6%, P(1:2)=19.5%). Probabilité réelle estimée à 19.5% (cote juste 5.14) contre une cote bet261.mg à 5.80 (prob. implicite 17.2%, marge bookmaker 18.1%). Value Bet détectée de +12.9% (+EV) — mise Kelly 1/4 optimale : 0.67% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 19.86
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89395692"
+    },
+    {
+      "id": "89402408_les_deux_quipes_marquent_non",
+      "event_id": "89402408",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "Afief",
+      "away_team": "Al Taraji",
+      "match_label": "Afief vs Al Taraji",
+      "start_time_utc": "2027-01-01T12:35:00+00:00",
+      "start_time_eat": "01/01 15:35",
+      "start_hour_eat": "15:35",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.96,
+      "fair_odds": 1.74,
+      "implied_prob_pct": 51.0,
+      "true_prob_pct": 57.6,
+      "bookmaker_margin_pct": 18.1,
+      "ev_pct": 12.87,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 3.35,
+      "kelly_half_pct": 6.7,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Arabie Saoudite — Second Division). Solidité défensive détectée (P(clean sheet)=57.6%). Probabilité réelle estimée à 57.6% (cote juste 1.74) contre une cote bet261.mg à 1.96 (prob. implicite 51.0%, marge bookmaker 18.1%). Value Bet détectée de +12.9% (+EV) — mise Kelly 1/4 optimale : 3.35% du capital.",
+      "metrics": {
+        "lambda_home": 1.05,
+        "lambda_away": 1.01,
+        "top_scores": [
+          [
+            "1-1",
+            14.6
+          ],
+          [
+            "0-0",
+            13.8
+          ],
+          [
+            "1-0",
+            12.3
+          ]
+        ],
+        "bookmaker_margin_pct": 16.89
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89402408"
+    },
+    {
+      "id": "88559393_nombre_de_buts_moins_de_3_5_3_5",
+      "event_id": "88559393",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — National League",
+      "country": "Israël",
+      "league": "National League",
+      "home_team": "Bnei Yehuda Tel Aviv FC",
+      "away_team": "Hapoel Acre FC",
+      "match_label": "Bnei Yehuda Tel Aviv FC vs Hapoel Acre FC",
+      "start_time_utc": "2027-01-01T13:00:00+00:00",
+      "start_time_eat": "01/01 16:00",
+      "start_hour_eat": "16:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Nombre de buts",
+      "selection": "Moins de 3.5 (< 3.5)",
+      "bet261_odds": 1.66,
+      "fair_odds": 1.48,
+      "implied_prob_pct": 60.2,
+      "true_prob_pct": 67.7,
+      "bookmaker_margin_pct": 17.7,
+      "ev_pct": 12.46,
+      "confidence": 60,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 4.72,
+      "kelly_half_pct": 8.0,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — National League). Total buts attendus λ=2.87 (Poisson P(<3.5)=67.7%). Probabilité réelle estimée à 67.7% (cote juste 1.48) contre une cote bet261.mg à 1.66 (prob. implicite 60.2%, marge bookmaker 17.7%). Value Bet détectée de +12.5% (+EV) — mise Kelly 1/4 optimale : 4.72% du capital.",
+      "metrics": {
+        "lambda_home": 2.46,
+        "lambda_away": 0.41,
+        "top_scores": [
+          [
+            "2-0",
+            17.2
+          ],
+          [
+            "3-0",
+            14.0
+          ],
+          [
+            "1-0",
+            13.5
+          ]
+        ],
+        "bookmaker_margin_pct": 16.59
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88559393"
+    },
+    {
+      "id": "86224861_r_sultat_du_match_x_match_nul",
+      "event_id": "86224861",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Italie — Serie A",
+      "country": "Italie",
+      "league": "Serie A",
+      "home_team": "AS Rome",
+      "away_team": "Frosinone Calcio",
+      "match_label": "AS Rome vs Frosinone Calcio",
+      "start_time_utc": "2027-01-02T17:00:00+00:00",
+      "start_time_eat": "02/01 20:00",
+      "start_hour_eat": "20:00",
+      "start_date_eat": "2027-01-02",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 5.36,
+      "fair_odds": 4.77,
+      "implied_prob_pct": 18.7,
+      "true_prob_pct": 21.0,
+      "bookmaker_margin_pct": 10.2,
+      "ev_pct": 12.44,
+      "confidence": 57,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.71,
+      "kelly_half_pct": 1.43,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Italie — Serie A). Correction Dixon-Coles petits scores (λ total=2.88). Probabilité réelle estimée à 21.0% (cote juste 4.77) contre une cote bet261.mg à 5.36 (prob. implicite 18.7%, marge bookmaker 10.2%). Value Bet détectée de +12.4% (+EV) — mise Kelly 1/4 optimale : 0.71% du capital.",
+      "metrics": {
+        "lambda_home": 2.09,
+        "lambda_away": 0.79,
+        "top_scores": [
+          [
+            "2-0",
+            12.2
+          ],
+          [
+            "1-0",
+            11.0
+          ],
+          [
+            "1-1",
+            10.0
+          ]
+        ],
+        "bookmaker_margin_pct": 10.17
+      },
+      "bet261_url": "https://bet261.mg/sports/event/86224861"
+    },
+    {
+      "id": "89247932_r_sultat_du_match_x_match_nul",
+      "event_id": "89247932",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Qwarah",
+      "away_team": "Mudhar",
+      "match_label": "AL Qwarah vs Mudhar",
+      "start_time_utc": "2027-01-01T12:25:00+00:00",
+      "start_time_eat": "01/01 15:25",
+      "start_hour_eat": "15:25",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.25,
+      "fair_odds": 2.9,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 34.5,
+      "bookmaker_margin_pct": 16.8,
+      "ev_pct": 12.17,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.35,
+      "kelly_half_pct": 2.7,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Arabie Saoudite — Second Division). Correction Dixon-Coles petits scores (λ total=1.67). Probabilité réelle estimée à 34.5% (cote juste 2.90) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 16.8%). Value Bet détectée de +12.2% (+EV) — mise Kelly 1/4 optimale : 1.35% du capital.",
+      "metrics": {
+        "lambda_home": 1.1,
+        "lambda_away": 0.57,
+        "top_scores": [
+          [
+            "0-0",
+            19.8
+          ],
+          [
+            "1-0",
+            19.7
+          ],
+          [
+            "1-1",
+            12.8
+          ]
+        ],
+        "bookmaker_margin_pct": 16.81
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89247932"
+    },
+    {
+      "id": "89247787_r_sultat_du_match_x_match_nul",
+      "event_id": "89247787",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Shoulla FC",
+      "away_team": "AL Entesar",
+      "match_label": "AL Shoulla FC vs AL Entesar",
+      "start_time_utc": "2027-01-01T12:15:00+00:00",
+      "start_time_eat": "01/01 15:15",
+      "start_hour_eat": "15:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.25,
+      "fair_odds": 2.94,
+      "implied_prob_pct": 30.8,
+      "true_prob_pct": 34.0,
+      "bookmaker_margin_pct": 17.0,
+      "ev_pct": 10.55,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 1.17,
+      "kelly_half_pct": 2.35,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Arabie Saoudite — Second Division). Correction Dixon-Coles petits scores (λ total=1.66). Probabilité réelle estimée à 34.0% (cote juste 2.94) contre une cote bet261.mg à 3.25 (prob. implicite 30.8%, marge bookmaker 17.0%). Value Bet détectée de +10.6% (+EV) — mise Kelly 1/4 optimale : 1.17% du capital.",
+      "metrics": {
+        "lambda_home": 1.13,
+        "lambda_away": 0.53,
+        "top_scores": [
+          [
+            "1-0",
+            20.5
+          ],
+          [
+            "0-0",
+            19.9
+          ],
+          [
+            "1-1",
+            12.3
+          ]
+        ],
+        "bookmaker_margin_pct": 16.96
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89247787"
+    },
+    {
+      "id": "89239282_r_sultat_du_match_x_match_nul",
+      "event_id": "89239282",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Spain (Dexter)",
+      "away_team": "Germany (Andrew)",
+      "match_label": "Spain (Dexter) vs Germany (Andrew)",
+      "start_time_utc": "2027-01-01T09:45:00+00:00",
+      "start_time_eat": "01/01 12:45",
+      "start_hour_eat": "12:45",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.95,
+      "fair_odds": 3.6,
+      "implied_prob_pct": 25.3,
+      "true_prob_pct": 27.8,
+      "bookmaker_margin_pct": 13.2,
+      "ev_pct": 9.73,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.82,
+      "kelly_half_pct": 1.65,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.69). Probabilité réelle estimée à 27.8% (cote juste 3.60) contre une cote bet261.mg à 3.95 (prob. implicite 25.3%, marge bookmaker 13.2%). Value Bet détectée de +9.7% (+EV) — mise Kelly 1/4 optimale : 0.82% du capital.",
+      "metrics": {
+        "lambda_home": 1.3,
+        "lambda_away": 1.39,
+        "top_scores": [
+          [
+            "1-1",
+            13.2
+          ],
+          [
+            "1-2",
+            8.5
+          ],
+          [
+            "0-1",
+            8.4
+          ]
+        ],
+        "bookmaker_margin_pct": 13.2
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239282"
+    },
+    {
+      "id": "89320621_r_sultat_du_match_x_match_nul",
+      "event_id": "89320621",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Israël — Ligue Alef",
+      "country": "Israël",
+      "league": "Ligue Alef",
+      "home_team": "MS Tira",
+      "away_team": "Maccabi Kiryat Ata-Bialik",
+      "match_label": "MS Tira vs Maccabi Kiryat Ata-Bialik",
+      "start_time_utc": "2027-01-01T10:25:00+00:00",
+      "start_time_eat": "01/01 13:25",
+      "start_hour_eat": "13:25",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.4,
+      "fair_odds": 3.11,
+      "implied_prob_pct": 29.4,
+      "true_prob_pct": 32.2,
+      "bookmaker_margin_pct": 16.7,
+      "ev_pct": 9.48,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.99,
+      "kelly_half_pct": 1.97,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Israël — Ligue Alef). Correction Dixon-Coles petits scores (λ total=1.84). Probabilité réelle estimée à 32.2% (cote juste 3.11) contre une cote bet261.mg à 3.40 (prob. implicite 29.4%, marge bookmaker 16.7%). Value Bet détectée de +9.5% (+EV) — mise Kelly 1/4 optimale : 0.99% du capital.",
+      "metrics": {
+        "lambda_home": 1.23,
+        "lambda_away": 0.61,
+        "top_scores": [
+          [
+            "1-0",
+            18.6
+          ],
+          [
+            "0-0",
+            16.9
+          ],
+          [
+            "1-1",
+            12.9
+          ]
+        ],
+        "bookmaker_margin_pct": 16.69
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89320621"
+    },
+    {
+      "id": "89391690_score_exact_score_1_2",
+      "event_id": "89391690",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Philadelphia Men+H 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Philadelphia Men+H 01",
+      "home_team": "Beduhn, Aaron",
+      "away_team": "Gerloff, Chase",
+      "match_label": "Beduhn, Aaron vs Gerloff, Chase",
+      "start_time_utc": "2027-01-01T15:00:00+00:00",
+      "start_time_eat": "01/01 18:00",
+      "start_hour_eat": "18:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 1:2",
+      "bet261_odds": 6.2,
+      "fair_odds": 5.71,
+      "implied_prob_pct": 16.1,
+      "true_prob_pct": 17.5,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 8.59,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.41,
+      "kelly_half_pct": 0.83,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Philadelphia Men+H 01). Modèle Binomial Sets Bo3 (P(set J1)=62.6%, P(1:2)=17.5%). Probabilité réelle estimée à 17.5% (cote juste 5.71) contre une cote bet261.mg à 6.20 (prob. implicite 16.1%, marge bookmaker 18.0%). Value Bet détectée de +8.6% (+EV) — mise Kelly 1/4 optimale : 0.41% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 20.2
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89391690"
+    },
+    {
+      "id": "89239286_r_sultat_du_match_x_match_nul",
+      "event_id": "89239286",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "eAdriatic League",
+      "country": "eAdriatic League",
+      "league": "eAdriatic League",
+      "home_team": "Argentina (Logan)",
+      "away_team": "Spain (Dexter)",
+      "match_label": "Argentina (Logan) vs Spain (Dexter)",
+      "start_time_utc": "2027-01-01T10:15:00+00:00",
+      "start_time_eat": "01/01 13:15",
+      "start_hour_eat": "13:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.9,
+      "fair_odds": 3.6,
+      "implied_prob_pct": 25.6,
+      "true_prob_pct": 27.8,
+      "bookmaker_margin_pct": 13.1,
+      "ev_pct": 8.39,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.72,
+      "kelly_half_pct": 1.45,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.68). Probabilité réelle estimée à 27.8% (cote juste 3.60) contre une cote bet261.mg à 3.90 (prob. implicite 25.6%, marge bookmaker 13.1%). Value Bet détectée de +8.4% (+EV) — mise Kelly 1/4 optimale : 0.72% du capital.",
+      "metrics": {
+        "lambda_home": 1.27,
+        "lambda_away": 1.41,
+        "top_scores": [
+          [
+            "1-1",
+            13.2
+          ],
+          [
+            "0-1",
+            8.7
+          ],
+          [
+            "1-2",
+            8.7
+          ]
+        ],
+        "bookmaker_margin_pct": 13.08
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89239286"
     },
     {
       "id": "76532756_vainqueur_prolongations_incluses_1_tampa_bay_buccaneers",
@@ -570,6 +2740,59 @@
         "bookmaker_margin_pct": 6.95
       },
       "bet261_url": "https://bet261.mg/sports/event/76532756"
+    },
+    {
+      "id": "89248231_les_deux_quipes_marquent_non",
+      "event_id": "89248231",
+      "sport": "Football",
+      "sport_id": 101,
+      "sport_icon": "⚽",
+      "competition": "Arabie Saoudite — Second Division",
+      "country": "Arabie Saoudite",
+      "league": "Second Division",
+      "home_team": "AL Qala",
+      "away_team": "Baish",
+      "match_label": "AL Qala vs Baish",
+      "start_time_utc": "2027-01-01T12:35:00+00:00",
+      "start_time_eat": "01/01 15:35",
+      "start_hour_eat": "15:35",
+      "start_date_eat": "2027-01-01",
+      "market": "Les deux équipes marquent",
+      "selection": "Non",
+      "bet261_odds": 1.79,
+      "fair_odds": 1.68,
+      "implied_prob_pct": 55.9,
+      "true_prob_pct": 59.7,
+      "bookmaker_margin_pct": 18.0,
+      "ev_pct": 6.81,
+      "confidence": 54,
+      "setup_grade": "A",
+      "risk_level": "balanced",
+      "kelly_quarter_pct": 2.15,
+      "kelly_half_pct": 4.31,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Arabie Saoudite — Second Division). Solidité défensive détectée (P(clean sheet)=59.7%). Probabilité réelle estimée à 59.7% (cote juste 1.68) contre une cote bet261.mg à 1.79 (prob. implicite 55.9%, marge bookmaker 18.0%). Value Bet détectée de +6.8% (+EV) — mise Kelly 1/4 optimale : 2.15% du capital.",
+      "metrics": {
+        "lambda_home": 1.18,
+        "lambda_away": 0.84,
+        "top_scores": [
+          [
+            "1-0",
+            14.7
+          ],
+          [
+            "0-0",
+            14.3
+          ],
+          [
+            "1-1",
+            14.2
+          ]
+        ],
+        "bookmaker_margin_pct": 17.14
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89248231"
     },
     {
       "id": "88859269_r_sultat_du_match_x_match_nul",
@@ -664,6 +2887,45 @@
       "bet261_url": "https://bet261.mg/sports/event/76532749"
     },
     {
+      "id": "88744427_score_exact_score_2_1",
+      "event_id": "88744427",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR Newport Beach M01",
+      "country": "UTR Men",
+      "league": "UTR Newport Beach M01",
+      "home_team": "Sherif, Lawee",
+      "away_team": "Bushuev, Pavel",
+      "match_label": "Sherif, Lawee vs Bushuev, Pavel",
+      "start_time_utc": "2027-01-01T19:00:00+00:00",
+      "start_time_eat": "01/01 22:00",
+      "start_hour_eat": "22:00",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 2:1",
+      "bet261_odds": 6.0,
+      "fair_odds": 5.63,
+      "implied_prob_pct": 16.7,
+      "true_prob_pct": 17.7,
+      "bookmaker_margin_pct": 18.2,
+      "ev_pct": 6.5,
+      "confidence": 47,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.32,
+      "kelly_half_pct": 0.65,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR Newport Beach M01). Modèle Binomial Sets Bo3 (P(set J1)=37.8%, P(2:1)=17.7%). Probabilité réelle estimée à 17.7% (cote juste 5.63) contre une cote bet261.mg à 6.00 (prob. implicite 16.7%, marge bookmaker 18.2%). Value Bet détectée de +6.5% (+EV) — mise Kelly 1/4 optimale : 0.32% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 19.81
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88744427"
+    },
+    {
       "id": "88859207_r_sultat_du_match_2_west_ham_united_fc",
       "event_id": "88859207",
       "sport": "Football",
@@ -715,6 +2977,84 @@
         "bookmaker_margin_pct": 10.09
       },
       "bet261_url": "https://bet261.mg/sports/event/88859207"
+    },
+    {
+      "id": "88933709_score_exact_score_2_1",
+      "event_id": "88933709",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR PTT Saitama Men 01",
+      "country": "UTR Men",
+      "league": "UTR PTT Saitama Men 01",
+      "home_team": "Singh, Aryan Jit",
+      "away_team": "Yamamoto, Natsuki",
+      "match_label": "Singh, Aryan Jit vs Yamamoto, Natsuki",
+      "start_time_utc": "2027-01-01T11:10:00+00:00",
+      "start_time_eat": "01/01 14:10",
+      "start_hour_eat": "14:10",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 2:1",
+      "bet261_odds": 6.2,
+      "fair_odds": 5.86,
+      "implied_prob_pct": 16.1,
+      "true_prob_pct": 17.1,
+      "bookmaker_margin_pct": 18.1,
+      "ev_pct": 5.74,
+      "confidence": 45,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.28,
+      "kelly_half_pct": 0.55,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Saitama Men 01). Modèle Binomial Sets Bo3 (P(set J1)=36.7%, P(2:1)=17.1%). Probabilité réelle estimée à 17.1% (cote juste 5.86) contre une cote bet261.mg à 6.20 (prob. implicite 16.1%, marge bookmaker 18.1%). Value Bet détectée de +5.7% (+EV) — mise Kelly 1/4 optimale : 0.28% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 17.83
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88933709"
+    },
+    {
+      "id": "88744424_score_exact_score_1_2",
+      "event_id": "88744424",
+      "sport": "Tennis",
+      "sport_id": 103,
+      "sport_icon": "🎾",
+      "competition": "UTR Men — UTR Newport Beach M01",
+      "country": "UTR Men",
+      "league": "UTR Newport Beach M01",
+      "home_team": "Fardanesh, Max",
+      "away_team": "Ledesma, Santiago",
+      "match_label": "Fardanesh, Max vs Ledesma, Santiago",
+      "start_time_utc": "2027-01-01T20:10:00+00:00",
+      "start_time_eat": "01/01 23:10",
+      "start_hour_eat": "23:10",
+      "start_date_eat": "2027-01-01",
+      "market": "Score exact",
+      "selection": "Score 1:2",
+      "bet261_odds": 7.2,
+      "fair_odds": 6.83,
+      "implied_prob_pct": 13.9,
+      "true_prob_pct": 14.6,
+      "bookmaker_margin_pct": 18.3,
+      "ev_pct": 5.41,
+      "confidence": 45,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.22,
+      "kelly_half_pct": 0.44,
+      "model_used": "Modèle Binomial / Cross-Market",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR Newport Beach M01). Modèle Binomial Sets Bo3 (P(set J1)=66.9%, P(1:2)=14.6%). Probabilité réelle estimée à 14.6% (cote juste 6.83) contre une cote bet261.mg à 7.20 (prob. implicite 13.9%, marge bookmaker 18.3%). Value Bet détectée de +5.4% (+EV) — mise Kelly 1/4 optimale : 0.22% du capital.",
+      "metrics": {
+        "elo_home": 1500,
+        "elo_away": 1500,
+        "bookmaker_margin_pct": 19.76
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88744424"
     },
     {
       "id": "76532743_vainqueur_prolongations_incluses_1_carolina_panthers",
@@ -834,6 +3174,98 @@
       "bet261_url": "https://bet261.mg/sports/event/76532754"
     },
     {
+      "id": "88107528_r_sultat_du_match_2_orlando_magic",
+      "event_id": "88107528",
+      "sport": "Basketball",
+      "sport_id": 102,
+      "sport_icon": "🏀",
+      "competition": "Etats-Unis — NBA",
+      "country": "Etats-Unis",
+      "league": "NBA",
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "match_label": "Detroit Pistons vs Orlando Magic",
+      "start_time_utc": "2027-01-02T00:30:00+00:00",
+      "start_time_eat": "02/01 03:30",
+      "start_hour_eat": "03:30",
+      "start_date_eat": "2027-01-02",
+      "market": "Résultat du match",
+      "selection": "2 (Orlando Magic)",
+      "bet261_odds": 3.05,
+      "fair_odds": 2.92,
+      "implied_prob_pct": 32.8,
+      "true_prob_pct": 34.3,
+      "bookmaker_margin_pct": 2.2,
+      "ev_pct": 4.59,
+      "confidence": 82,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.56,
+      "kelly_half_pct": 1.12,
+      "model_used": "Elo Power Rating + Stats ESPN",
+      "stats_verified": true,
+      "analysis": "Detroit Pistons (20V-13D, diff +3.7/m) face à Orlando Magic (18V-15D, diff +1.3/m). Power Rating Elo (1514 vs 1535). Probabilité réelle estimée à 34.3% (cote juste 2.92) contre une cote bet261.mg à 3.05 (prob. implicite 32.8%, marge bookmaker 2.2%). Value Bet détectée de +4.6% (+EV) — mise Kelly 1/4 optimale : 0.56% du capital.",
+      "metrics": {
+        "elo_home": 1535,
+        "elo_away": 1514,
+        "bookmaker_margin_pct": 2.23
+      },
+      "bet261_url": "https://bet261.mg/sports/event/88107528"
+    },
+    {
+      "id": "89358877_r_sultat_du_match_x_match_nul",
+      "event_id": "89358877",
+      "sport": "eSports",
+      "sport_id": 1003,
+      "sport_icon": "🎮",
+      "competition": "GT Sports League — GT Leagues",
+      "country": "GT Sports League",
+      "league": "GT Leagues",
+      "home_team": "RC Celta de Vigo (Dusan)",
+      "away_team": "AFC Bournemouth (Tifosi)",
+      "match_label": "RC Celta de Vigo (Dusan) vs AFC Bournemouth (Tifosi)",
+      "start_time_utc": "2027-01-01T10:15:00+00:00",
+      "start_time_eat": "01/01 13:15",
+      "start_hour_eat": "13:15",
+      "start_date_eat": "2027-01-01",
+      "market": "Résultat du match",
+      "selection": "X (Match nul)",
+      "bet261_odds": 3.75,
+      "fair_odds": 3.59,
+      "implied_prob_pct": 26.7,
+      "true_prob_pct": 27.9,
+      "bookmaker_margin_pct": 12.7,
+      "ev_pct": 4.48,
+      "confidence": 45,
+      "setup_grade": "A",
+      "risk_level": "aggressive",
+      "kelly_quarter_pct": 0.41,
+      "kelly_half_pct": 0.81,
+      "model_used": "Poisson Dixon-Coles + Calibration Marché",
+      "stats_verified": false,
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (GT Sports League — GT Leagues). Correction Dixon-Coles petits scores (λ total=2.65). Probabilité réelle estimée à 27.9% (cote juste 3.59) contre une cote bet261.mg à 3.75 (prob. implicite 26.7%, marge bookmaker 12.7%). Value Bet détectée de +4.5% (+EV) — mise Kelly 1/4 optimale : 0.41% du capital.",
+      "metrics": {
+        "lambda_home": 1.44,
+        "lambda_away": 1.21,
+        "top_scores": [
+          [
+            "1-1",
+            13.3
+          ],
+          [
+            "1-0",
+            9.2
+          ],
+          [
+            "2-1",
+            8.9
+          ]
+        ],
+        "bookmaker_margin_pct": 12.71
+      },
+      "bet261_url": "https://bet261.mg/sports/event/89358877"
+    },
+    {
       "id": "87345488_r_sultat_du_match_2_hull_city",
       "event_id": "87345488",
       "sport": "Football",
@@ -887,1552 +3319,96 @@
       "bet261_url": "https://bet261.mg/sports/event/87345488"
     },
     {
-      "id": "89247787_nombre_de_buts_plus_de_1_5_1_5",
-      "event_id": "89247787",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Arabie Saoudite — Second Division",
-      "country": "Arabie Saoudite",
-      "league": "Second Division",
-      "home_team": "AL Shoulla FC",
-      "away_team": "AL Entesar",
-      "match_label": "AL Shoulla FC vs AL Entesar",
-      "start_time_utc": "2027-01-01T12:15:00+00:00",
-      "start_time_eat": "01/01 15:15",
-      "start_hour_eat": "15:15",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 1.65,
-      "fair_odds": 1.3,
-      "implied_prob_pct": 60.6,
-      "true_prob_pct": 77.1,
-      "bookmaker_margin_pct": 18.1,
-      "ev_pct": 27.25,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 8.0,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.76 (Poisson P(>1.5)=77.1%). Probabilité réelle estimée à 77.1% (cote juste 1.30) contre une cote bet261.mg à 1.65 (prob. implicite 60.6%, marge bookmaker 18.1%). Value Bet détectée de +27.3% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
-      "metrics": {
-        "lambda_home": 1.75,
-        "lambda_away": 1.01,
-        "top_scores": [
-          [
-            "1-1",
-            12.1
-          ],
-          [
-            "1-0",
-            10.2
-          ],
-          [
-            "2-1",
-            9.8
-          ]
-        ],
-        "bookmaker_margin_pct": 16.96
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89247787"
-    },
-    {
-      "id": "89239260_r_sultat_du_match_x_match_nul",
-      "event_id": "89239260",
+      "id": "89239293_r_sultat_du_match_x_match_nul",
+      "event_id": "89239293",
       "sport": "eSports",
       "sport_id": 1003,
       "sport_icon": "🎮",
       "competition": "eAdriatic League",
       "country": "eAdriatic League",
       "league": "eAdriatic League",
-      "home_team": "Real Madrid (Kai)",
-      "away_team": "FC Barcelona (Beckham)",
-      "match_label": "Real Madrid (Kai) vs FC Barcelona (Beckham)",
-      "start_time_utc": "2027-01-01T07:05:00+00:00",
-      "start_time_eat": "01/01 10:05",
-      "start_hour_eat": "10:05",
+      "home_team": "Argentina (Logan)",
+      "away_team": "Germany (Andrew)",
+      "match_label": "Argentina (Logan) vs Germany (Andrew)",
+      "start_time_utc": "2027-01-01T10:00:00+00:00",
+      "start_time_eat": "01/01 13:00",
+      "start_hour_eat": "13:00",
       "start_date_eat": "2027-01-01",
       "market": "Résultat du match",
       "selection": "X (Match nul)",
-      "bet261_odds": 4.7,
-      "fair_odds": 3.7,
-      "implied_prob_pct": 21.3,
-      "true_prob_pct": 27.0,
-      "bookmaker_margin_pct": 12.7,
-      "ev_pct": 26.89,
-      "confidence": 47,
+      "bet261_odds": 3.7,
+      "fair_odds": 3.55,
+      "implied_prob_pct": 27.0,
+      "true_prob_pct": 28.1,
+      "bookmaker_margin_pct": 12.9,
+      "ev_pct": 4.13,
+      "confidence": 45,
       "setup_grade": "A",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.82,
-      "kelly_half_pct": 3.63,
+      "kelly_quarter_pct": 0.38,
+      "kelly_half_pct": 0.77,
       "model_used": "Poisson Dixon-Coles + Calibration Marché",
       "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.81). Probabilité réelle estimée à 27.0% (cote juste 3.70) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 12.7%). Value Bet détectée de +26.9% (+EV) — mise Kelly 1/4 optimale : 1.82% du capital.",
+      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.64). Probabilité réelle estimée à 28.1% (cote juste 3.55) contre une cote bet261.mg à 3.70 (prob. implicite 27.0%, marge bookmaker 12.9%). Value Bet détectée de +4.1% (+EV) — mise Kelly 1/4 optimale : 0.38% du capital.",
       "metrics": {
-        "lambda_home": 1.31,
-        "lambda_away": 1.5,
+        "lambda_home": 1.33,
+        "lambda_away": 1.31,
         "top_scores": [
           [
             "1-1",
-            12.8
+            13.4
           ],
-          [
-            "1-2",
-            8.9
-          ],
-          [
-            "0-1",
-            8.1
-          ]
-        ],
-        "bookmaker_margin_pct": 12.69
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239260"
-    },
-    {
-      "id": "89248412_nombre_de_buts_plus_de_1_5_1_5",
-      "event_id": "89248412",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Arabie Saoudite — Second Division",
-      "country": "Arabie Saoudite",
-      "league": "Second Division",
-      "home_team": "Wej Taif SC",
-      "away_team": "Hetten FC",
-      "match_label": "Wej Taif SC vs Hetten FC",
-      "start_time_utc": "2027-01-01T12:50:00+00:00",
-      "start_time_eat": "01/01 15:50",
-      "start_hour_eat": "15:50",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 1.72,
-      "fair_odds": 1.39,
-      "implied_prob_pct": 58.1,
-      "true_prob_pct": 72.0,
-      "bookmaker_margin_pct": 18.0,
-      "ev_pct": 23.76,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 8.0,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.49 (Poisson P(>1.5)=72.0%). Probabilité réelle estimée à 72.0% (cote juste 1.39) contre une cote bet261.mg à 1.72 (prob. implicite 58.1%, marge bookmaker 18.0%). Value Bet détectée de +23.8% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
-      "metrics": {
-        "lambda_home": 1.67,
-        "lambda_away": 0.82,
-        "top_scores": [
           [
             "1-0",
-            13.0
-          ],
-          [
-            "1-1",
-            12.2
-          ],
-          [
-            "2-0",
-            11.6
-          ]
-        ],
-        "bookmaker_margin_pct": 17.01
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89248412"
-    },
-    {
-      "id": "89239269_r_sultat_du_match_x_match_nul",
-      "event_id": "89239269",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Real Madrid (Kai)",
-      "away_team": "Arsenal FC (Dominic)",
-      "match_label": "Real Madrid (Kai) vs Arsenal FC (Dominic)",
-      "start_time_utc": "2027-01-01T07:20:00+00:00",
-      "start_time_eat": "01/01 10:20",
-      "start_hour_eat": "10:20",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.6,
-      "fair_odds": 3.72,
-      "implied_prob_pct": 21.7,
-      "true_prob_pct": 26.9,
-      "bookmaker_margin_pct": 12.8,
-      "ev_pct": 23.68,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.64,
-      "kelly_half_pct": 3.29,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.8). Probabilité réelle estimée à 26.9% (cote juste 3.72) contre une cote bet261.mg à 4.60 (prob. implicite 21.7%, marge bookmaker 12.8%). Value Bet détectée de +23.7% (+EV) — mise Kelly 1/4 optimale : 1.64% du capital.",
-      "metrics": {
-        "lambda_home": 1.26,
-        "lambda_away": 1.54,
-        "top_scores": [
-          [
-            "1-1",
-            12.7
-          ],
-          [
-            "1-2",
-            9.1
+            8.5
           ],
           [
             "0-1",
             8.4
           ]
         ],
-        "bookmaker_margin_pct": 12.77
+        "bookmaker_margin_pct": 12.87
       },
-      "bet261_url": "https://bet261.mg/sports/event/89239269"
+      "bet261_url": "https://bet261.mg/sports/event/89239293"
     },
     {
-      "id": "89248163_nombre_de_buts_plus_de_1_5_1_5",
-      "event_id": "89248163",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Arabie Saoudite — Second Division",
-      "country": "Arabie Saoudite",
-      "league": "Second Division",
-      "home_team": "AL Rayan",
-      "away_team": "Al-Ain FC (SA)",
-      "match_label": "AL Rayan vs Al-Ain FC (SA)",
-      "start_time_utc": "2027-01-01T12:30:00+00:00",
-      "start_time_eat": "01/01 15:30",
-      "start_hour_eat": "15:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 1.56,
-      "fair_odds": 1.26,
-      "implied_prob_pct": 64.1,
-      "true_prob_pct": 79.2,
-      "bookmaker_margin_pct": 17.9,
-      "ev_pct": 23.62,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 8.0,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Arabie Saoudite — Second Division). Total buts attendus λ=2.89 (Poisson P(>1.5)=79.2%). Probabilité réelle estimée à 79.2% (cote juste 1.26) contre une cote bet261.mg à 1.56 (prob. implicite 64.1%, marge bookmaker 17.9%). Value Bet détectée de +23.6% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
-      "metrics": {
-        "lambda_home": 1.0,
-        "lambda_away": 1.89,
-        "top_scores": [
-          [
-            "1-1",
-            11.3
-          ],
-          [
-            "0-2",
-            9.9
-          ],
-          [
-            "1-2",
-            9.9
-          ]
-        ],
-        "bookmaker_margin_pct": 16.74
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89248163"
-    },
-    {
-      "id": "89239235_r_sultat_du_match_x_match_nul",
-      "event_id": "89239235",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "SSC Napoli (Flash)",
-      "away_team": "Bologna (Dexter)",
-      "match_label": "SSC Napoli (Flash) vs Bologna (Dexter)",
-      "start_time_utc": "2027-01-01T07:45:00+00:00",
-      "start_time_eat": "01/01 10:45",
-      "start_hour_eat": "10:45",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 5.6,
-      "fair_odds": 4.55,
-      "implied_prob_pct": 17.9,
-      "true_prob_pct": 22.0,
-      "bookmaker_margin_pct": 13.1,
-      "ev_pct": 22.96,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.25,
-      "kelly_half_pct": 2.5,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.92). Probabilité réelle estimée à 22.0% (cote juste 4.55) contre une cote bet261.mg à 5.60 (prob. implicite 17.9%, marge bookmaker 13.1%). Value Bet détectée de +23.0% (+EV) — mise Kelly 1/4 optimale : 1.25% du capital.",
-      "metrics": {
-        "lambda_home": 2.04,
-        "lambda_away": 0.88,
-        "top_scores": [
-          [
-            "2-0",
-            11.3
-          ],
-          [
-            "1-1",
-            10.5
-          ],
-          [
-            "1-0",
-            10.3
-          ]
-        ],
-        "bookmaker_margin_pct": 13.1
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239235"
-    },
-    {
-      "id": "89362624_nombre_de_buts_moins_de_3_5_3_5",
-      "event_id": "89362624",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "Olympique Marseille (Crysis)",
-      "away_team": "Bayer 04 Leverkusen (Tifosi)",
-      "match_label": "Olympique Marseille (Crysis) vs Bayer 04 Leverkusen (Tifosi)",
-      "start_time_utc": "2027-01-01T07:15:00+00:00",
-      "start_time_eat": "01/01 10:15",
-      "start_hour_eat": "10:15",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Moins de 3.5 (< 3.5)",
-      "bet261_odds": 1.73,
-      "fair_odds": 1.41,
-      "implied_prob_pct": 57.8,
-      "true_prob_pct": 70.7,
+      "id": "88554904_vainqueur_prolongations_incluses_1_rider_broncs",
+      "event_id": "88554904",
+      "sport": "Basketball",
+      "sport_id": 102,
+      "sport_icon": "🏀",
+      "competition": "Etats-Unis — NCAA",
+      "country": "Etats-Unis",
+      "league": "NCAA",
+      "home_team": "Rider Broncs",
+      "away_team": "Fairfield Stags",
+      "match_label": "Rider Broncs vs Fairfield Stags",
+      "start_time_utc": "2027-01-02T00:00:00+00:00",
+      "start_time_eat": "02/01 03:00",
+      "start_hour_eat": "03:00",
+      "start_date_eat": "2027-01-02",
+      "market": "Vainqueur (prolongations incluses)",
+      "selection": "1 (Rider Broncs)",
+      "bet261_odds": 3.7,
+      "fair_odds": 3.61,
+      "implied_prob_pct": 27.0,
+      "true_prob_pct": 27.7,
       "bookmaker_margin_pct": 14.0,
-      "ev_pct": 22.31,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 7.64,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (GT Sports League — GT Leagues). Total buts attendus λ=2.73 (Poisson P(<3.5)=70.7%). Probabilité réelle estimée à 70.7% (cote juste 1.41) contre une cote bet261.mg à 1.73 (prob. implicite 57.8%, marge bookmaker 14.0%). Value Bet détectée de +22.3% (+EV) — mise Kelly 1/4 optimale : 7.64% du capital.",
-      "metrics": {
-        "lambda_home": 1.77,
-        "lambda_away": 0.96,
-        "top_scores": [
-          [
-            "1-1",
-            12.0
-          ],
-          [
-            "1-0",
-            10.6
-          ],
-          [
-            "2-0",
-            10.2
-          ]
-        ],
-        "bookmaker_margin_pct": 13.17
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89362624"
-    },
-    {
-      "id": "88975646_nombre_de_buts_plus_de_2_5_2_5",
-      "event_id": "88975646",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Bangladesh — Premier League",
-      "country": "Bangladesh",
-      "league": "Premier League",
-      "home_team": "Bangladesh Police FC",
-      "away_team": "Bashundhara Kings",
-      "match_label": "Bangladesh Police FC vs Bashundhara Kings",
-      "start_time_utc": "2027-01-01T08:30:00+00:00",
-      "start_time_eat": "01/01 11:30",
-      "start_hour_eat": "11:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Plus de 2.5 (> 2.5)",
-      "bet261_odds": 4.2,
-      "fair_odds": 3.44,
-      "implied_prob_pct": 23.8,
-      "true_prob_pct": 29.1,
-      "bookmaker_margin_pct": -18.1,
-      "ev_pct": 22.03,
-      "confidence": 58,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.72,
-      "kelly_half_pct": 3.44,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Bangladesh — Premier League). Total buts attendus λ=1.88 (Poisson P(>2.5)=29.1%). Probabilité réelle estimée à 29.1% (cote juste 3.44) contre une cote bet261.mg à 4.20 (prob. implicite 23.8%, marge bookmaker -18.1%). Value Bet détectée de +22.0% (+EV) — mise Kelly 1/4 optimale : 1.72% du capital.",
-      "metrics": {
-        "lambda_home": 0.8,
-        "lambda_away": 1.08,
-        "top_scores": [
-          [
-            "0-0",
-            16.3
-          ],
-          [
-            "0-1",
-            15.4
-          ],
-          [
-            "1-1",
-            14.2
-          ]
-        ],
-        "bookmaker_margin_pct": 16.58
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88975646"
-    },
-    {
-      "id": "86714569_r_sultat_du_match_x_match_nul",
-      "event_id": "86714569",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Australie — D1 Australie",
-      "country": "Australie",
-      "league": "D1 Australie",
-      "home_team": "Western Sydney Wanderers",
-      "away_team": "Macarthur FC",
-      "match_label": "Western Sydney Wanderers vs Macarthur FC",
-      "start_time_utc": "2027-01-01T08:00:00+00:00",
-      "start_time_eat": "01/01 11:00",
-      "start_hour_eat": "11:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.35,
-      "fair_odds": 3.57,
-      "implied_prob_pct": 23.0,
-      "true_prob_pct": 28.0,
-      "bookmaker_margin_pct": 10.2,
-      "ev_pct": 21.88,
-      "confidence": 57,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.63,
-      "kelly_half_pct": 3.27,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Australie — D1 Australie). Correction Dixon-Coles petits scores (λ total=2.12). Probabilité réelle estimée à 28.0% (cote juste 3.57) contre une cote bet261.mg à 4.35 (prob. implicite 23.0%, marge bookmaker 10.2%). Value Bet détectée de +21.9% (+EV) — mise Kelly 1/4 optimale : 1.63% du capital.",
-      "metrics": {
-        "lambda_home": 1.49,
-        "lambda_away": 0.63,
-        "top_scores": [
-          [
-            "1-0",
-            16.9
-          ],
-          [
-            "2-0",
-            13.3
-          ],
-          [
-            "0-0",
-            12.9
-          ]
-        ],
-        "bookmaker_margin_pct": 10.18
-      },
-      "bet261_url": "https://bet261.mg/sports/event/86714569"
-    },
-    {
-      "id": "89239234_r_sultat_du_match_x_match_nul",
-      "event_id": "89239234",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "SSC Napoli (Flash)",
-      "away_team": "Atalanta BC (Logan)",
-      "match_label": "SSC Napoli (Flash) vs Atalanta BC (Logan)",
-      "start_time_utc": "2027-01-01T07:00:00+00:00",
-      "start_time_eat": "01/01 10:00",
-      "start_hour_eat": "10:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.7,
-      "fair_odds": 3.86,
-      "implied_prob_pct": 21.3,
-      "true_prob_pct": 25.9,
-      "bookmaker_margin_pct": 12.7,
-      "ev_pct": 21.68,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.47,
-      "kelly_half_pct": 2.93,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.81). Probabilité réelle estimée à 25.9% (cote juste 3.86) contre une cote bet261.mg à 4.70 (prob. implicite 21.3%, marge bookmaker 12.7%). Value Bet détectée de +21.7% (+EV) — mise Kelly 1/4 optimale : 1.47% du capital.",
-      "metrics": {
-        "lambda_home": 1.69,
-        "lambda_away": 1.12,
-        "top_scores": [
-          [
-            "1-1",
-            12.3
-          ],
-          [
-            "2-1",
-            9.6
-          ],
-          [
-            "1-0",
-            9.2
-          ]
-        ],
-        "bookmaker_margin_pct": 12.75
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239234"
-    },
-    {
-      "id": "89320621_nombre_de_buts_plus_de_1_5_1_5",
-      "event_id": "89320621",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Israël — Ligue Alef",
-      "country": "Israël",
-      "league": "Ligue Alef",
-      "home_team": "MS Tira",
-      "away_team": "Maccabi Kiryat Ata-Bialik",
-      "match_label": "MS Tira vs Maccabi Kiryat Ata-Bialik",
-      "start_time_utc": "2027-01-01T10:25:00+00:00",
-      "start_time_eat": "01/01 13:25",
-      "start_hour_eat": "13:25",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Plus de 1.5 (> 1.5)",
-      "bet261_odds": 1.48,
-      "fair_odds": 1.22,
-      "implied_prob_pct": 67.6,
-      "true_prob_pct": 81.8,
-      "bookmaker_margin_pct": 17.8,
-      "ev_pct": 21.07,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "safe",
-      "kelly_quarter_pct": 8.0,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=3.06 (Poisson P(>1.5)=81.8%). Probabilité réelle estimée à 81.8% (cote juste 1.22) contre une cote bet261.mg à 1.48 (prob. implicite 67.6%, marge bookmaker 17.8%). Value Bet détectée de +21.1% (+EV) — mise Kelly 1/4 optimale : 8.00% du capital.",
-      "metrics": {
-        "lambda_home": 2.03,
-        "lambda_away": 1.03,
-        "top_scores": [
-          [
-            "1-1",
-            10.6
-          ],
-          [
-            "2-1",
-            10.0
-          ],
-          [
-            "2-0",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 16.91
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89320621"
-    },
-    {
-      "id": "89362424_nombre_de_buts_moins_de_3_5_3_5",
-      "event_id": "89362424",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "AEK Athens (Eros)",
-      "away_team": "Bodoe/Glimt (Dusan)",
-      "match_label": "AEK Athens (Eros) vs Bodoe/Glimt (Dusan)",
-      "start_time_utc": "2027-01-01T07:45:00+00:00",
-      "start_time_eat": "01/01 10:45",
-      "start_hour_eat": "10:45",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Moins de 3.5 (< 3.5)",
-      "bet261_odds": 1.69,
-      "fair_odds": 1.41,
-      "implied_prob_pct": 59.2,
-      "true_prob_pct": 71.2,
-      "bookmaker_margin_pct": 14.1,
-      "ev_pct": 20.26,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 7.34,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (GT Sports League — GT Leagues). Total buts attendus λ=2.71 (Poisson P(<3.5)=71.2%). Probabilité réelle estimée à 71.2% (cote juste 1.41) contre une cote bet261.mg à 1.69 (prob. implicite 59.2%, marge bookmaker 14.1%). Value Bet détectée de +20.3% (+EV) — mise Kelly 1/4 optimale : 7.34% du capital.",
-      "metrics": {
-        "lambda_home": 1.65,
-        "lambda_away": 1.06,
-        "top_scores": [
-          [
-            "1-1",
-            12.6
-          ],
-          [
-            "1-0",
-            10.0
-          ],
-          [
-            "2-1",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 13.39
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89362424"
-    },
-    {
-      "id": "88975646_les_deux_quipes_marquent_non",
-      "event_id": "88975646",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Bangladesh — Premier League",
-      "country": "Bangladesh",
-      "league": "Premier League",
-      "home_team": "Bangladesh Police FC",
-      "away_team": "Bashundhara Kings",
-      "match_label": "Bangladesh Police FC vs Bashundhara Kings",
-      "start_time_utc": "2027-01-01T08:30:00+00:00",
-      "start_time_eat": "01/01 11:30",
-      "start_hour_eat": "11:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Les deux équipes marquent",
-      "selection": "Non",
-      "bet261_odds": 1.91,
-      "fair_odds": 1.6,
-      "implied_prob_pct": 52.4,
-      "true_prob_pct": 62.6,
-      "bookmaker_margin_pct": 19.9,
-      "ev_pct": 19.58,
-      "confidence": 54,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 5.38,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Bangladesh — Premier League). Solidité défensive détectée (P(clean sheet)=62.6%). Probabilité réelle estimée à 62.6% (cote juste 1.60) contre une cote bet261.mg à 1.91 (prob. implicite 52.4%, marge bookmaker 19.9%). Value Bet détectée de +19.6% (+EV) — mise Kelly 1/4 optimale : 5.38% du capital.",
-      "metrics": {
-        "lambda_home": 0.8,
-        "lambda_away": 1.08,
-        "top_scores": [
-          [
-            "0-0",
-            16.3
-          ],
-          [
-            "0-1",
-            15.4
-          ],
-          [
-            "1-1",
-            14.2
-          ]
-        ],
-        "bookmaker_margin_pct": 16.58
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88975646"
-    },
-    {
-      "id": "89239241_r_sultat_du_match_x_match_nul",
-      "event_id": "89239241",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Bologna (Dexter)",
-      "away_team": "Como 1907 (Andrew)",
-      "match_label": "Bologna (Dexter) vs Como 1907 (Andrew)",
-      "start_time_utc": "2027-01-01T07:00:00+00:00",
-      "start_time_eat": "01/01 10:00",
-      "start_hour_eat": "10:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.3,
-      "fair_odds": 3.69,
-      "implied_prob_pct": 23.3,
-      "true_prob_pct": 27.1,
-      "bookmaker_margin_pct": 13.0,
-      "ev_pct": 16.63,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.26,
-      "kelly_half_pct": 2.52,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.75). Probabilité réelle estimée à 27.1% (cote juste 3.69) contre une cote bet261.mg à 4.30 (prob. implicite 23.3%, marge bookmaker 13.0%). Value Bet détectée de +16.6% (+EV) — mise Kelly 1/4 optimale : 1.26% du capital.",
-      "metrics": {
-        "lambda_home": 1.23,
-        "lambda_away": 1.52,
-        "top_scores": [
-          [
-            "1-1",
-            12.9
-          ],
-          [
-            "1-2",
-            9.1
-          ],
-          [
-            "0-1",
-            8.7
-          ]
-        ],
-        "bookmaker_margin_pct": 13.0
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239241"
-    },
-    {
-      "id": "89239233_r_sultat_du_match_x_match_nul",
-      "event_id": "89239233",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Atalanta BC (Logan)",
-      "away_team": "Bologna FC (Dexter)",
-      "match_label": "Atalanta BC (Logan) vs Bologna FC (Dexter)",
-      "start_time_utc": "2027-01-01T07:30:00+00:00",
-      "start_time_eat": "01/01 10:30",
-      "start_hour_eat": "10:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.4,
-      "fair_odds": 3.86,
-      "implied_prob_pct": 22.7,
-      "true_prob_pct": 25.9,
-      "bookmaker_margin_pct": 13.0,
-      "ev_pct": 14.05,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 1.03,
-      "kelly_half_pct": 2.07,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.77). Probabilité réelle estimée à 25.9% (cote juste 3.86) contre une cote bet261.mg à 4.40 (prob. implicite 22.7%, marge bookmaker 13.0%). Value Bet détectée de +14.0% (+EV) — mise Kelly 1/4 optimale : 1.03% du capital.",
-      "metrics": {
-        "lambda_home": 1.69,
-        "lambda_away": 1.08,
-        "top_scores": [
-          [
-            "1-1",
-            12.3
-          ],
-          [
-            "2-1",
-            9.7
-          ],
-          [
-            "1-0",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 12.95
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239233"
-    },
-    {
-      "id": "88559393_les_deux_quipes_marquent_non",
-      "event_id": "88559393",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Israël — National League",
-      "country": "Israël",
-      "league": "National League",
-      "home_team": "Bnei Yehuda Tel Aviv FC",
-      "away_team": "Hapoel Acre FC",
-      "match_label": "Bnei Yehuda Tel Aviv FC vs Hapoel Acre FC",
-      "start_time_utc": "2027-01-01T13:00:00+00:00",
-      "start_time_eat": "01/01 16:00",
-      "start_hour_eat": "16:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Les deux équipes marquent",
-      "selection": "Non",
-      "bet261_odds": 1.66,
-      "fair_odds": 1.46,
-      "implied_prob_pct": 60.2,
-      "true_prob_pct": 68.7,
-      "bookmaker_margin_pct": 20.1,
-      "ev_pct": 14.0,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 5.3,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Israël — National League). Solidité défensive détectée (P(clean sheet)=68.7%). Probabilité réelle estimée à 68.7% (cote juste 1.46) contre une cote bet261.mg à 1.66 (prob. implicite 60.2%, marge bookmaker 20.1%). Value Bet détectée de +14.0% (+EV) — mise Kelly 1/4 optimale : 5.30% du capital.",
-      "metrics": {
-        "lambda_home": 2.46,
-        "lambda_away": 0.41,
-        "top_scores": [
-          [
-            "2-0",
-            17.2
-          ],
-          [
-            "3-0",
-            14.0
-          ],
-          [
-            "1-0",
-            13.5
-          ]
-        ],
-        "bookmaker_margin_pct": 16.59
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88559393"
-    },
-    {
-      "id": "88559393_nombre_de_buts_moins_de_3_5_3_5",
-      "event_id": "88559393",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Israël — National League",
-      "country": "Israël",
-      "league": "National League",
-      "home_team": "Bnei Yehuda Tel Aviv FC",
-      "away_team": "Hapoel Acre FC",
-      "match_label": "Bnei Yehuda Tel Aviv FC vs Hapoel Acre FC",
-      "start_time_utc": "2027-01-01T13:00:00+00:00",
-      "start_time_eat": "01/01 16:00",
-      "start_hour_eat": "16:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Moins de 3.5 (< 3.5)",
-      "bet261_odds": 1.66,
-      "fair_odds": 1.48,
-      "implied_prob_pct": 60.2,
-      "true_prob_pct": 67.7,
-      "bookmaker_margin_pct": 17.7,
-      "ev_pct": 12.46,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "balanced",
-      "kelly_quarter_pct": 4.72,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — National League). Total buts attendus λ=2.87 (Poisson P(<3.5)=67.7%). Probabilité réelle estimée à 67.7% (cote juste 1.48) contre une cote bet261.mg à 1.66 (prob. implicite 60.2%, marge bookmaker 17.7%). Value Bet détectée de +12.5% (+EV) — mise Kelly 1/4 optimale : 4.72% du capital.",
-      "metrics": {
-        "lambda_home": 2.46,
-        "lambda_away": 0.41,
-        "top_scores": [
-          [
-            "2-0",
-            17.2
-          ],
-          [
-            "3-0",
-            14.0
-          ],
-          [
-            "1-0",
-            13.5
-          ]
-        ],
-        "bookmaker_margin_pct": 16.59
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88559393"
-    },
-    {
-      "id": "86224861_r_sultat_du_match_x_match_nul",
-      "event_id": "86224861",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Italie — Serie A",
-      "country": "Italie",
-      "league": "Serie A",
-      "home_team": "AS Rome",
-      "away_team": "Frosinone Calcio",
-      "match_label": "AS Rome vs Frosinone Calcio",
-      "start_time_utc": "2027-01-02T17:00:00+00:00",
-      "start_time_eat": "02/01 20:00",
-      "start_hour_eat": "20:00",
-      "start_date_eat": "2027-01-02",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 5.36,
-      "fair_odds": 4.77,
-      "implied_prob_pct": 18.7,
-      "true_prob_pct": 21.0,
-      "bookmaker_margin_pct": 10.2,
-      "ev_pct": 12.44,
-      "confidence": 57,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.71,
-      "kelly_half_pct": 1.43,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Italie — Serie A). Correction Dixon-Coles petits scores (λ total=2.88). Probabilité réelle estimée à 21.0% (cote juste 4.77) contre une cote bet261.mg à 5.36 (prob. implicite 18.7%, marge bookmaker 10.2%). Value Bet détectée de +12.4% (+EV) — mise Kelly 1/4 optimale : 0.71% du capital.",
-      "metrics": {
-        "lambda_home": 2.09,
-        "lambda_away": 0.79,
-        "top_scores": [
-          [
-            "2-0",
-            12.2
-          ],
-          [
-            "1-0",
-            11.0
-          ],
-          [
-            "1-1",
-            10.0
-          ]
-        ],
-        "bookmaker_margin_pct": 10.17
-      },
-      "bet261_url": "https://bet261.mg/sports/event/86224861"
-    },
-    {
-      "id": "85217770_r_sultat_du_match_x_match_nul",
-      "event_id": "85217770",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Hong Kong, Chine — Premier League",
-      "country": "Hong Kong, Chine",
-      "league": "Premier League",
-      "home_team": "North District FC",
-      "away_team": "Eastern SC",
-      "match_label": "North District FC vs Eastern SC",
-      "start_time_utc": "2027-01-01T07:00:00+00:00",
-      "start_time_eat": "01/01 10:00",
-      "start_hour_eat": "10:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.6,
-      "fair_odds": 3.27,
-      "implied_prob_pct": 27.8,
-      "true_prob_pct": 30.6,
-      "bookmaker_margin_pct": 17.2,
-      "ev_pct": 10.07,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.97,
-      "kelly_half_pct": 1.94,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (Hong Kong, Chine — Premier League). Correction Dixon-Coles petits scores (λ total=2.05). Probabilité réelle estimée à 30.6% (cote juste 3.27) contre une cote bet261.mg à 3.60 (prob. implicite 27.8%, marge bookmaker 17.2%). Value Bet détectée de +10.1% (+EV) — mise Kelly 1/4 optimale : 0.97% du capital.",
-      "metrics": {
-        "lambda_home": 1.32,
-        "lambda_away": 0.73,
-        "top_scores": [
-          [
-            "1-0",
-            16.0
-          ],
-          [
-            "0-0",
-            13.9
-          ],
-          [
-            "1-1",
-            13.4
-          ]
-        ],
-        "bookmaker_margin_pct": 17.15
-      },
-      "bet261_url": "https://bet261.mg/sports/event/85217770"
-    },
-    {
-      "id": "88933731_score_exact_score_1_2",
-      "event_id": "88933731",
-      "sport": "Tennis",
-      "sport_id": 103,
-      "sport_icon": "🎾",
-      "competition": "UTR Women — UTR PTT Saitama Women 01",
-      "country": "UTR Women",
-      "league": "UTR PTT Saitama Women 01",
-      "home_team": "Furuya, Michiru",
-      "away_team": "Tosaka, Ayane",
-      "match_label": "Furuya, Michiru vs Tosaka, Ayane",
-      "start_time_utc": "2027-01-01T07:10:00+00:00",
-      "start_time_eat": "01/01 10:10",
-      "start_hour_eat": "10:10",
-      "start_date_eat": "2027-01-01",
-      "market": "Score exact",
-      "selection": "Score 1:2",
-      "bet261_odds": 6.4,
-      "fair_odds": 5.83,
-      "implied_prob_pct": 15.6,
-      "true_prob_pct": 17.2,
-      "bookmaker_margin_pct": 18.3,
-      "ev_pct": 9.8,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.45,
-      "kelly_half_pct": 0.91,
-      "model_used": "Modèle Binomial / Cross-Market",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Women — UTR PTT Saitama Women 01). Modèle Binomial Sets Bo3 (P(set J1)=63.1%, P(1:2)=17.2%). Probabilité réelle estimée à 17.2% (cote juste 5.83) contre une cote bet261.mg à 6.40 (prob. implicite 15.6%, marge bookmaker 18.3%). Value Bet détectée de +9.8% (+EV) — mise Kelly 1/4 optimale : 0.45% du capital.",
-      "metrics": {
-        "elo_home": 1500,
-        "elo_away": 1500,
-        "bookmaker_margin_pct": 18.35
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88933731"
-    },
-    {
-      "id": "89071513_les_deux_quipes_marquent_non",
-      "event_id": "89071513",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Israël — Ligue Alef",
-      "country": "Israël",
-      "league": "Ligue Alef",
-      "home_team": "Hapoel Azor FC",
-      "away_team": "AS Nordia Jerusalem",
-      "match_label": "Hapoel Azor FC vs AS Nordia Jerusalem",
-      "start_time_utc": "2027-01-01T10:00:00+00:00",
-      "start_time_eat": "01/01 13:00",
-      "start_hour_eat": "13:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Les deux équipes marquent",
-      "selection": "Non",
-      "bet261_odds": 1.49,
-      "fair_odds": 1.36,
-      "implied_prob_pct": 67.1,
-      "true_prob_pct": 73.4,
-      "bookmaker_margin_pct": 20.0,
-      "ev_pct": 9.32,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "safe",
-      "kelly_quarter_pct": 4.76,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Les deux équipes marquent » (Israël — Ligue Alef). Solidité défensive détectée (P(clean sheet)=73.4%). Probabilité réelle estimée à 73.4% (cote juste 1.36) contre une cote bet261.mg à 1.49 (prob. implicite 67.1%, marge bookmaker 20.0%). Value Bet détectée de +9.3% (+EV) — mise Kelly 1/4 optimale : 4.76% du capital.",
-      "metrics": {
-        "lambda_home": 2.04,
-        "lambda_away": 0.36,
-        "top_scores": [
-          [
-            "2-0",
-            18.9
-          ],
-          [
-            "1-0",
-            18.1
-          ],
-          [
-            "3-0",
-            12.9
-          ]
-        ],
-        "bookmaker_margin_pct": 17.0
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89071513"
-    },
-    {
-      "id": "89071513_nombre_de_buts_moins_de_3_5_3_5",
-      "event_id": "89071513",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Israël — Ligue Alef",
-      "country": "Israël",
-      "league": "Ligue Alef",
-      "home_team": "Hapoel Azor FC",
-      "away_team": "AS Nordia Jerusalem",
-      "match_label": "Hapoel Azor FC vs AS Nordia Jerusalem",
-      "start_time_utc": "2027-01-01T10:00:00+00:00",
-      "start_time_eat": "01/01 13:00",
-      "start_hour_eat": "13:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Nombre de buts",
-      "selection": "Moins de 3.5 (< 3.5)",
-      "bet261_odds": 1.4,
-      "fair_odds": 1.28,
-      "implied_prob_pct": 71.4,
-      "true_prob_pct": 78.0,
-      "bookmaker_margin_pct": 17.9,
-      "ev_pct": 9.18,
-      "confidence": 60,
-      "setup_grade": "A",
-      "risk_level": "safe",
-      "kelly_quarter_pct": 5.74,
-      "kelly_half_pct": 8.0,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Nombre de buts » (Israël — Ligue Alef). Total buts attendus λ=2.40 (Poisson P(<3.5)=78.0%). Probabilité réelle estimée à 78.0% (cote juste 1.28) contre une cote bet261.mg à 1.40 (prob. implicite 71.4%, marge bookmaker 17.9%). Value Bet détectée de +9.2% (+EV) — mise Kelly 1/4 optimale : 5.74% du capital.",
-      "metrics": {
-        "lambda_home": 2.04,
-        "lambda_away": 0.36,
-        "top_scores": [
-          [
-            "2-0",
-            18.9
-          ],
-          [
-            "1-0",
-            18.1
-          ],
-          [
-            "3-0",
-            12.9
-          ]
-        ],
-        "bookmaker_margin_pct": 17.0
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89071513"
-    },
-    {
-      "id": "89362585_r_sultat_du_match_x_match_nul",
-      "event_id": "89362585",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "Bodoe/Glimt (Dusan)",
-      "away_team": "SK Slavia Prague (Tifosi)",
-      "match_label": "Bodoe/Glimt (Dusan) vs SK Slavia Prague (Tifosi)",
-      "start_time_utc": "2027-01-01T07:30:00+00:00",
-      "start_time_eat": "01/01 10:30",
-      "start_hour_eat": "10:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.95,
-      "fair_odds": 3.63,
-      "implied_prob_pct": 25.3,
-      "true_prob_pct": 27.6,
-      "bookmaker_margin_pct": 13.3,
-      "ev_pct": 8.85,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.75,
-      "kelly_half_pct": 1.5,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (GT Sports League — GT Leagues). Correction Dixon-Coles petits scores (λ total=2.7). Probabilité réelle estimée à 27.6% (cote juste 3.63) contre une cote bet261.mg à 3.95 (prob. implicite 25.3%, marge bookmaker 13.3%). Value Bet détectée de +8.9% (+EV) — mise Kelly 1/4 optimale : 0.75% du capital.",
-      "metrics": {
-        "lambda_home": 1.47,
-        "lambda_away": 1.23,
-        "top_scores": [
-          [
-            "1-1",
-            13.1
-          ],
-          [
-            "1-0",
-            8.9
-          ],
-          [
-            "2-1",
-            8.9
-          ]
-        ],
-        "bookmaker_margin_pct": 13.28
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89362585"
-    },
-    {
-      "id": "89239253_r_sultat_du_match_x_match_nul",
-      "event_id": "89239253",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "eAdriatic League",
-      "country": "eAdriatic League",
-      "league": "eAdriatic League",
-      "home_team": "Atalanta BC (Logan)",
-      "away_team": "Como 1907 (Andrew)",
-      "match_label": "Atalanta BC (Logan) vs Como 1907 (Andrew)",
-      "start_time_utc": "2027-01-01T07:15:00+00:00",
-      "start_time_eat": "01/01 10:15",
-      "start_hour_eat": "10:15",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 3.8,
-      "fair_odds": 3.58,
-      "implied_prob_pct": 26.3,
-      "true_prob_pct": 28.0,
-      "bookmaker_margin_pct": 12.8,
-      "ev_pct": 6.28,
-      "confidence": 47,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.56,
-      "kelly_half_pct": 1.12,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (eAdriatic League). Correction Dixon-Coles petits scores (λ total=2.66). Probabilité réelle estimée à 28.0% (cote juste 3.58) contre une cote bet261.mg à 3.80 (prob. implicite 26.3%, marge bookmaker 12.8%). Value Bet détectée de +6.3% (+EV) — mise Kelly 1/4 optimale : 0.56% du capital.",
-      "metrics": {
-        "lambda_home": 1.28,
-        "lambda_away": 1.38,
-        "top_scores": [
-          [
-            "1-1",
-            13.3
-          ],
-          [
-            "0-1",
-            8.7
-          ],
-          [
-            "1-2",
-            8.5
-          ]
-        ],
-        "bookmaker_margin_pct": 12.79
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89239253"
-    },
-    {
-      "id": "88933709_score_exact_score_2_1",
-      "event_id": "88933709",
-      "sport": "Tennis",
-      "sport_id": 103,
-      "sport_icon": "🎾",
-      "competition": "UTR Men — UTR PTT Saitama Men 01",
-      "country": "UTR Men",
-      "league": "UTR PTT Saitama Men 01",
-      "home_team": "Singh, Aryan Jit",
-      "away_team": "Yamamoto, Natsuki",
-      "match_label": "Singh, Aryan Jit vs Yamamoto, Natsuki",
-      "start_time_utc": "2027-01-01T09:30:00+00:00",
-      "start_time_eat": "01/01 12:30",
-      "start_hour_eat": "12:30",
-      "start_date_eat": "2027-01-01",
-      "market": "Score exact",
-      "selection": "Score 2:1",
-      "bet261_odds": 6.2,
-      "fair_odds": 5.86,
-      "implied_prob_pct": 16.1,
-      "true_prob_pct": 17.1,
-      "bookmaker_margin_pct": 18.1,
-      "ev_pct": 5.74,
-      "confidence": 45,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.28,
-      "kelly_half_pct": 0.55,
-      "model_used": "Modèle Binomial / Cross-Market",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR PTT Saitama Men 01). Modèle Binomial Sets Bo3 (P(set J1)=36.7%, P(2:1)=17.1%). Probabilité réelle estimée à 17.1% (cote juste 5.86) contre une cote bet261.mg à 6.20 (prob. implicite 16.1%, marge bookmaker 18.1%). Value Bet détectée de +5.7% (+EV) — mise Kelly 1/4 optimale : 0.28% du capital.",
-      "metrics": {
-        "elo_home": 1500,
-        "elo_away": 1500,
-        "bookmaker_margin_pct": 17.83
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88933709"
-    },
-    {
-      "id": "89362424_r_sultat_du_match_x_match_nul",
-      "event_id": "89362424",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "AEK Athens (Eros)",
-      "away_team": "Bodoe/Glimt (Dusan)",
-      "match_label": "AEK Athens (Eros) vs Bodoe/Glimt (Dusan)",
-      "start_time_utc": "2027-01-01T07:45:00+00:00",
-      "start_time_eat": "01/01 10:45",
-      "start_hour_eat": "10:45",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.0,
-      "fair_odds": 3.79,
-      "implied_prob_pct": 25.0,
-      "true_prob_pct": 26.4,
-      "bookmaker_margin_pct": 13.4,
-      "ev_pct": 5.51,
-      "confidence": 45,
-      "setup_grade": "A",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.46,
-      "kelly_half_pct": 0.92,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (GT Sports League — GT Leagues). Correction Dixon-Coles petits scores (λ total=2.71). Probabilité réelle estimée à 26.4% (cote juste 3.79) contre une cote bet261.mg à 4.00 (prob. implicite 25.0%, marge bookmaker 13.4%). Value Bet détectée de +5.5% (+EV) — mise Kelly 1/4 optimale : 0.46% du capital.",
-      "metrics": {
-        "lambda_home": 1.65,
-        "lambda_away": 1.06,
-        "top_scores": [
-          [
-            "1-1",
-            12.6
-          ],
-          [
-            "1-0",
-            10.0
-          ],
-          [
-            "2-1",
-            9.6
-          ]
-        ],
-        "bookmaker_margin_pct": 13.39
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89362424"
-    },
-    {
-      "id": "89362624_r_sultat_du_match_x_match_nul",
-      "event_id": "89362624",
-      "sport": "eSports",
-      "sport_id": 1003,
-      "sport_icon": "🎮",
-      "competition": "GT Sports League — GT Leagues",
-      "country": "GT Sports League",
-      "league": "GT Leagues",
-      "home_team": "Olympique Marseille (Crysis)",
-      "away_team": "Bayer 04 Leverkusen (Tifosi)",
-      "match_label": "Olympique Marseille (Crysis) vs Bayer 04 Leverkusen (Tifosi)",
-      "start_time_utc": "2027-01-01T07:15:00+00:00",
-      "start_time_eat": "01/01 10:15",
-      "start_hour_eat": "10:15",
-      "start_date_eat": "2027-01-01",
-      "market": "Résultat du match",
-      "selection": "X (Match nul)",
-      "bet261_odds": 4.1,
-      "fair_odds": 3.99,
-      "implied_prob_pct": 24.4,
-      "true_prob_pct": 25.1,
-      "bookmaker_margin_pct": 13.2,
-      "ev_pct": 2.8,
-      "confidence": 45,
+      "ev_pct": 2.38,
+      "confidence": 63,
       "setup_grade": "B+",
       "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.23,
-      "kelly_half_pct": 0.45,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Résultat du match » (GT Sports League — GT Leagues). Correction Dixon-Coles petits scores (λ total=2.73). Probabilité réelle estimée à 25.1% (cote juste 3.99) contre une cote bet261.mg à 4.10 (prob. implicite 24.4%, marge bookmaker 13.2%). Value Bet détectée de +2.8% (+EV) — mise Kelly 1/4 optimale : 0.23% du capital.",
-      "metrics": {
-        "lambda_home": 1.77,
-        "lambda_away": 0.96,
-        "top_scores": [
-          [
-            "1-1",
-            12.0
-          ],
-          [
-            "1-0",
-            10.6
-          ],
-          [
-            "2-0",
-            10.2
-          ]
-        ],
-        "bookmaker_margin_pct": 13.17
-      },
-      "bet261_url": "https://bet261.mg/sports/event/89362624"
-    },
-    {
-      "id": "86714569_double_chance_1x",
-      "event_id": "86714569",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Australie — D1 Australie",
-      "country": "Australie",
-      "league": "D1 Australie",
-      "home_team": "Western Sydney Wanderers",
-      "away_team": "Macarthur FC",
-      "match_label": "Western Sydney Wanderers vs Macarthur FC",
-      "start_time_utc": "2027-01-01T08:00:00+00:00",
-      "start_time_eat": "01/01 11:00",
-      "start_hour_eat": "11:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Double chance",
-      "selection": "1X",
-      "bet261_odds": 1.2,
-      "fair_odds": 1.17,
-      "implied_prob_pct": 83.3,
-      "true_prob_pct": 85.1,
-      "bookmaker_margin_pct": 112.8,
-      "ev_pct": 2.17,
-      "confidence": 60,
-      "setup_grade": "B+",
-      "risk_level": "safe",
-      "kelly_quarter_pct": 2.72,
-      "kelly_half_pct": 5.44,
-      "model_used": "Poisson Dixon-Coles + Calibration Marché",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Double chance » (Australie — D1 Australie). Convergence 1X2 Poisson (P(1X)=85.1%). Probabilité réelle estimée à 85.1% (cote juste 1.17) contre une cote bet261.mg à 1.20 (prob. implicite 83.3%, marge bookmaker 112.8%). Value Bet détectée de +2.2% (+EV) — mise Kelly 1/4 optimale : 2.72% du capital.",
-      "metrics": {
-        "lambda_home": 1.49,
-        "lambda_away": 0.63,
-        "top_scores": [
-          [
-            "1-0",
-            16.9
-          ],
-          [
-            "2-0",
-            13.3
-          ],
-          [
-            "0-0",
-            12.9
-          ]
-        ],
-        "bookmaker_margin_pct": 10.18
-      },
-      "bet261_url": "https://bet261.mg/sports/event/86714569"
-    },
-    {
-      "id": "88744452_score_exact_score_2_1",
-      "event_id": "88744452",
-      "sport": "Tennis",
-      "sport_id": 103,
-      "sport_icon": "🎾",
-      "competition": "UTR Men — UTR Newport Beach M01",
-      "country": "UTR Men",
-      "league": "UTR Newport Beach M01",
-      "home_team": "Mendez, Rocco",
-      "away_team": "Krishnakumar, Yashwin",
-      "match_label": "Mendez, Rocco vs Krishnakumar, Yashwin",
-      "start_time_utc": "2027-01-01T19:00:00+00:00",
-      "start_time_eat": "01/01 22:00",
-      "start_hour_eat": "22:00",
-      "start_date_eat": "2027-01-01",
-      "market": "Score exact",
-      "selection": "Score 2:1",
-      "bet261_odds": 6.6,
-      "fair_odds": 6.48,
-      "implied_prob_pct": 15.2,
-      "true_prob_pct": 15.4,
-      "bookmaker_margin_pct": 18.1,
-      "ev_pct": 1.9,
-      "confidence": 45,
-      "setup_grade": "B",
-      "risk_level": "aggressive",
-      "kelly_quarter_pct": 0.08,
-      "kelly_half_pct": 0.17,
-      "model_used": "Modèle Binomial / Cross-Market",
-      "stats_verified": false,
-      "analysis": "Analyse quantitative sur le marché « Score exact » (UTR Men — UTR Newport Beach M01). Modèle Binomial Sets Bo3 (P(set J1)=34.3%, P(2:1)=15.4%). Probabilité réelle estimée à 15.4% (cote juste 6.48) contre une cote bet261.mg à 6.60 (prob. implicite 15.2%, marge bookmaker 18.1%). Value Bet détectée de +1.9% (+EV) — mise Kelly 1/4 optimale : 0.08% du capital.",
-      "metrics": {
-        "elo_home": 1500,
-        "elo_away": 1500,
-        "bookmaker_margin_pct": 20.0
-      },
-      "bet261_url": "https://bet261.mg/sports/event/88744452"
-    },
-    {
-      "id": "86224860_r_sultat_du_match_1_torino_fc",
-      "event_id": "86224860",
-      "sport": "Football",
-      "sport_id": 101,
-      "sport_icon": "⚽",
-      "competition": "Italie — Serie A",
-      "country": "Italie",
-      "league": "Serie A",
-      "home_team": "Torino FC",
-      "away_team": "Venezia",
-      "match_label": "Torino FC vs Venezia",
-      "start_time_utc": "2027-01-02T14:00:00+00:00",
-      "start_time_eat": "02/01 17:00",
-      "start_hour_eat": "17:00",
-      "start_date_eat": "2027-01-02",
-      "market": "Résultat du match",
-      "selection": "1 (Torino FC)",
-      "bet261_odds": 2.18,
-      "fair_odds": 2.16,
-      "implied_prob_pct": 45.9,
-      "true_prob_pct": 46.3,
-      "bookmaker_margin_pct": 10.0,
-      "ev_pct": 1.03,
-      "confidence": 79,
-      "setup_grade": "C",
-      "risk_level": "balanced",
       "kelly_quarter_pct": 0.22,
-      "kelly_half_pct": 0.43,
-      "model_used": "Poisson Dixon-Coles + Stats ESPN",
+      "kelly_half_pct": 0.44,
+      "model_used": "Elo Power Rating + Stats ESPN",
       "stats_verified": true,
-      "analysis": "Torino FC (WDDLL, 1.38 buts/m pour, 1.56 encaissés) affronte Venezia (LDWDL, 0.69 buts/m, 1.75 encaissés). Modèle Poisson Dixon-Coles (λ=1.47 vs 1.03). Probabilité réelle estimée à 46.3% (cote juste 2.16) contre une cote bet261.mg à 2.18 (prob. implicite 45.9%, marge bookmaker 10.0%). Value Bet détectée de +1.0% (+EV) — mise Kelly 1/4 optimale : 0.22% du capital.",
+      "analysis": "Rider Broncs (1V-2D, diff -1.0/m) face à Fairfield Stags (1V-2D, diff -1.0/m). Power Rating Elo (1488 vs 1488). Probabilité réelle estimée à 27.7% (cote juste 3.61) contre une cote bet261.mg à 3.70 (prob. implicite 27.0%, marge bookmaker 14.0%). Value Bet détectée de +2.4% (+EV) — mise Kelly 1/4 optimale : 0.22% du capital.",
       "metrics": {
-        "lambda_home": 1.47,
-        "lambda_away": 1.03,
-        "top_scores": [
-          [
-            "1-1",
-            13.4
-          ],
-          [
-            "1-0",
-            11.0
-          ],
-          [
-            "0-0",
-            9.2
-          ]
-        ],
-        "bookmaker_margin_pct": 9.98
+        "elo_home": 1488,
+        "elo_away": 1488,
+        "bookmaker_margin_pct": 13.98
       },
-      "bet261_url": "https://bet261.mg/sports/event/86224860"
+      "bet261_url": "https://bet261.mg/sports/event/88554904"
     }
   ]
 }
